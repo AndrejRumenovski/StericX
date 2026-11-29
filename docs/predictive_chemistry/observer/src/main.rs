@@ -7,7 +7,12 @@ use steric_x::geometry::{
     BuriedVolumeCalculator, CertifiedVolumeOptions, SterimolCalculator,
     coordination_center_with_neighbors, detect_trivalent_donor,
 };
+#[cfg(feature = "profiling")]
+#[global_allocator]
+static ALLOCATOR: steric_x::profiling::TrackingAllocator = steric_x::profiling::TrackingAllocator;
 fn main() -> Result<(), Box<dyn std::error::Error>> {
+    #[cfg(feature = "profiling")]
+    let started = std::time::Instant::now();
     let requests: Vec<Value> = serde_json::from_str(&std::fs::read_to_string(
         std::env::args().nth(1).ok_or("request file")?,
     )?)?;
@@ -125,5 +130,16 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
         );
     });
+    #[cfg(feature = "profiling")]
+    {
+        let a = steric_x::profiling::allocation_snapshot();
+        eprintln!(
+            "{}",
+            json!({"profile":{"wall_s":started.elapsed().as_secs_f64(),
+                "allocation_calls":a.allocation_calls,"reallocations":a.reallocation_calls,
+                "requested_bytes":a.requested_bytes,"live_bytes":a.live_requested_bytes,
+                "peak_live_bytes":a.peak_live_requested_bytes}})
+        );
+    }
     Ok(())
 }

@@ -8,7 +8,7 @@ from quantum import geometry_audit
 
 
 def main():
-    out=BASE/'generated_new_v1';out.mkdir(exist_ok=False)
+    out=BASE/'generated_new_v2';out.mkdir(exist_ok=False)
     selection=json.loads((BASE/'structure_audit_v2/quantum_selection_v2.json').read_text())
     write_json(out/'selection.json',selection,exclusive=True)
     requests=[];records=[];start=time.monotonic()
@@ -43,10 +43,11 @@ def main():
             if record['duplicate_of'] is None:retained.append((energy,cid,mol,record))
         files=[dict(path=r['optimized_path'],identifier=f'ETKDG:{mid}:20261129:{cid}',energy=dict(value=e,unit='kcal_mol',kind='force_field',
             model=f'RDKit {rdBase.rdkitVersion} MMFF94; single point on serialized optimized SDF; gas; no entropy',provenance=r['optimized_path'],temperature_k=None,degeneracy=1)) for e,cid,m,r in retained]
+        files.sort(key=lambda f:int(f['identifier'].split(':')[-1]))
         requests.append(dict(id=f'generated_new_{mid}',ligand_id=mid,lane='ETKDG_MMFF_new',certified=True,files=files))
         print(mid,'embedded',len(ids),'retained',len(files),'seconds',time.monotonic()-ligand_start,flush=True)
     write_json(out/'requests.json',requests,exclusive=True)
-    write_json(out/'xtb_requests.json',[{**r,'files':r['files'][:5]} for r in requests],exclusive=True)
+    write_json(out/'xtb_requests.json',[{**r,'files':sorted(r['files'],key=lambda f:(f['energy']['value'],f['identifier']))[:5]} for r in requests],exclusive=True)
     write_json(out/'records.json',dict(records=records,wall_s=time.monotonic()-start),exclusive=True)
 
 

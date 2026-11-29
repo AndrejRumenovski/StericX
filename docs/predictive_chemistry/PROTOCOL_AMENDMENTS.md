@@ -57,3 +57,12 @@ alpha [0.001,0.01,0.1,1,10], elastic-net l1 ratio 0.5; PLS uses two components.
 OLS, RF and gradient boosting use the settings in v1. These models are compared
 only on B_single and equal-dimensional C_mean. Ridge remains the registered
 model family. No secondary result replaces the unavailable external primary.
+10. Generated-lane preparation v1 listed retained conformers by MMFF energy,
+which inadvertently made its first-state descriptor an energy-selected state.
+The retained-state population and xTB selection are unchanged in v2; the full
+ensemble is ordered by embedding identifier so its first state is the first
+retained embedding. Both outputs remain. A first embedding discarded as a genuine
+duplicate is not reintroduced. This implementation correction was made before
+generated-versus-published predictive comparison. The six-ligand matched-geometry
+H2 diagnostic had already been run; its weighted populations are unaffected and
+it remains explicitly retrospective.

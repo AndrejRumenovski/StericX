@@ -1,0 +1,901 @@
+{
+  "baseline_files_unchanged": 429,
+  "corrected_rust_receipts": {
+    "engineering_corrected_msrv": {
+      "argv": [
+        "cargo",
+        "+1.85.0",
+        "test",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--all-features"
+      ],
+      "child_system_s": 0.9841949999999999,
+      "child_user_s": 16.755555,
+      "cumulative_children_maxrss_kib": 41784,
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment_overrides": {
+        "CARGO_BUILD_JOBS": "2",
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/msrv",
+        "RAYON_NUM_THREADS": "2"
+      },
+      "returncode": 0,
+      "started_utc": "2026-11-29T19:22:03.158486+00:00",
+      "timeout_s": 7200,
+      "wall_s": 8.801066761999891
+    },
+    "engineering_corrected_rust": {
+      "argv": [
+        "cargo",
+        "test",
+        "--all-targets",
+        "--all-features"
+      ],
+      "child_system_s": 1.044973,
+      "child_user_s": 15.260642,
+      "cumulative_children_maxrss_kib": 37440,
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment_overrides": {
+        "CARGO_BUILD_JOBS": "2",
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/modern",
+        "RAYON_NUM_THREADS": "2"
+      },
+      "returncode": 0,
+      "started_utc": "2026-11-29T19:20:38.095505+00:00",
+      "timeout_s": 7200,
+      "wall_s": 8.720163127999967
+    }
+  },
+  "engineering_runs": [
+    {
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--check"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment": null,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "name": "format",
+      "returncode": 0,
+      "seconds": 0.6182841400000143
+    },
+    {
+      "command": [
+        "cargo",
+        "clippy",
+        "--all-targets",
+        "--all-features",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/modern"
+      },
+      "log_sha256": "d8e17ae59472130f9f0ea008bf3912efbf5a02d86b93c87aafb0977906be321f",
+      "name": "clippy",
+      "returncode": 0,
+      "seconds": 24.37903389400003
+    },
+    {
+      "command": [
+        "cargo",
+        "doc",
+        "--no-deps",
+        "--all-features"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/modern"
+      },
+      "log_sha256": "966f7e55aef40ef6be21c5310479339a4ee888c89814883d80a2a496d23093d8",
+      "name": "rustdoc",
+      "returncode": 0,
+      "seconds": 3.9837540190001164
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--all-targets",
+        "--all-features"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/modern"
+      },
+      "log_sha256": "399320589c1a882c1b852bb3f6e5d541ae1be87ce00339e7e687bb9e0774ea32",
+      "name": "rust_tests",
+      "returncode": 101,
+      "seconds": 38.14935284199987
+    },
+    {
+      "command": [
+        "cargo",
+        "+1.85.0",
+        "test",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--all-features"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/msrv"
+      },
+      "log_sha256": "64b3c57a93284c131b0709dbf6e279e6c253ab2c5c68c26777dce771db814892",
+      "name": "msrv",
+      "returncode": 101,
+      "seconds": 67.78335245700009
+    },
+    {
+      "command": [
+        "cargo",
+        "+1.98.1",
+        "check",
+        "--locked",
+        "--offline",
+        "--lib",
+        "--all-features",
+        "--target",
+        "aarch64-apple-darwin"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/cross"
+      },
+      "log_sha256": "9d03f4bce9e331b015e4997f2838aa4ddc117e58e1b7551d886cd0786a0c8f81",
+      "name": "check_aarch64-apple-darwin",
+      "returncode": 0,
+      "seconds": 31.6789944919999
+    },
+    {
+      "command": [
+        "cargo",
+        "+1.98.1",
+        "check",
+        "--locked",
+        "--offline",
+        "--lib",
+        "--all-features",
+        "--target",
+        "x86_64-pc-windows-msvc"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/cross"
+      },
+      "log_sha256": "ca0d42bead942a0e4fc2758fce0d79f1e2844a460d9f0670f07a83030ffa1dd4",
+      "name": "check_x86_64-pc-windows-msvc",
+      "returncode": 0,
+      "seconds": 13.507577575000141
+    },
+    {
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/python-build/bin/maturin",
+        "build",
+        "--locked",
+        "--offline",
+        "--release",
+        "--manifest-path",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source/python/Cargo.toml",
+        "--interpreter",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/python-build/bin/python",
+        "--out",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_v1/wheels"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment": {
+        "CARGO_TARGET_DIR": "/tmp/stericx-experimental-engineering/python"
+      },
+      "log_sha256": "e5f2299f088b969ad3bc57c05ea43d6564e8dc8a33f15c2ea2949ded5a18a2c6",
+      "name": "wheel",
+      "returncode": 0,
+      "seconds": 53.35692064
+    },
+    {
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/python-build/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_source/python/tests"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment": {
+        "PYTHONPATH": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/engineering_v1/installed"
+      },
+      "log_sha256": "fb487e632c9b5fee9765cc7ab136a9d9c581908cb7739c3bef3bb2de97164f88",
+      "name": "python_binding",
+      "returncode": 0,
+      "seconds": 7.85227199499991
+    },
+    {
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+        "-c",
+        "import sys,unittest;sys.path.append('.stericx/paton/reference/venv/lib/python3.12/site-packages');r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('tests',pattern='test_*.py'));sys.exit(0 if r.wasSuccessful() and not r.skipped else 1)"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment": null,
+      "log_sha256": "e60f52e018b223d4ba767838ea46ee70ca6eb7a4315326e30c6f2b40788ed54c",
+      "name": "python_research",
+      "returncode": 0,
+      "seconds": 6.936385545999883
+    },
+    {
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/reference/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "tests"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/reference/DBSTEP",
+      "environment": null,
+      "log_sha256": "a82401c6fc70e6c2ef9f480214aaaee14d8bc9fa4b580ee9d841ffd3e861920c",
+      "name": "dbstep_upstream",
+      "returncode": 0,
+      "seconds": 100.06259554400003
+    },
+    {
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+        "docs/benchmarks/morfeus_current/verify.py"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment": null,
+      "log_sha256": "b2abfb53a5e6f09cd4752f38bea3a64b41fc3678633ed51161f8b71ba387e701",
+      "name": "archived_morfeus",
+      "returncode": 0,
+      "seconds": 7.309192789999997
+    }
+  ],
+  "fresh_native_feature_model_reproduction": {
+    "checks": [
+      {
+        "actual_sha256": "b72f0514a12391f60769e5ae3f2db95d8ddea92c75a874283fb7e339d5503873",
+        "exact_scientific_fields": true,
+        "expected_sha256": "184b48139cdbe00a004ed9e5457663e76e1c1b763a374d734ada90168a2314a2",
+        "name": "native_mapped_v1",
+        "request_sha256": "739ad3705e065c7ec9ca1aa016b78d2d4ce5236cb820f406d710dd478e8a58fa",
+        "rows": 78
+      },
+      {
+        "actual_sha256": "e4734569a675bc1d6b50a135f3298bed62d4a528b52c6ff6c95b0232793b2208",
+        "exact_scientific_fields": true,
+        "expected_sha256": "bf24d37e9fd9c8298637466ce1d3bf249a39760ad0fec9c445d574efcc2d6bd9",
+        "name": "native_radius_retry_v1",
+        "request_sha256": "23e0aca0c4584b5fdbac42ce0a921784f77583e6db72f11b0fc2dad5942ff668",
+        "rows": 3
+      },
+      {
+        "actual_sha256": "5f4a9a0f95fdf6a84eddb59d8bcf8914d8a147c08cbef80ed463363ecb197bf4",
+        "exact_scientific_fields": true,
+        "expected_sha256": "8bde19083508aff493439afcb9408166c32177365f4c0f501d814c75fc5819fc",
+        "name": "native_generated_v2",
+        "request_sha256": "765261d6526f4f291dbd2d10c9e4650e5002153a82d63e445ffe9512e1d11902",
+        "rows": 6
+      },
+      {
+        "actual_sha256": "85ed09d51c06f101bf48c05cea5cccfbccfe4bfab2a140705f9cb8486f2bea3f",
+        "exact_scientific_fields": true,
+        "expected_sha256": "33b7e88060dbf73087965a526c321a3bc898bae9b047ea116c8788519b9a9dee",
+        "name": "native_quantum_v1",
+        "request_sha256": "742124edbc7f7bef2324c18b34b152269a59298e54442c0111944d18cf35e2d6",
+        "rows": 40
+      },
+      {
+        "actual_sha256": "22b55d2b1e5bf7420068db1cf251ea51a1386beea03ffb4772017e0c45633509",
+        "exact_scientific_fields": true,
+        "expected_sha256": "f7fa5e67dd843de139bf264c3924a89a85bd16de6ac0db0f6d001f6728e54ca0",
+        "name": "native_high_accuracy_v1",
+        "request_sha256": "5726e7339d0a5b066931c067387060b3d94b23467916d7807852c869a988ac28",
+        "rows": 3
+      },
+      {
+        "exact_scientific_fields": true,
+        "ligands": 78,
+        "name": "all_feature_tables"
+      },
+      {
+        "all_models_folds_predictions_exact": true,
+        "n": 37,
+        "name": "Niemeyer2016_Suzuki_author"
+      },
+      {
+        "all_models_folds_predictions_exact": true,
+        "n": 24,
+        "name": "Niemeyer2016_Heck"
+      },
+      {
+        "all_models_folds_predictions_exact": true,
+        "n": 40,
+        "name": "PHOSS_C"
+      },
+      {
+        "all_models_folds_predictions_exact": true,
+        "n": 36,
+        "name": "PHOSS_D"
+      }
+    ],
+    "complete": true,
+    "fast": false,
+    "runs": [
+      {
+        "argv": [
+          "cargo",
+          "build",
+          "--release",
+          "--locked",
+          "--offline",
+          "--manifest-path",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry/observer/Cargo.toml",
+          "--target-dir",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target"
+        ],
+        "child_system_s": 3.558115,
+        "child_user_s": 39.74455,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "build",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:35:53.623995+00:00",
+        "timeout_s": 7200,
+        "wall_s": 29.3143960350003
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target/release/stericx-predictive-observer",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/mapped_original_v2/admitted_requests.json"
+        ],
+        "child_system_s": 5.052523,
+        "child_user_s": 1612.0356960000001,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "native_mapped_v1",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:36:22.959763+00:00",
+        "timeout_s": 7200,
+        "wall_s": 570.9455452019997
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target/release/stericx-predictive-observer",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/radius_budget_retry_requests.json"
+        ],
+        "child_system_s": 0.9729399999999995,
+        "child_user_s": 62.849132000000054,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "native_radius_retry_v1",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:45:58.388976+00:00",
+        "timeout_s": 7200,
+        "wall_s": 22.707693989999825
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target/release/stericx-predictive-observer",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/generated_new_v2/requests.json"
+        ],
+        "child_system_s": 0.19000100000000053,
+        "child_user_s": 40.26439299999993,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "native_generated_v2",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:46:21.134116+00:00",
+        "timeout_s": 7200,
+        "wall_s": 18.296003722000023
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target/release/stericx-predictive-observer",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/quantum_analysis_inputs_v1/requests.json"
+        ],
+        "child_system_s": 0.5219500000000004,
+        "child_user_s": 176.17104799999993,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "native_quantum_v1",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:46:39.556500+00:00",
+        "timeout_s": 7200,
+        "wall_s": 67.48852655700011
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/target/release/stericx-predictive-observer",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/structure_audit_v2/high_accuracy_requests.json"
+        ],
+        "child_system_s": 0.36390100000000025,
+        "child_user_s": 26.52473800000007,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "native_high_accuracy_v1",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:47:47.881996+00:00",
+        "timeout_s": 7200,
+        "wall_s": 10.58712998100009
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry/features.py",
+          "--input",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/native_complete_v2/stdout.txt",
+          "--out",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/features"
+        ],
+        "child_system_s": 0.14720599999999884,
+        "child_user_s": 1.0294440000000122,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "reduce_features",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:47:59.855138+00:00",
+        "timeout_s": 7200,
+        "wall_s": 1.2165218210002422
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry/modeling.py",
+          "--features",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/features/features.json",
+          "--out",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/reproduction_v1/models"
+        ],
+        "child_system_s": 0.32393300000000025,
+        "child_user_s": 39.749814000000015,
+        "cumulative_children_maxrss_kib": 554164,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "CARGO_BUILD_JOBS": "2",
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "RAYON_NUM_THREADS": "3"
+        },
+        "name": "fit_models",
+        "returncode": 0,
+        "started_utc": "2026-11-29T19:48:01.140932+00:00",
+        "timeout_s": 7200,
+        "wall_s": 40.13831051200032
+      }
+    ],
+    "source_hashes": {
+      "Cargo.lock": "6fc56998d9bf2a41e27fa9b91af0ce674cc77f1252e382ee6ab39b8985494463",
+      "Cargo.toml": "bb6e4f8d136def8fdc7b1377f60978c52d6a6a525cf24c66925395eb3ead8a0b",
+      "docs/predictive_chemistry/common.py": "a0dd62fc87a827b0431237ee225e4b4967b357442ca6517c700c7c4ff8dc7c3a",
+      "docs/predictive_chemistry/features.py": "944c4dcf38c0b67e07e20006c495691bd8a299611e65a37e9fc31f9b40c16fdc",
+      "docs/predictive_chemistry/ingest.py": "d4e3d18948321b9d572afadf7200ae1c5ff66e5e8dfebb210ad1d6c6a0ba8c72",
+      "docs/predictive_chemistry/merge_radius_retry.py": "fca50dc7f8da2a646513caa3d7fae9c4d4be0083addc1ee1d43817dfd25d521d",
+      "docs/predictive_chemistry/modeling.py": "efc75faa9c83e03b51958125d72e02a7ed41c1e192417deab323940de4921f88",
+      "docs/predictive_chemistry/observer/Cargo.lock": "1e7252ade6e60d12f9589b6dc9782fc8ad2b442f82b4da504ecbd387f1f8746d",
+      "docs/predictive_chemistry/observer/Cargo.toml": "10bfd636b05a6533da4f154d2de9ac3566bcdb7152a4a713ac0994ec5c75f005",
+      "docs/predictive_chemistry/observer/src/main.rs": "8f8eee2ae779727e3517724e1542f8a51733bc82838a69d2d233d3c01b9fd6e1",
+      "docs/predictive_chemistry/reproduce.py": "cbe868e1d31b81cf82887f3e6cb739944be057ae8ea27655ba3418d102ca1378",
+      "src/cli.rs": "b01560e0b7c71c109822285f431a71d4edf8edd5d085f2a4aaed2e896611c548",
+      "src/commands/buried_volume.rs": "6b2820a90f31d9f5ed3cfd01b53ead0634d8240fab17e72143ea286039b0d6af",
+      "src/commands/compare.rs": "f0abefdebd8d65195d152990551f281b2630b8d1a46b004e0183d40ae9f03d15",
+      "src/commands/db.rs": "89970a785131d7abf2c262a74c3c25a8eb3c86268186e8d30eef8e96bb8e2a2f",
+      "src/commands/evaluate.rs": "56b0cf34cf83936cfd2ab97cb69b66c6b035dbdb1ccc9145f8ee245be8c8c8d5",
+      "src/commands/fit.rs": "aeb75584d77a86278bdd729280d11149bf2d33986db564e0ada851baa825d3c0",
+      "src/commands/mod.rs": "b19f2005232ae1e0afc7490ad5e0b459d2cc8d5cdcf2a5ad55ca53ae24aebc93",
+      "src/commands/model.rs": "05b88f69b108a451d7058eb97fa0bf9f1c0e16faf4d78d92187713b3e394574f",
+      "src/commands/parse.rs": "0ce1d9d13f8a31f45fc43b78559084ac1b26791ff125c9037afc995cc8a391b9",
+      "src/commands/predict.rs": "756cde61b3e517063b8da117d92254362365d561f44085a515a90f97559f4ca8",
+      "src/commands/screen.rs": "e4c67c99daaf6d2a2753cc068988c4b474687f85b004082bbf11b86b4176681c",
+      "src/commands/search.rs": "fa4a370e823aa4f10a14cdc343cbeb1441decfabc0f3ce7e5315c27c50cd245b",
+      "src/commands/simulate.rs": "76c55051f322942ebb24a25896b644bd70bcb977431c44cf81279a86f46a1c8a",
+      "src/density/analysis.rs": "4c98ed1229068f9b05ed293d39d75f9e87921d55d050243cd56d537b96d1f09d",
+      "src/density/mod.rs": "0bf3a4de2695032a064ec177dc03b9abf3924b84f54fc2ce0fde0603d73f21b9",
+      "src/descriptors.rs": "e99c7e368a0aed176d4d6283d29955985f293b9967d4042401a2c6fa66601d66",
+      "src/digest.rs": "7518ebda69a0404b286aba9d0573db123f609ee14ea8ff44e227aa52d790487d",
+      "src/ensemble/input.rs": "4c46062839a915121b0c6a2e496006d6f5a940c08bf0da8418584d121e56665c",
+      "src/ensemble/mod.rs": "791490efd77e3befc00cc0bb2125f27490d36631cd881c8ced7359f7c0b1740e",
+      "src/ensemble/population.rs": "d04485e52a8bee0c3709126b175a3f3b00d5b93fa081af3a9eebb1762cb5fe80",
+      "src/ensemble/sensitivity.rs": "dfd51a2932421a44ba6cb463c0c2f6f982c955c6c6259d6f9db6a65049c5a4d6",
+      "src/ensemble/statistics.rs": "e077544f5c46049eb32d7ef708557b2c834dbba283ab8a4014d35d009d435a43",
+      "src/geometry/buried_volume.rs": "7b5bbc471bf9bb370aef34ecbaec1ed65dc2bef39fb7e95f4539e366fa55ce88",
+      "src/geometry/buried_volume/aggregation_remediation_tests.rs": "37467d6b38843c76ca007444a187d7b3b7314148b9a4b1052d0628cf47eca880",
+      "src/geometry/continuous_sterimol.rs": "ebbc3abb9597a876d8eb188515d1727f64f70206baae0878e12dc9b0d03906eb",
+      "src/geometry/continuous_volume.rs": "5dc9dea161e5988573226b7c6d9bcdbdb262a48a863d80f59591917d69915b47",
+      "src/geometry/continuous_volume/certified.rs": "8907d00c0eda50302c81c7c1ccdd88de12fb27fe8132e36f301ccdd7c6fa6e89",
+      "src/geometry/continuous_volume/geometric.rs": "dd2e857b5906c4eae69cbf0f37479d3d28af65c1e6f65ada2a43588d58adb47e",
+      "src/geometry/continuous_volume/regional.rs": "bac32946757023dfc414d85dec0ef986855e66eaf5aeae886e1bae76f8e850db",
+      "src/geometry/donor.rs": "8c167acea9f0b5d965b560896216f470b828660be9539cc2b88d400891f0e059",
+      "src/geometry/mod.rs": "ebd692aede5f7dea5f1f3d827dcafa9b2992ddad5c1ed3176e1a834b4f3eae4f",
+      "src/geometry/pyramidalization.rs": "af2d34aa23dac9ab05e5fbbeddb92a59cc9282e8ce64c201b66a09d6d17ca381",
+      "src/geometry/sterimol.rs": "221a4947a83a61fbb1f3b10661298bbce23935c1545388a2249c5f77982839c9",
+      "src/geometry/xyz.rs": "eb6cc172f5467667d10ff8164e1ee06aa4635c2f80626ab97af63b5d962c59f3",
+      "src/kinetics/eyring.rs": "b86300a11dc8fe07430bbd480b51df448d47295080219e47bb1b3e9f08d4b454",
+      "src/kinetics/mod.rs": "273fad2c13d5cae69bf98a80be34594344c7872cf973c2c9184a40adbc82a3d2",
+      "src/lib.rs": "e9736276f4dccfd1f9a9cce43c2e22a6ede3e87a4047166b5305e129503cc66f",
+      "src/main.rs": "f66dcf928f8c0cc681ad08aab50056ea25db6b130f92930be857c9a27543ecaa",
+      "src/model/dataset.rs": "09f0f42066d9df30cefeae885eb0beba69ae31cd2e6cce6880c85c5b83c14d37",
+      "src/model/domain.rs": "4ef296bf4bfbd0a67d6177b25466d3483c2e6b3fd29091913620371ad98ff270",
+      "src/model/domain_interval_cache_tests.rs": "9098b9cb5ead279d49a574b3214c9c4adffddf52faa05729b1b3f9d6bce30bde",
+      "src/model/evaluation.rs": "a0a959b6e93a145ecf7fbbedd08c9be98577b2646e04cba42d9c814acd3355f5",
+      "src/model/features.rs": "12a50e2f690a5975bd0eda62ce0910816414022bec8456b8cc6e1eea37d6ea4a",
+      "src/model/fit.rs": "e2d7bbfe803c2a3d58a2f3f7c0a4c71dea5aafcf38a1dba3b29c6c3bd0accd13",
+      "src/model/mod.rs": "1928c62a747e041e92b5ec1e5d086e39f20d1eb990d8683e3e5545cdeb9963c3",
+      "src/model/portable.rs": "6631f6792b1084f4aeb67a16e2425ce80bf98749f406613e0d6e31f074bf875b",
+      "src/model/regress.rs": "cc1939755b611150dc0c0faef6f2bc4da2fbdb3b8d8fa929c0a941fc11842260",
+      "src/model/training.rs": "b7febe7066c552ca3ac5c995ebf6f32c17d259fc33e7495587c95c17c77f1abf",
+      "src/output.rs": "4b8b3f2d333573cf667afa3b914d79e1d67d5e56ee435bda3ca10350a8a296d6",
+      "src/profiles.rs": "5bb01751c8e3f013f5f7e57e154ecee8216cad8e91d0939807afd89c85a48396",
+      "src/profiling.rs": "26f501150d25b199502fcb9d5493c45c5f4e7944db7898153814f9b12411109d",
+      "src/reaction.rs": "7095145631679cd9feeb071fb94a92585bf8e9ff50cedf1c0a9f46907e850c6b",
+      "src/storage/mod.rs": "7b8516382aa1529d7132a13ca92485512e2fbbdf2fc34e598000832809896a5f",
+      "src/storage/pack.rs": "80ffbb1e2a690b19b61f312a102db25d3e226250c49f8753328ab74b19f5710d",
+      "src/storage/schema.rs": "8648a358ef6b76426b267efc94364130cff7651928319f441ef01c936dd4a633",
+      "src/test_support.rs": "9eeb77f25eedc057c210b7055fcb7a89e2614b895be2974db94944ae7d638b06"
+    }
+  },
+  "historical_chemistry_reproduction": {
+    "all_checks_passed": true,
+    "checks": [
+      {
+        "binary_sha256": "87d4e082fb9f91344a951ce25338fa37b308beece0b0d816aeed1ee440f9b52d",
+        "exact_without_time_or_allocations": true,
+        "expected_sha256": "115dfca9f42682c11d7a5dfa2b0a0f9de445218197b80841a09dd07c4dce421a",
+        "lane": "geometric",
+        "observed_sha256": "4fd40a7448026f7fa2b8d065ab5bd11200b6852b87d123340c78a4e4b58598b9",
+        "request_sha256": "16f581d15023ede050312092938d74883f1749f36860311d9db05a7d732868fc",
+        "rows": 167
+      },
+      {
+        "binary_sha256": "6aad9c77ab44c02a854ec4c2d8b8ccfb57933fd7b721e7db3253b48e25a50916",
+        "exact_without_time_or_allocations": true,
+        "expected_sha256": "df203fea0bc180da8e3626afffe86afe65ef955c0f2634d200cfef275bdf0a24",
+        "lane": "regions",
+        "observed_sha256": "52c586dbe000ee13218ff71dfa6e14c6a94e4981d335b32d9e142e55842014cc",
+        "request_sha256": "fed01f209f7d13e45ec3b0c6186a816a9d236ff2fefd4ea9f17fa991049e56ce",
+        "rows": 96
+      },
+      {
+        "binary_sha256": "fed3951109247a30dbcda9a90cdcc9896b65d94c210b13088ddb65d5a058fc83",
+        "exact_without_time_or_allocations": true,
+        "expected_sha256": "f3d6f5a80ca4d1f91ee59aadf85c51e9b7f426af8d84a919e9a75d18c5916ac9",
+        "lane": "profiles",
+        "observed_sha256": "582795f41041141f78e513ca01d98176fc65b589751eae609d8b4395c21ca337",
+        "request_sha256": "70dda92a46c5aa6f04c069ad2cdd94459ae292aaddc2a1aaea5077fc55a46c5c",
+        "rows": 24
+      },
+      {
+        "binary_sha256": "41914425490c5d20ba90fa26762a286b4bf8c1c33bec5a0aacd9f78b65d02d77",
+        "exact_without_time_or_allocations": true,
+        "expected_sha256": "3f6686f574862cc13a0be4097bb08161629e439d033ff8b5fbaae046bc1ae90c",
+        "lane": "published",
+        "observed_sha256": "90716ad0f731f0dea3fd6ff5d37c6fe7b84b55e895656d7d0c313b1bcbb39e0a",
+        "request_sha256": "b56a494927b719c3b09147ccb0aa55e8315b7628e1eb02193baaa433c9342b58",
+        "rows": 11
+      },
+      {
+        "binary_sha256": "41914425490c5d20ba90fa26762a286b4bf8c1c33bec5a0aacd9f78b65d02d77",
+        "exact_without_time_or_allocations": true,
+        "expected_sha256": "03b8d5bd1b3ef7e90a783629dbc7d4e7f54735e924fa44ab726c1ec1c083cea9",
+        "lane": "generated",
+        "observed_sha256": "03b8d5bd1b3ef7e90a783629dbc7d4e7f54735e924fa44ab726c1ec1c083cea9",
+        "request_sha256": "4414aaa324d4918bf7b0f4db51c0077fb744d0bdcd4b2c647bc9616fbaac56af",
+        "rows": 33
+      },
+      {
+        "exact": true,
+        "lane": "all_statistical_results"
+      }
+    ],
+    "complete": true,
+    "runs": [
+      {
+        "command": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/experimental_validation/archive_chemical_data.py",
+          "restore"
+        ],
+        "label": "verify_restore",
+        "returncode": 0,
+        "seconds": 6.548770816000115
+      },
+      {
+        "command": [
+          "cargo",
+          "build",
+          "--locked",
+          "--offline",
+          "--release",
+          "--manifest-path",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/experimental_validation/observer/Cargo.toml",
+          "--target-dir",
+          "/tmp/stericx-experimental-reproduction"
+        ],
+        "label": "build",
+        "returncode": 0,
+        "seconds": 60.84960767300004
+      },
+      {
+        "command": [
+          "/tmp/stericx-experimental-reproduction/release/geometric",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/experimental_validation/numerical_frozen/analytical_requests.json"
+        ],
+        "label": "geometric",
+        "returncode": 0,
+        "seconds": 0.008089257999927213
+      },
+      {
+        "command": [
+          "/tmp/stericx-experimental-reproduction/release/regions",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/experimental_validation/numerical_frozen/regional_requests.json"
+        ],
+        "label": "regions",
+        "returncode": 0,
+        "seconds": 4.625539419000006
+      },
+      {
+        "command": [
+          "/tmp/stericx-experimental-reproduction/release/profiles",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/experimental_validation/numerical_frozen/profile_requests.json"
+        ],
+        "label": "profiles",
+        "returncode": 0,
+        "seconds": 11.818610180000178
+      },
+      {
+        "command": [
+          "/tmp/stericx-experimental-reproduction/release/chemistry",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/experimental_validation/chemistry_preparation/requests.json"
+        ],
+        "label": "published",
+        "returncode": 0,
+        "seconds": 134.81153183899983
+      },
+      {
+        "command": [
+          "/tmp/stericx-experimental-reproduction/release/chemistry",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/experimental_validation/generated_v2/requests.json"
+        ],
+        "label": "generated",
+        "returncode": 0,
+        "seconds": 0.8226522479999403
+      }
+    ],
+    "source": {
+      "Cargo.lock": "6fc56998d9bf2a41e27fa9b91af0ce674cc77f1252e382ee6ab39b8985494463",
+      "docs/experimental_validation/observer/src/bin/certified.rs": "2a6eb52bcb651bd859d90a8470e573263ebcdd6cb78b996dd51ab42f425487d3",
+      "docs/experimental_validation/observer/src/bin/chemistry.rs": "b02c03b5091a3af125ad73ccfdd5923ddb95276783f44d040089fe071f30a427",
+      "docs/experimental_validation/observer/src/bin/geometric.rs": "9e45fdf9b5a86d3ae145094038156d12227b2a1b1da407e814d75efddc55d672",
+      "docs/experimental_validation/observer/src/bin/profiles.rs": "a6f543460b7ff6d5e0a7c206d1e9e84c1feab07bf7e8259285bbf3e25347a2c1",
+      "docs/experimental_validation/observer/src/bin/regional_batch.rs": "79e343ab262d5690ea5774dbb496cd473e7441f0d93dc01b3b4e000510f19984",
+      "docs/experimental_validation/observer/src/bin/regions.rs": "297f3bf8e23cbe9d0d132abaa4fda972e0de9ae2e28b6e5c35cc5154e093c81d",
+      "docs/experimental_validation/reproduce_results.py": "022eb027e9f2ed102185e619eade37762e8b73b3543ab8b3adff3828065a354c",
+      "src/cli.rs": "b01560e0b7c71c109822285f431a71d4edf8edd5d085f2a4aaed2e896611c548",
+      "src/commands/buried_volume.rs": "6b2820a90f31d9f5ed3cfd01b53ead0634d8240fab17e72143ea286039b0d6af",
+      "src/commands/compare.rs": "f0abefdebd8d65195d152990551f281b2630b8d1a46b004e0183d40ae9f03d15",
+      "src/commands/db.rs": "89970a785131d7abf2c262a74c3c25a8eb3c86268186e8d30eef8e96bb8e2a2f",
+      "src/commands/evaluate.rs": "56b0cf34cf83936cfd2ab97cb69b66c6b035dbdb1ccc9145f8ee245be8c8c8d5",
+      "src/commands/fit.rs": "aeb75584d77a86278bdd729280d11149bf2d33986db564e0ada851baa825d3c0",
+      "src/commands/mod.rs": "b19f2005232ae1e0afc7490ad5e0b459d2cc8d5cdcf2a5ad55ca53ae24aebc93",
+      "src/commands/model.rs": "05b88f69b108a451d7058eb97fa0bf9f1c0e16faf4d78d92187713b3e394574f",
+      "src/commands/parse.rs": "0ce1d9d13f8a31f45fc43b78559084ac1b26791ff125c9037afc995cc8a391b9",
+      "src/commands/predict.rs": "756cde61b3e517063b8da117d92254362365d561f44085a515a90f97559f4ca8",
+      "src/commands/screen.rs": "e4c67c99daaf6d2a2753cc068988c4b474687f85b004082bbf11b86b4176681c",
+      "src/commands/search.rs": "fa4a370e823aa4f10a14cdc343cbeb1441decfabc0f3ce7e5315c27c50cd245b",
+      "src/commands/simulate.rs": "76c55051f322942ebb24a25896b644bd70bcb977431c44cf81279a86f46a1c8a",
+      "src/density/analysis.rs": "4c98ed1229068f9b05ed293d39d75f9e87921d55d050243cd56d537b96d1f09d",
+      "src/density/mod.rs": "0bf3a4de2695032a064ec177dc03b9abf3924b84f54fc2ce0fde0603d73f21b9",
+      "src/descriptors.rs": "e99c7e368a0aed176d4d6283d29955985f293b9967d4042401a2c6fa66601d66",
+      "src/digest.rs": "7518ebda69a0404b286aba9d0573db123f609ee14ea8ff44e227aa52d790487d",
+      "src/ensemble/input.rs": "4c46062839a915121b0c6a2e496006d6f5a940c08bf0da8418584d121e56665c",
+      "src/ensemble/mod.rs": "791490efd77e3befc00cc0bb2125f27490d36631cd881c8ced7359f7c0b1740e",
+      "src/ensemble/population.rs": "d04485e52a8bee0c3709126b175a3f3b00d5b93fa081af3a9eebb1762cb5fe80",
+      "src/ensemble/sensitivity.rs": "dfd51a2932421a44ba6cb463c0c2f6f982c955c6c6259d6f9db6a65049c5a4d6",
+      "src/ensemble/statistics.rs": "e077544f5c46049eb32d7ef708557b2c834dbba283ab8a4014d35d009d435a43",
+      "src/geometry/buried_volume.rs": "7b5bbc471bf9bb370aef34ecbaec1ed65dc2bef39fb7e95f4539e366fa55ce88",
+      "src/geometry/buried_volume/aggregation_remediation_tests.rs": "37467d6b38843c76ca007444a187d7b3b7314148b9a4b1052d0628cf47eca880",
+      "src/geometry/continuous_sterimol.rs": "ebbc3abb9597a876d8eb188515d1727f64f70206baae0878e12dc9b0d03906eb",
+      "src/geometry/continuous_volume.rs": "5dc9dea161e5988573226b7c6d9bcdbdb262a48a863d80f59591917d69915b47",
+      "src/geometry/continuous_volume/certified.rs": "8907d00c0eda50302c81c7c1ccdd88de12fb27fe8132e36f301ccdd7c6fa6e89",
+      "src/geometry/continuous_volume/geometric.rs": "dd2e857b5906c4eae69cbf0f37479d3d28af65c1e6f65ada2a43588d58adb47e",
+      "src/geometry/continuous_volume/regional.rs": "bac32946757023dfc414d85dec0ef986855e66eaf5aeae886e1bae76f8e850db",
+      "src/geometry/donor.rs": "8c167acea9f0b5d965b560896216f470b828660be9539cc2b88d400891f0e059",
+      "src/geometry/mod.rs": "ebd692aede5f7dea5f1f3d827dcafa9b2992ddad5c1ed3176e1a834b4f3eae4f",
+      "src/geometry/pyramidalization.rs": "af2d34aa23dac9ab05e5fbbeddb92a59cc9282e8ce64c201b66a09d6d17ca381",
+      "src/geometry/sterimol.rs": "221a4947a83a61fbb1f3b10661298bbce23935c1545388a2249c5f77982839c9",
+      "src/geometry/xyz.rs": "eb6cc172f5467667d10ff8164e1ee06aa4635c2f80626ab97af63b5d962c59f3",
+      "src/kinetics/eyring.rs": "b86300a11dc8fe07430bbd480b51df448d47295080219e47bb1b3e9f08d4b454",
+      "src/kinetics/mod.rs": "273fad2c13d5cae69bf98a80be34594344c7872cf973c2c9184a40adbc82a3d2",
+      "src/lib.rs": "e9736276f4dccfd1f9a9cce43c2e22a6ede3e87a4047166b5305e129503cc66f",
+      "src/main.rs": "f66dcf928f8c0cc681ad08aab50056ea25db6b130f92930be857c9a27543ecaa",
+      "src/model/dataset.rs": "09f0f42066d9df30cefeae885eb0beba69ae31cd2e6cce6880c85c5b83c14d37",
+      "src/model/domain.rs": "4ef296bf4bfbd0a67d6177b25466d3483c2e6b3fd29091913620371ad98ff270",
+      "src/model/domain_interval_cache_tests.rs": "9098b9cb5ead279d49a574b3214c9c4adffddf52faa05729b1b3f9d6bce30bde",
+      "src/model/evaluation.rs": "a0a959b6e93a145ecf7fbbedd08c9be98577b2646e04cba42d9c814acd3355f5",
+      "src/model/features.rs": "12a50e2f690a5975bd0eda62ce0910816414022bec8456b8cc6e1eea37d6ea4a",
+      "src/model/fit.rs": "e2d7bbfe803c2a3d58a2f3f7c0a4c71dea5aafcf38a1dba3b29c6c3bd0accd13",
+      "src/model/mod.rs": "1928c62a747e041e92b5ec1e5d086e39f20d1eb990d8683e3e5545cdeb9963c3",
+      "src/model/portable.rs": "6631f6792b1084f4aeb67a16e2425ce80bf98749f406613e0d6e31f074bf875b",
+      "src/model/regress.rs": "cc1939755b611150dc0c0faef6f2bc4da2fbdb3b8d8fa929c0a941fc11842260",
+      "src/model/training.rs": "b7febe7066c552ca3ac5c995ebf6f32c17d259fc33e7495587c95c17c77f1abf",
+      "src/output.rs": "4b8b3f2d333573cf667afa3b914d79e1d67d5e56ee435bda3ca10350a8a296d6",
+      "src/profiles.rs": "5bb01751c8e3f013f5f7e57e154ecee8216cad8e91d0939807afd89c85a48396",
+      "src/profiling.rs": "26f501150d25b199502fcb9d5493c45c5f4e7944db7898153814f9b12411109d",
+      "src/reaction.rs": "7095145631679cd9feeb071fb94a92585bf8e9ff50cedf1c0a9f46907e850c6b",
+      "src/storage/mod.rs": "7b8516382aa1529d7132a13ca92485512e2fbbdf2fc34e598000832809896a5f",
+      "src/storage/pack.rs": "80ffbb1e2a690b19b61f312a102db25d3e226250c49f8753328ab74b19f5710d",
+      "src/storage/schema.rs": "8648a358ef6b76426b267efc94364130cff7651928319f441ef01c936dd4a633",
+      "src/test_support.rs": "9eeb77f25eedc057c210b7055fcb7a89e2614b895be2974db94944ae7d638b06"
+    }
+  },
+  "historical_lanes_unchanged": 13,
+  "historical_rows_exact": 128021,
+  "independent_references": {
+    "references_inferred_v1": {
+      "commands": 9,
+      "interpretation": "Controller deliberately leaves scientific_pass false pending residual/convention interpretation; command success is not all-reference numerical equivalence.",
+      "scientific_pass": false
+    },
+    "references_topology_v1": {
+      "commands": 7,
+      "interpretation": "Controller deliberately leaves scientific_pass false pending residual/convention interpretation; command success is not all-reference numerical equivalence.",
+      "scientific_pass": false
+    }
+  },
+  "limits": [
+    "external primary not evaluated",
+    "source conflicts retained",
+    "reference convention residuals retained",
+    "four historical stringent numerical-budget failures retained"
+  ],
+  "new_pipeline_tests": 5,
+  "preparation_reproduction": {
+    "complete": true,
+    "generated_energies_exact": true,
+    "generated_geometries_exact": 178,
+    "runs": [
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "-c",
+          "import sys,json; sys.path.insert(0,'/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry'); from ingest import *; rows=phoss_rows()+nchem_rows(nchem_structures()); assert rows==json.loads((BASE/'ingestion_v2/observations.json').read_text()); print(len(rows))"
+        ],
+        "child_system_s": 0.140118,
+        "child_user_s": 0.694589,
+        "cumulative_children_maxrss_kib": 79108,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "returncode": 0,
+        "stage": "ingestion",
+        "started_utc": "2026-11-29T19:45:25.149046+00:00",
+        "timeout_s": 1800,
+        "wall_s": 0.8661033690000295
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "-c",
+          "import sys,json; sys.path.insert(0,'/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry'); from prepare_structures import *; expected=json.loads((BASE/'structure_audit_v2/audit.json').read_text()); wb=source_workbook(); actual=[audit(r['ligand_id'],wb) for r in expected]; assert actual==expected; print(len(actual))"
+        ],
+        "child_system_s": 0.09700899999999998,
+        "child_user_s": 3.6083129999999994,
+        "cumulative_children_maxrss_kib": 115152,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "returncode": 0,
+        "stage": "identity",
+        "started_utc": "2026-11-29T19:45:26.016101+00:00",
+        "timeout_s": 1800,
+        "wall_s": 3.72122959599983
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "-c",
+          "import sys,json; sys.path.insert(0,'/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry'); import generate_conformers as g; from pathlib import Path; g.BASE=Path('/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/preparation_profile_v1/workspace'); g.main()"
+        ],
+        "child_system_s": 0.06888900000000003,
+        "child_user_s": 5.12176,
+        "cumulative_children_maxrss_kib": 115152,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "returncode": 0,
+        "stage": "conformer_generation",
+        "started_utc": "2026-11-29T19:45:29.791839+00:00",
+        "timeout_s": 1800,
+        "wall_s": 5.273882534000222
+      },
+      {
+        "argv": [
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.venv/bin/python",
+          "-c",
+          "import sys,json; sys.path.insert(0,'/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/predictive_chemistry'); from features import main; import sys; sys.argv=['features','--input','/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/native_complete_v2/stdout.txt','--out','/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/predictive_chemistry/preparation_profile_v1/workspace/features']; main()"
+        ],
+        "child_system_s": 0.15800299999999995,
+        "child_user_s": 1.0184650000000008,
+        "cumulative_children_maxrss_kib": 194180,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "returncode": 0,
+        "stage": "feature_table",
+        "started_utc": "2026-11-29T19:45:35.066644+00:00",
+        "timeout_s": 1800,
+        "wall_s": 1.2175501370002166
+      }
+    ],
+    "scope": "Ordinary shared-machine load. Separate processes; child CPU time and per-process peak RSS; no performance superiority claim."
+  },
+  "production_diff": "",
+  "protocol_unchanged": true,
+  "result_artifacts_exact": 16
+}

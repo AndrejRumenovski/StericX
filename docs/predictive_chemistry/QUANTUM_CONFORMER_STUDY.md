@@ -37,7 +37,7 @@ per state. This small representation error is not called zero energy uncertainty
 
 DFT settings: PySCF RKS PBE, def2-SVP basis, automatic density-fitting auxiliary
 basis, grid level 3, SCF tolerance 10⁻⁹ Eh, at most 100 SCF cycles, two threads,
-2 GB configured memory and one-hour cap/state. Actual SCF wall times were
+2 GB configured memory and one-hour cap/state. Actual process wall times were
 30.42, 29.13, 30.90 and 32.39 s. All four converged. Within the two-state samples,
 the PBE energy gaps are 0.01883 kcal/mol for 21 and 0.36958 kcal/mol for 80.
 These small calculations do not validate PBE as a quantitative conformer-energy
@@ -73,6 +73,14 @@ The analysis stores 2,000 uniform relative-energy perturbations within ±0.5 and
 ±1 kcal/mol for each ensemble/temperature, seed 20261129, and the resulting
 descriptor intervals. Missing entropy, degeneracies and incomplete searches
 are larger conceptual limitations than the precision of the printed energy.
+
+For the new xTB ensembles at 298.15 K, the 95% descriptor ranges under the
+specified ±1 kcal/mol uniform perturbation have buried-volume widths of 0.654,
+1.375, 0.225, 0.086, 0.030 and 1.571 percentage points for 21, 80, 79, 15, 62
+and 64. Ligand 80's L range is 1.143 Å wide. These are simulation sensitivities
+to an assumed perturbation distribution, not confidence intervals for real
+solution populations. They show that energy uncertainty can exceed numerical
+integration uncertainty even within a small fixed conformer set.
 
 The matched-geometry H2 diagnostic compares MMFF94 and xTB weights on exactly
 the same retained xTB geometries. Nested leave-family-out ridge on the six new

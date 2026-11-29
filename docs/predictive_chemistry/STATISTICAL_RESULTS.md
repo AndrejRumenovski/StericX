@@ -28,8 +28,9 @@ experimental baseline is the training mean. No between-reaction pooling creates
 an artificial condition predictor. Source electronic features are predeclared
 P NBO charge, HOMO and LUMO energies, with source ensemble provenance.
 
-There are 23 retained models per endpoint, **92 fits and 3,151 held-out
-predictions** across model specifications. Ridge compares all feature groups;
+There are 23 retained models per endpoint, **92 model specifications and 3,151
+held-out predictions**. Nested validation entails multiple fits per specification.
+Ridge compares all feature groups;
 OLS, lasso, elastic net, two-component PLS, fixed random forest and fixed gradient
 boosting compare single versus mean-only five-feature panels. Lasso/elastic net
 have the same training-only selection structure; RF/boosting use fixed protocol

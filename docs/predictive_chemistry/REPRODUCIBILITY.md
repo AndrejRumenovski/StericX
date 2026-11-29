@@ -7,6 +7,13 @@ exactly in the local fresh replay; runtime fields are intentionally excluded fro
 scientific equality. Exact local replay is not a promise of bitwise equality
 across different CPU architectures, BLAS implementations or dependency versions.
 
+A separate committed-source checkout restored all 7,408 private-bundle files
+and recalculated the final feature tables and every model/fold/prediction exactly.
+This second check uses the frozen native calculations; the full native replay
+was completed independently in the original workspace. Its receipt and retained
+output hashes are in `restore_verification.json`. The duplicate temporary tree
+was removed after retaining its replay outputs beside the private bundle.
+
 ## Source versions
 
 | Commit | Accepted work |
@@ -17,6 +24,7 @@ across different CPU architectures, BLAS implementations or dependency versions.
 | `5f2394af` | Source-audited ingestion, structure and native research adapters |
 | `34c05ee2` | Structural conflicts and completed quantum diagnostics |
 | `a3b955fa` | Grouped predictive results, numerical sensitivity, coverage retry and unfavorable extrapolations |
+| `3c8bc923` | Full native/model replay, final reports, environment and regression audit |
 
 Subsequent commits add the reproducibility controllers, final reports and evidence
 seal; obtain their exact IDs with `git log -- docs/predictive_chemistry`.
@@ -35,6 +43,10 @@ source responses and geometries, actual energies, failed HTTP bodies and
 receipts, all native/model versions, fresh historical output rows, reference
 residuals and validation logs. Regenerable compiler targets, installed binaries
 and the duplicate unchanged engineering source tree are omitted explicitly.
+
+The frozen bundle contains **7,408 files**, 3,508,714,211 uncompressed bytes and
+751,489,509 compressed bytes. Its SHA-256 is
+`16f91ce373802f4c70449ca1b10178f08fe4c7be02700ee3951de52abc6ede6a`.
 
 The repository's `.gitignore` says third-party copyrighted source data are used
 locally and not redistributed. Accordingly, the private bundle containing
@@ -184,3 +196,9 @@ regression, not agreement between all descriptor conventions.
 stringent regional numerical-budget failures remain, as do unavailable original
 Boltzmann energies and all structural/error exclusions. Scientific applicability
 to chemistry is assessed separately in the final report.
+
+The final `campaign_seal.json` binds reviewed reports, controllers, derived
+results and manifests. Verify it with
+`python3 docs/predictive_chemistry/seal_campaign.py --verify`.
+[COMPLETION_AUDIT.md](COMPLETION_AUDIT.md) maps all requested phases to evidence
+and the remaining scientific limits.

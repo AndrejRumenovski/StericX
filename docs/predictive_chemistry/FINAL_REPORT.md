@@ -237,6 +237,8 @@ and source-retrieval failures remain available. Accepted improvements are in
 separate Git commits; no release or publication was made.
 
 The historical **128,021 observations across 13 lanes reproduce exactly**.
+The complete new native/feature/model replay also passes, and a separately restored
+checkout reproduces all final feature tables and statistical predictions.
 Rust tests pass on the current toolchain and Rust 1.85 after restoring unchanged
 runtime fixtures to the isolated source copy. Binding, research-pipeline,
 continuous-volume, regional, radius, thermodynamic and leakage tests are included.

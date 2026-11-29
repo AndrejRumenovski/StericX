@@ -38,6 +38,14 @@ charge, single-fragment, protonation/formula and encoded-center checks; 330 and
 **partially verified**, because archive/API agreement is not independent proof of
 experimental bottle identity or unencoded axial chirality.
 
+An additional distance-based check independently infers covalent connectivity
+from all 1,432 non-QPhos Cartesian geometries (RDKit, covalent-radius factor
+1.3). Every graph agrees with the encoded SDF bonds; no missing bonds or extra
+short contacts were detected. This supports geometrical consistency but does
+not certify energies, absolute chirality or catalytic relevance. The wide
+original-conformer volume ranges therefore cannot be dismissed simply as atom
+permutation errors.
+
 The audit calibrates encoded P handedness using ten independent stereo-constrained
 ETKDG embeddings per encoded reference, seed 20261129. Each exported conformer
 gets its own source-to-export graph mapping; non-P encoded stereocenters are

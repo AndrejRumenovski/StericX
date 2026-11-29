@@ -1,0 +1,131 @@
+{
+  "frame": "all three P-neighbor frames; unweighted profile average and invariant regional summaries; no absolute directional registration across unrelated ligands",
+  "panel_columns": {
+    "B_certified": [
+      "sterimol_l_certified_total_variant",
+      "sterimol_b1_certified_total_variant",
+      "sterimol_b5_certified_total_variant",
+      "percent_buried_volume_certified_total_variant",
+      "pyr_p_certified_total_variant"
+    ],
+    "B_single": [
+      "first_sterimol_l",
+      "first_sterimol_b1",
+      "first_sterimol_b5",
+      "first_percent_buried_volume",
+      "first_pyr_p"
+    ],
+    "C_ensemble": [
+      "minimum_sterimol_l",
+      "minimum_sterimol_b1",
+      "minimum_sterimol_b5",
+      "minimum_percent_buried_volume",
+      "minimum_pyr_p",
+      "maximum_sterimol_l",
+      "maximum_sterimol_b1",
+      "maximum_sterimol_b5",
+      "maximum_percent_buried_volume",
+      "maximum_pyr_p",
+      "mean_sterimol_l",
+      "mean_sterimol_b1",
+      "mean_sterimol_b5",
+      "mean_percent_buried_volume",
+      "mean_pyr_p",
+      "population_sd_sterimol_l",
+      "population_sd_sterimol_b1",
+      "population_sd_sterimol_b5",
+      "population_sd_percent_buried_volume",
+      "population_sd_pyr_p",
+      "range_sterimol_l",
+      "range_sterimol_b1",
+      "range_sterimol_b5",
+      "range_percent_buried_volume",
+      "range_pyr_p"
+    ],
+    "C_mean": [
+      "mean_sterimol_l",
+      "mean_sterimol_b1",
+      "mean_sterimol_b5",
+      "mean_percent_buried_volume",
+      "mean_pyr_p"
+    ],
+    "D_grid_single": [
+      "first_sterimol_l",
+      "first_sterimol_b1",
+      "first_sterimol_b5",
+      "first_percent_buried_volume",
+      "first_pyr_p",
+      "grid_first_quadrant_min_A3",
+      "grid_first_quadrant_max_A3",
+      "grid_first_adjacent_difference_max_A3",
+      "grid_first_octant_min_A3",
+      "grid_first_octant_max_A3",
+      "grid_first_octant_fraction_sd_pp"
+    ],
+    "D_mean": [
+      "mean_sterimol_l",
+      "mean_sterimol_b1",
+      "mean_sterimol_b5",
+      "mean_percent_buried_volume",
+      "mean_pyr_p",
+      "certified_mean_quadrant_min_A3",
+      "certified_mean_quadrant_max_A3",
+      "certified_mean_adjacent_difference_max_A3",
+      "certified_mean_octant_min_A3",
+      "certified_mean_octant_max_A3",
+      "certified_mean_octant_fraction_sd_pp"
+    ],
+    "D_single": [
+      "first_sterimol_l",
+      "first_sterimol_b1",
+      "first_sterimol_b5",
+      "first_percent_buried_volume",
+      "first_pyr_p",
+      "certified_first_quadrant_min_A3",
+      "certified_first_quadrant_max_A3",
+      "certified_first_adjacent_difference_max_A3",
+      "certified_first_octant_min_A3",
+      "certified_first_octant_max_A3",
+      "certified_first_octant_fraction_sd_pp"
+    ],
+    "E_single": [
+      "first_sterimol_l",
+      "first_sterimol_b1",
+      "first_sterimol_b5",
+      "first_percent_buried_volume",
+      "first_pyr_p",
+      "ball_3.0_percent",
+      "ball_3.5_percent",
+      "ball_4.0_percent",
+      "ball_4.5_percent",
+      "shell_3_3.5_percent",
+      "shell_3.5_4_percent",
+      "shell_4_4.5_percent"
+    ],
+    "G_combined": [
+      "mean_sterimol_l",
+      "mean_sterimol_b1",
+      "mean_sterimol_b5",
+      "mean_percent_buried_volume",
+      "mean_pyr_p",
+      "nbo_P_boltz",
+      "fmo_e_homo_boltz",
+      "fmo_e_lumo_boltz"
+    ],
+    "G_electronic": [
+      "nbo_P_boltz",
+      "fmo_e_homo_boltz",
+      "fmo_e_lumo_boltz"
+    ]
+  },
+  "units": {
+    "fmo_e_homo_boltz": "hartree",
+    "fmo_e_lumo_boltz": "hartree",
+    "nbo_P_boltz": "elementary charge",
+    "percent_buried_volume": "percentage points",
+    "pyr_p": "dimensionless",
+    "radius": "percentage points",
+    "regional": "as suffix: A3 occupied volume or pp regional occupied fraction",
+    "sterimol": "angstrom"
+  }
+}

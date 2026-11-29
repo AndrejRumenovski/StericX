@@ -66,3 +66,10 @@ duplicate is not reintroduced. This implementation correction was made before
 generated-versus-published predictive comparison. The six-ligand matched-geometry
 H2 diagnostic had already been run; its weighted populations are unaffected and
 it remains explicitly retrospective.
+11. Native profiles for 104, 327 and 340 exhausted 1,048,576 cells at 4.5 Å,
+with absolute total-volume bounds of 0.060–0.071 Å³. The complete-case v1
+model run excluded those three panels and is preserved. A source-locked retry
+for exactly these failed first-state profiles doubles the budget to 2,097,152
+cells while keeping the 0.05 Å³ tolerance, geometries, radii and frames unchanged.
+No descriptor or estimator is selected from the model outcomes. If successful,
+the all-admitted v2 run supersedes v1 for coverage; both model results remain.

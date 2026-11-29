@@ -97,12 +97,12 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                                 f64::from(opts.volume.sphere_radius),
                                 CertifiedVolumeOptions {
                                     absolute_tolerance: q["tolerance"].as_f64().unwrap_or(0.05),
-                                    max_cells: 1048576,
+                                    max_cells: q["budget"].as_u64().unwrap_or(1048576) as usize,
                                 },
                             )?;
                             let profile = if c.index == 0 || q["all_profiles"].as_bool().unwrap_or(false) {
                                 Some(prepared.compute_radius_profile(&[3.0, 3.5, 4.0, 4.5], CertifiedVolumeOptions {
-                                    absolute_tolerance: q["tolerance"].as_f64().unwrap_or(0.05), max_cells: 1048576,
+                                    absolute_tolerance: q["tolerance"].as_f64().unwrap_or(0.05), max_cells: q["budget"].as_u64().unwrap_or(1048576) as usize,
                                 })?)
                             } else { None };
                             regional.push(json!({"plane_atom_index":plane,"volumes":volumes,"radius_profile":profile}));

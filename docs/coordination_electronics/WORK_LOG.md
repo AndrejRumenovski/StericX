@@ -69,3 +69,30 @@ strict Clippy pass. Full Rust all-targets and 74 Python tests pass. The first
 historical replay build used an obsolete observer missing certified-API aliases;
 its failure is retained. A second build uses the already validated prior adapter.
 Hardware counters are inaccessible (perf_event_paranoid=4); no cycles/IPC claims.
+
+
+Historical replay now preserves all **128,021** parsed JSON outputs exactly.
+The first independent-reference replay used the new QC environment and stopped
+on the pinned-reference environment gate; the corrected run uses the existing
+`.venv` with exact original package versions. The new Rust suite also passes
+under Rust 1.85.0. The no-allocation WBO token parser saves 30/free or 110/metal
+allocations per sample call, with all 80 integrated outputs exactly unchanged
+apart from runtime fields. Corrected Valgrind runs pass Memcheck with zero errors;
+the failed first run could not load LD_PRELOAD interceptors through a path with
+spaces and is not valid memory-safety evidence. No suppression was introduced.
+
+The explicitly exploratory generated PdL ensemble lane started after the primary
+single-state results. It samples three fixed-seed ETKDG starting structures per
+eligible ligand, without reading responses. All 48 optimizations converged;
+two failed ligand-connectivity screens. A further six states have ambiguous
+short Pd-C contacts and are excluded from the P-only coordination panel before
+ensemble fitting. The remaining 40 states cover 15 ligands/370 matched responses.
+No states merge under the fixed RMSD+energy duplicate rule. Mean and approximate
+energy-weighted models are retained even when worse. No outcome-guided filtering.
+
+Ni(dppe)Cl2 GFN2 optimization converges with preserved organic connectivity, but
+shortens Ni-Cl markedly relative to the crystal. Isolated-dppe relaxation also
+converges but its 2.742 A P-P contact triggers an inferred-connectivity change;
+it is retained as an unresolved distance-heuristic conflict, not claimed ligand
+destruction. The initial crystal P-P separation is 2.943 A. No certificate of a
+vibrational minimum has been produced for these geometries.

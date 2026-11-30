@@ -9,6 +9,9 @@ def main():
     paths=[ROOT/'tests/data/electronic/water_pyscf.json',ROOT/'tests/data/electronic/oh_pyscf.json']
     paths+=sorted((BASE/'dft_v1').glob('*/electronic.json'))
     paths+=sorted((BASE/'response_refinement_v1').glob('*/electronic.json'))
+    paths+=sorted((BASE/'pd_source_sp_v1').glob('*/electronic.json'))
+    paths+=sorted(BASE.glob('ni_ciah_*/calculation/electronic.json'))
+    paths+=sorted((BASE/'ni_parallel_v1').glob('*/electronic.json'))
     sources=[json.loads(p.read_text()) for p in paths]
     payload=''.join(json.dumps(s)+'\n' for s in sources)
     proc=subprocess.run([str(ROOT/'target/release/examples/electronic_reference')],input=payload,text=True,capture_output=True,check=True)

@@ -29,7 +29,10 @@ def main():
         if s['polarizability']:
             tensor=np.asarray(s['polarizability']['tensor'])*(.529177210544**3 if s['polarizability']['unit']=='atomic_unit' else 1.)
             check(np.trace(tensor)/3,d['isotropic_polarizability_angstrom3'])
-            diagonal=np.diag(tensor);anisotropy=np.sqrt(((diagonal[0]-diagonal[1])**2+(diagonal[1]-diagonal[2])**2+(diagonal[2]-diagonal[0])**2+6*(tensor[0,1]**2+tensor[1,2]**2+tensor[2,0]**2))/2)
+            # Trace/Frobenius identity is independently evaluated with NumPy.
+            # The common three-off-diagonal shortcut assumes exact symmetry,
+            # unlike a real finite-field tensor accepted within a tolerance.
+            anisotropy=np.sqrt(1.5*np.einsum('ij,ij',tensor,tensor)-.5*np.trace(tensor)**2)
             check(anisotropy,d['anisotropy_polarizability_angstrom3'])
         else:assert d['isotropic_polarizability_angstrom3'] is None
         if s['electrostatic_potential']:

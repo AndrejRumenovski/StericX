@@ -121,8 +121,9 @@ pub fn parse_xtb_wbo(input: &str, n_atoms: usize) -> Result<BondOrders, Electron
         if line.trim().is_empty() {
             continue;
         }
-        let fields: Vec<_> = line.split_whitespace().collect();
-        if fields.len() != 3 {
+        let mut fields = line.split_whitespace();
+        let tokens = (fields.next(), fields.next(), fields.next(), fields.next());
+        let (Some(a), Some(b), Some(value), None) = tokens else {
             return Err(err(
                 "parse",
                 "wbo",
@@ -131,14 +132,14 @@ pub fn parse_xtb_wbo(input: &str, n_atoms: usize) -> Result<BondOrders, Electron
                     line_number + 1
                 ),
             ));
-        }
-        let a = fields[0]
+        };
+        let a = a
             .parse::<usize>()
             .map_err(|_| err("parse", "wbo", "invalid atom index"))?;
-        let b = fields[1]
+        let b = b
             .parse::<usize>()
             .map_err(|_| err("parse", "wbo", "invalid atom index"))?;
-        let value = fields[2]
+        let value = value
             .parse::<f64>()
             .map_err(|_| err("parse", "wbo", "invalid bond order"))?;
         require(

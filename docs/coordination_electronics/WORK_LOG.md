@@ -171,3 +171,12 @@ including the failed original tensor response; only runtime keys were excluded.
 The final report explicitly marks controlled timing pending: no quiet-window
 answer has arrived, and no confirmation is inferred from elapsed time. All
 scientific computation and engineering validation are otherwise complete.
+
+Completion audit found a feasible missing comparative performance control.
+Rebuilt the admitted three-radius wrapper against current Rust. Rejected a first
+build with dependency upgrades and a first preflight with a stale historical
+controller hash. Recovered the exact controller from 69faf820 and retained all
+other gate bindings; a lock-preserving build changes no production dependencies.
+Twelve preflight and 108 diagnostic executions reproduce all per-tool admitted
+outputs. Both quiet endpoints fail; no controlled/default-workflow claim follows.
+The full requirement audit keeps phase 19 pending and preserves all other limits.

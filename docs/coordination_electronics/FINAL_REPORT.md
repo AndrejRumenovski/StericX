@@ -263,6 +263,12 @@ fixtures, with no clear timing gain from the allocation optimization. Quiet
 pre/post gates fail, so these are not new controlled speed claims. **Controlled
 timing remains pending the explicitly requested quiet-window confirmation.**
 
+A completion-audit addendum adds 108 fresh common-grid comparisons against
+Morfeus and the DBSTEP occupancy-kernel workflow. All outputs match their
+admitted references; warmed diagnostic time ratios are about 99–108× on this
+specific twelve-conformer, three-radius task. Both quiet endpoints fail, so no
+controlled or default-workflow speed claim is made. [Full requirement audit](COMPLETION_AUDIT.md).
+
 ## 7. Hypothesis assessment
 
 | Hypothesis | Classification | Evidence and boundary |

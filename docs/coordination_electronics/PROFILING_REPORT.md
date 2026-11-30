@@ -29,8 +29,8 @@ such. Concurrent-job child CPU differences overlap and are not exclusive costs.
 
 Historical 34,296.4 files/s, 107.49× and 117.47× Morfeus ratios remain contextual
 references. They are not repeated as new results. Independent Morfeus/DBSTEP
-science comparisons use matched radii, coordinates and axes; no new comparable
-DBSTEP buried-volume timing workflow is claimed.
+science comparisons use matched radii, coordinates and axes; the additional common-lattice comparison below uses DBSTEP's occupancy kernel
+with shared points, not its default public grid/workflow.
 
 ## Profile evidence and accepted change
 
@@ -194,3 +194,57 @@ combined-workflow peaks are 10.62/12.37 MiB for free/metal fixtures. Complete
 original/final wall-time lists, MAD/ranges, CPU and RSS are in
 [benchmark_analysis.json](results/benchmark_analysis.json); every raw trial,
 affinity, host sample and fingerprint is archived. No unfavorable trial is removed.
+
+## Completion-audit addendum: fresh external comparison
+
+The completion audit identified the remaining need for a fresh comparative
+performance control. The historical twelve-conformer admission experiment is
+reused at R=2.5/3.5/4.5 Å and density=0.01(R/3.5)³: a 32-point-side lattice,
+three donor-plane orientations and matched atom/radius/center policies. This is
+not a constant-density profile. **DBSTEP receives shared points through its
+occupancy kernel; its default public workflow is not being timed.**
+
+A fresh wrapper links the current production Rust crate. Every dependency
+version/checksum matches the production Cargo.lock; only the wrapper package
+is added. Historical finite-grid source lines are unchanged (additions only).
+The exact prior gate controller is recovered from commit `69faf820`, before its
+later CLI path-parameter extension; every other gate binding matches. Its
+1,664,064 independent point decisions are historical evidence, not a new count.
+Fresh public outputs from all three tools match their admitted tool-specific
+references in twelve preflight executions and 108 timed executions. Native and
+external floating-point reduction conventions remain distinct.
+
+The first wrapper build was rejected because `generate-lockfile` upgraded
+compatible dependencies. A first preflight refused the historical controller hash
+mismatch. Both attempts are preserved. The corrected build uses lock-preserving
+Cargo metadata resolution and an explicit package/checksum assertion. No
+production code, source structure, numerical tolerance or prior gate was changed.
+
+Below are **ordinary-load diagnostics**, eight alternating measured tool trials
+plus a warmup per configuration. Pre/post activity was 0.3536/0.3625 busy cores,
+so neither quiet endpoint passed. Versions are Morfeus 0.8.0, DBSTEP 2.2.0,
+NumPy 2.5.4 and SciPy 1.18.1. All trials are retained.
+
+| Scope | Workers/threads | Rust median ± MAD, ms | Morfeus median ± MAD, ms | DBSTEP-kernel workflow median ± MAD, ms | Morfeus/Rust | DBSTEP-kernel/Rust |
+|---|---:|---:|---:|---:|---:|---:|
+| fresh_process | 1 | 6.948 ± 0.044 | 787.603 ± 9.583 | 756.418 ± 5.582 | 113.35× | 108.86× |
+| warm_workflow | 1 | 4.804 ± 0.010 | 520.402 ± 6.279 | 476.465 ± 9.740 | 108.34× | 99.19× |
+| fresh_process | 6 | 3.498 ± 0.045 | 810.285 ± 12.750 | 791.158 ± 8.484 | 231.65× | 226.18× |
+| warm_workflow | 6 | 1.035 ± 0.056 | 108.571 ± 7.276 | 108.637 ± 7.956 | 104.89× | 104.96× |
+
+Each warmed sample is the median of three twelve-profile loop times; each process
+also performs an untimed initial pass. Warm timers exclude interpreter/import
+and pool startup, whereas fresh-process timers include them. Reported process
+CPU/RSS still cover the entire process, including all passes. Peak RSS from
+wait4 is a process high-water statistic and **not aggregate multiprocessing-pool
+RSS**; no complete-pool memory ratio is claimed. Six-worker fresh-process ratios
+are strongly affected by Python process startup and are not kernel ratios.
+
+These results are separate from the historical 56-conformer and 1,000-calculation
+ratios. They do not establish universal speed, default-API equivalence, or quiet
+performance. The full external comparison record is
+[external_radius_comparison.json](results/external_radius_comparison.json).
+`external_radius_benchmark.py --phase timing --quiet-window-confirmed --output
+<fresh-directory>` prepares the same fixed comparison for the pending quiet run;
+it refuses a failed host gate. The combined native/external sequence takes about
+five to seven minutes based on these diagnostics.

@@ -40,8 +40,8 @@ raise `FileExistsError` instead of silently replacing records.
 The final documentation/evidence commits are discoverable with
 `git log --oneline -- docs/coordination_electronics`. Their own IDs are not
 embedded recursively into files they hash. `results/source_manifest.json`
-identifies every production source, test fixture, controller and lockfile by
-content hash; commit labels alone are not treated as input validation.
+seals the original report/evidence commit. `results/source_manifest_addendum_v1.json`
+seals the current completion audit and external-comparison additions; commit labels alone are not treated as input validation.
 
 ## Environment
 
@@ -179,3 +179,20 @@ Hash reproduction is stricter than numerical portability. Different BLAS,
 compiler, platform or quantum-program versions may produce small floating-point
 differences or different optimizer trajectories. Such a run needs independent
 tolerance/chemical validation and cannot be described as a bit-exact restoration.
+
+## Completion-audit performance supplement
+
+The original archives and source manifest remain unchanged. The separate
+`results/performance_supplement_manifest.json` identifies an additional verified
+bundle containing the newly built external control, exact prior admission
+witnesses, twelve preflight and 108 ordinary-load executions, dependency-drift
+rejection, controller-hash refusal and corrected pinned build. Restore it beside
+the original bundle; do not overwrite a nonidentical existing historical file.
+`prepare_external_control.py` and `external_radius_benchmark.py` reproduce this
+comparison. The latter requires the historical Git controller at `69faf820`;
+its recovered exact source is also preserved beside each new run.
+
+This addendum does not alter production descriptors, predictions, original
+molecular files or earlier raw evidence. The new source manifest documents the
+additional controllers and current reports. Controlled timing still requires the
+pending user confirmation and the unchanged host gate.

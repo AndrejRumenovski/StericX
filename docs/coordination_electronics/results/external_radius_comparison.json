@@ -1,0 +1,469 @@
+{
+  "runs": 108,
+  "preflight_runs": 12,
+  "all_scientific_values_exact": true,
+  "scope": "ordinary-load diagnostic",
+  "scientific_scope": "Matched finite-grid radius profile; distinct from a constant-density profile. DBSTEP occupancy kernel receives common points, not its default grid. Twelve prospectively selected conformers; do not generalize to all radii.",
+  "quiet_endpoints": false,
+  "host_preflight": {
+    "interval_seconds": 10.011629129001449,
+    "busy_core_equivalents": 0.35358880701497547,
+    "io_wait_core_equivalents": 0.005993030627372465,
+    "processes": [
+      {
+        "pid": 4841,
+        "name": "warp-terminal",
+        "core_equivalents": 0.1648083422527428
+      },
+      {
+        "pid": 2690,
+        "name": "gnome-shell",
+        "core_equivalents": 0.10887338973059979
+      },
+      {
+        "pid": 6688,
+        "name": "codex",
+        "core_equivalents": 0.061927983149515475
+      },
+      {
+        "pid": 4273,
+        "name": "Xwayland",
+        "core_equivalents": 0.01098722281684952
+      },
+      {
+        "pid": 6810,
+        "name": "codex",
+        "core_equivalents": 0.0069918690652678766
+      },
+      {
+        "pid": 836,
+        "name": "nvidia-modeset/kthread_q",
+        "core_equivalents": 0.005993030627372465
+      },
+      {
+        "pid": 4269,
+        "name": "brave",
+        "core_equivalents": 0.0029965153136862323
+      },
+      {
+        "pid": 2742,
+        "name": "nvidia-drm/timeline-6",
+        "core_equivalents": 0.0019976768757908217
+      },
+      {
+        "pid": 3143,
+        "name": "xdg-desktop-por",
+        "core_equivalents": 0.0019976768757908217
+      },
+      {
+        "pid": 4473,
+        "name": "mutter-x11-fram",
+        "core_equivalents": 0.0019976768757908217
+      },
+      {
+        "pid": 5118,
+        "name": "nvidia-drm/timeline-1e",
+        "core_equivalents": 0.0019976768757908217
+      },
+      {
+        "pid": 279,
+        "name": "kworker/3:2-events",
+        "core_equivalents": 0.0009988384378954108
+      },
+      {
+        "pid": 5195,
+        "name": "warp",
+        "core_equivalents": 0.0009988384378954108
+      },
+      {
+        "pid": 8214,
+        "name": "codex-code-mode",
+        "core_equivalents": 0.0009988384378954108
+      }
+    ],
+    "pressure_cpu": "some avg10=0.16 avg60=0.08 avg300=0.04 total=27467651\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "pressure_io": "some avg10=0.26 avg60=1.95 avg300=2.64 total=416565593\nfull avg10=0.26 avg60=1.86 avg300=2.54 total=392998211\n",
+    "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+    "quiet": false
+  },
+  "host_postflight": {
+    "interval_seconds": 10.012591151000379,
+    "busy_core_equivalents": 0.36254351598460294,
+    "io_wait_core_equivalents": 0.07690317005734003,
+    "processes": [
+      {
+        "pid": 4841,
+        "name": "warp-terminal",
+        "core_equivalents": 0.1627950223291743
+      },
+      {
+        "pid": 2690,
+        "name": "gnome-shell",
+        "core_equivalents": 0.11685286878842574
+      },
+      {
+        "pid": 6688,
+        "name": "codex",
+        "core_equivalents": 0.058925805628351445
+      },
+      {
+        "pid": 4273,
+        "name": "Xwayland",
+        "core_equivalents": 0.013982394555880006
+      },
+      {
+        "pid": 836,
+        "name": "nvidia-modeset/kthread_q",
+        "core_equivalents": 0.005992454809662859
+      },
+      {
+        "pid": 4269,
+        "name": "brave",
+        "core_equivalents": 0.0029962274048314294
+      },
+      {
+        "pid": 5118,
+        "name": "nvidia-drm/timeline-1e",
+        "core_equivalents": 0.0029962274048314294
+      },
+      {
+        "pid": 5195,
+        "name": "warp",
+        "core_equivalents": 0.0029962274048314294
+      },
+      {
+        "pid": 6810,
+        "name": "codex",
+        "core_equivalents": 0.0029962274048314294
+      },
+      {
+        "pid": 66,
+        "name": "migration/8",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 2326,
+        "name": "dbus-daemon",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 2742,
+        "name": "nvidia-drm/timeline-6",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 3143,
+        "name": "xdg-desktop-por",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 4473,
+        "name": "mutter-x11-fram",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 8214,
+        "name": "codex-code-mode",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 72187,
+        "name": "kworker/u48:4-events_unbound",
+        "core_equivalents": 0.0009987424682771431
+      },
+      {
+        "pid": 79932,
+        "name": "python3",
+        "core_equivalents": 0.0009987424682771431
+      }
+    ],
+    "pressure_cpu": "some avg10=0.52 avg60=0.68 avg300=0.22 total=28468021\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "pressure_io": "some avg10=6.20 avg60=2.97 avg300=2.46 total=418632849\nfull avg10=5.99 avg60=2.87 avg300=2.37 total=395027680\n",
+    "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+    "quiet": false,
+    "artifact_flush": {
+      "scope": "Benchmark artifacts only; fsync outside every measured interval; no cache eviction.",
+      "directory": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/external_radius_diagnostic_v1",
+      "files": 438,
+      "directories": 110,
+      "file_bytes_observed": 2103368,
+      "nonregular_files_skipped": 0,
+      "elapsed_seconds": 5.402794101000836
+    }
+  },
+  "environment": {
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "packages": {
+      "cclib": "1.8.1",
+      "dbstep": "2.2.0",
+      "fire": "0.7.1",
+      "iniconfig": "2.3.1",
+      "morfeus-ml": "0.8.0",
+      "numpy": "2.5.4",
+      "packaging": "26.3",
+      "periodictable": "2.1.0",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "scipy": "1.18.1",
+      "termcolor": "3.3.0"
+    },
+    "modules": {
+      "morfeus.buried_volume": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/reference/venv/lib/python3.12/site-packages/morfeus/buried_volume.py",
+      "morfeus.geometry": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/reference/venv/lib/python3.12/site-packages/morfeus/geometry.py",
+      "dbstep.sterics": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/reference/venv/lib/python3.12/site-packages/dbstep/sterics.py"
+    }
+  },
+  "summary": [
+    {
+      "config": {
+        "count": 12,
+        "threads": 1,
+        "scope": "fresh_process"
+      },
+      "stats": {
+        "native": {
+          "seconds": [
+            0.017845423,
+            0.006989731,
+            0.00694657,
+            0.006950067,
+            0.006889433,
+            0.006901946,
+            0.007204746,
+            0.006929869
+          ],
+          "median_s": 0.0069483185,
+          "mad_s": 4.389249999999997e-05,
+          "profiles_per_second": 1727.0365484829172,
+          "median_process_cpu_s": 0.0064835,
+          "median_process_peak_rss_bytes": 3760128.0
+        },
+        "morfeus": {
+          "seconds": [
+            0.809398495,
+            0.792102077,
+            0.783639491,
+            0.772935777,
+            0.771826037,
+            0.771022734,
+            0.79156731,
+            0.792048154
+          ],
+          "median_s": 0.7876034005,
+          "mad_s": 0.009583149999999985,
+          "profiles_per_second": 15.236094705002483,
+          "median_process_cpu_s": 0.7872764999999999,
+          "median_process_peak_rss_bytes": 81743872.0
+        },
+        "dbstep": {
+          "seconds": [
+            0.758428249,
+            0.779121524,
+            0.757777785,
+            0.755057974,
+            0.745621724,
+            0.74726521,
+            0.779567475,
+            0.754931154
+          ],
+          "median_s": 0.7564178795000001,
+          "mad_s": 0.005581519500000021,
+          "profiles_per_second": 15.864246900049643,
+          "median_process_cpu_s": 0.7560905,
+          "median_process_peak_rss_bytes": 81264640.0
+        }
+      },
+      "morfeus_over_native": 113.35165486441072,
+      "dbstep_kernel_workflow_over_native": 108.8634436518706
+    },
+    {
+      "config": {
+        "count": 12,
+        "threads": 1,
+        "scope": "warm_workflow"
+      },
+      "stats": {
+        "native": {
+          "seconds": [
+            0.004786623,
+            0.00480045,
+            0.004867055,
+            0.00480069,
+            0.004803515,
+            0.005087179,
+            0.004863378,
+            0.004803615
+          ],
+          "median_s": 0.004803565,
+          "mad_s": 1.002849999999977e-05,
+          "profiles_per_second": 2498.144607182374,
+          "median_process_cpu_s": 0.021783999999999998,
+          "median_process_peak_rss_bytes": 3741696.0
+        },
+        "morfeus": {
+          "seconds": [
+            0.497744725,
+            0.489084409,
+            0.498587823,
+            0.517831078,
+            0.528456767,
+            0.522972169,
+            0.5233552,
+            0.524904417
+          ],
+          "median_s": 0.5204016235,
+          "mad_s": 0.006278968500000037,
+          "profiles_per_second": 23.059113304245873,
+          "median_process_cpu_s": 2.3879729999999997,
+          "median_process_peak_rss_bytes": 81797120.0
+        },
+        "dbstep": {
+          "seconds": [
+            0.472501564,
+            0.456513468,
+            0.468084687,
+            0.454622197,
+            0.488997715,
+            0.486346584,
+            0.48606308,
+            0.48042847
+          ],
+          "median_s": 0.476465017,
+          "mad_s": 0.009739815000000013,
+          "profiles_per_second": 25.185479671847556,
+          "median_process_cpu_s": 2.19266,
+          "median_process_peak_rss_bytes": 81567744.0
+        }
+      },
+      "morfeus_over_native": 108.33654244295641,
+      "dbstep_kernel_workflow_over_native": 99.18987606080067
+    },
+    {
+      "config": {
+        "count": 12,
+        "threads": 6,
+        "scope": "fresh_process"
+      },
+      "stats": {
+        "native": {
+          "seconds": [
+            0.003455968,
+            0.003930491,
+            0.0034944,
+            0.003501483,
+            0.003545776,
+            0.003618764,
+            0.003474322,
+            0.003432684
+          ],
+          "median_s": 0.0034979415,
+          "mad_s": 4.4904000000000124e-05,
+          "profiles_per_second": 3430.5891050493556,
+          "median_process_cpu_s": 0.0119375,
+          "median_process_peak_rss_bytes": 7753728.0
+        },
+        "morfeus": {
+          "seconds": [
+            0.805517057,
+            0.806873801,
+            0.827949316,
+            0.798516915,
+            0.791845253,
+            0.813696498,
+            0.828581858,
+            0.824017343
+          ],
+          "median_s": 0.8102851495,
+          "mad_s": 0.012750213999999982,
+          "profiles_per_second": 14.809601295796673,
+          "median_process_cpu_s": 3.1428165,
+          "median_process_peak_rss_bytes": 81633280.0
+        },
+        "dbstep": {
+          "seconds": [
+            0.814260811,
+            0.791617424,
+            0.797267763,
+            0.790698383,
+            0.779441436,
+            0.777725967,
+            0.794134804,
+            0.780300023
+          ],
+          "median_s": 0.7911579035,
+          "mad_s": 0.008483870000000004,
+          "profiles_per_second": 15.167642194956597,
+          "median_process_cpu_s": 3.1180925,
+          "median_process_peak_rss_bytes": 81477632.0
+        }
+      },
+      "morfeus_over_native": 231.64628382149903,
+      "dbstep_kernel_workflow_over_native": 226.17814034339912
+    },
+    {
+      "config": {
+        "count": 12,
+        "threads": 6,
+        "scope": "warm_workflow"
+      },
+      "stats": {
+        "native": {
+          "seconds": [
+            0.001021574,
+            0.000977391,
+            0.001048535,
+            0.00097155,
+            0.001155155,
+            0.001057772,
+            0.000976589,
+            0.001089411
+          ],
+          "median_s": 0.0010350544999999998,
+          "mad_s": 5.601e-05,
+          "profiles_per_second": 11593.592414698938,
+          "median_process_cpu_s": 0.028677,
+          "median_process_peak_rss_bytes": 8181760.0
+        },
+        "morfeus": {
+          "seconds": [
+            0.09985713,
+            0.102732804,
+            0.105673963,
+            0.110072144,
+            0.11951784,
+            0.118972474,
+            0.107070652,
+            0.11963959
+          ],
+          "median_s": 0.108571398,
+          "mad_s": 0.007276431,
+          "profiles_per_second": 110.5263469113661,
+          "median_process_cpu_s": 4.885782000000001,
+          "median_process_peak_rss_bytes": 81917952.0
+        },
+        "dbstep": {
+          "seconds": [
+            0.102346017,
+            0.1100701,
+            0.120791148,
+            0.112902574,
+            0.099016917,
+            0.09729245,
+            0.107204494,
+            0.119306031
+          ],
+          "median_s": 0.108637297,
+          "mad_s": 0.007955829999999997,
+          "profiles_per_second": 110.45930202037336,
+          "median_process_cpu_s": 4.7396650000000005,
+          "median_process_peak_rss_bytes": 81569792.0
+        }
+      },
+      "morfeus_over_native": 104.89437802550495,
+      "dbstep_kernel_workflow_over_native": 104.95804520438297
+    }
+  ],
+  "journal_sha256": "775e7eed87fffb7a74af33c7a50ed1cb3ad05fc30ef7922602c4c3d953c79885"
+}

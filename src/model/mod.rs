@@ -15,7 +15,7 @@
 //! [`evaluation::score_frozen_predictions`] for everything else.
 
 pub mod dataset;
-mod domain;
+pub(crate) mod domain;
 pub mod evaluation;
 mod features;
 mod fit;

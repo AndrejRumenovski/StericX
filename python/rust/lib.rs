@@ -287,10 +287,51 @@ fn _native(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<EnsembleEngine>()?;
     m.add_class::<DensityEngine>()?;
     m.add_function(wrap_pyfunction!(batch, m)?)?;
+    m.add_function(wrap_pyfunction!(molecular_features, m)?)?;
+    m.add_function(wrap_pyfunction!(assess_feature_domain, m)?)?;
+    m.add_function(wrap_pyfunction!(molecular_feature_ensemble, m)?)?;
     m.add("InputError", m.py().get_type::<InputError>())?;
     m.add("PopulationError", m.py().get_type::<PopulationError>())?;
     m.add("CalculationError", m.py().get_type::<CalculationError>())?;
     m.add("DensityError", m.py().get_type::<DensityError>())?;
     m.add("__version__", env!("CARGO_PKG_VERSION"))?;
     Ok(())
+}
+
+#[pyfunction]
+fn molecular_feature_ensemble(py: Python<'_>, requests_json: &str, correspondence: &str, weighting_json: &str) -> PyResult<String> {
+    use steric_x::featurization::{FeatureRequest,FeatureWeighting,extract_batch,aggregate_features};
+    let requests: Vec<FeatureRequest> = decode(requests_json)?;
+    let weighting: FeatureWeighting = decode(weighting_json)?;
+    py.detach(|| {
+        let rows=extract_batch(&requests).into_iter().collect::<Result<Vec<_>,_>>().map_err(CalculationError::new_err)?;
+        encode(&aggregate_features(&rows,correspondence,&weighting).map_err(CalculationError::new_err)?)
+    })
+}
+
+#[pyfunction]
+fn assess_feature_domain(py: Python<'_>, feature_names: Vec<String>, training_json: &str, candidates_json: &str, shrinkage: f64, quantile: f64) -> PyResult<String> {
+    let training: Vec<steric_x::reliability::DomainPoint> = decode(training_json)?;
+    let candidates: Vec<steric_x::reliability::DomainPoint> = decode(candidates_json)?;
+    py.detach(|| {
+        let domain = steric_x::reliability::FeatureDomainModel::fit(feature_names, &training, shrinkage, quantile).map_err(InputError::new_err)?;
+        let assessments = candidates.iter().map(|r|domain.assess(&r.values,&r.family)).collect::<Vec<_>>();
+        encode(&serde_json::json!({"training_domain":domain,"assessments":assessments}))
+    })
+}
+
+/// One GIL release and one explicit Rayon pool for an integrated request batch.
+#[pyfunction]
+fn molecular_features(py: Python<'_>, requests_json: &str, threads: Option<usize>) -> PyResult<String> {
+    let requests: Vec<steric_x::featurization::FeatureRequest> = decode(requests_json)?;
+    if threads == Some(0) { return Err(InputError::new_err("threads must be positive")); }
+    py.detach(|| {
+        let work = || steric_x::featurization::extract_batch(&requests);
+        let rows = match threads {
+            Some(n) => rayon::ThreadPoolBuilder::new().num_threads(n).build()
+                .map_err(|e|InputError::new_err(e.to_string()))?.install(work),
+            None => work(),
+        };
+        encode(&rows)
+    })
 }

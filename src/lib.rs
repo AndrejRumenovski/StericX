@@ -3,7 +3,12 @@
 
 pub mod coordination;
 pub mod electronic;
+pub mod featurization;
+pub mod reliability;
+// The shared binary helper also contains a file-hashing entry point unused here.
 pub mod density;
+#[allow(dead_code)]
+mod digest;
 pub mod ensemble;
 pub mod geometry;
 pub mod kinetics;

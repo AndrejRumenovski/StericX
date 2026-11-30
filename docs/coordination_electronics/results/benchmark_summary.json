@@ -1,0 +1,1668 @@
+{
+  "bindings": {
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/parser_control_build_v2/benchmark": "c32c80707f869a6f51f5ff45d8133a91f450397cef5cf9ec6f7871bfaa48ef4b",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/performance_build/baseline_stericx": "104a1db502c78bbd6007c0f9b9f3fbd7f3e5a5d0dcaf51098fdf5e314e316168",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/performance_build/final_combined": "9b5530a8e8721124d07ef62459bd732d7c3e119c9b45d6ad423665684fbbd294",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/performance_build/final_stericx": "b37384235cda4194bb181f5d7768d7d0d3d73ff8c4ffeeccf1c31bd937192ac5",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/profiling_baseline/free.json": "3465bd675b6c27e972fa7a9e72da580558a1f3c002c07ebdaf6de50eeb2026b4",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/profiling_baseline/metal.json": "69d30c8eaba73064a71b4d3e95e79f676a538e5bcc8bd476deb131b9798c1954",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/profiling/scientifically_validated_optimization/corrected_workloads_v2/workloads/manifest.json": "a1041cc07fc5583c33d2a7cf584dbc638866c64bdd0b64e3720ef83cc85e1e6a",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/controlled_benchmarks.py": "98d75560bd52bb90aeead32223f287c4c6dcb6ab949f10e9aad393455e40be44"
+  },
+  "complete": true,
+  "host_postflight": {
+    "artifact_flush": {
+      "directories": 537,
+      "directory": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/benchmark_diagnostic_v1",
+      "elapsed_seconds": 15.013599785001134,
+      "file_bytes_observed": 617087137,
+      "files": 2022,
+      "nonregular_files_skipped": 0,
+      "scope": "Benchmark artifacts only; fsync outside every measured interval; no cache eviction."
+    },
+    "busy_core_equivalents": 0.3186212346739968,
+    "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+    "interval_seconds": 10.01188763600112,
+    "io_wait_core_equivalents": 0.025969128844902562,
+    "pressure_cpu": "some avg10=0.05 avg60=0.68 avg300=0.33 total=26077410\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "pressure_io": "some avg10=11.93 avg60=8.18 avg300=3.63 total=396231999\nfull avg10=11.75 avg60=8.05 avg300=3.55 total=373454771\n",
+    "processes": [
+      {
+        "core_equivalents": 0.14482783394272583,
+        "name": "warp-terminal",
+        "pid": 4841
+      },
+      {
+        "core_equivalents": 0.10986939126689546,
+        "name": "gnome-shell",
+        "pid": 2690
+      },
+      {
+        "core_equivalents": 0.04794300709828165,
+        "name": "codex",
+        "pid": 6688
+      },
+      {
+        "core_equivalents": 0.011985751774570412,
+        "name": "Xwayland",
+        "pid": 4273
+      },
+      {
+        "core_equivalents": 0.010986939126689545,
+        "name": "nvidia-modeset/kthread_q",
+        "pid": 836
+      },
+      {
+        "core_equivalents": 0.005992875887285206,
+        "name": "codex",
+        "pid": 6810
+      },
+      {
+        "core_equivalents": 0.003995250591523471,
+        "name": "brave",
+        "pid": 4269
+      },
+      {
+        "core_equivalents": 0.002996437943642603,
+        "name": "warp",
+        "pid": 5195
+      },
+      {
+        "core_equivalents": 0.0019976252957617357,
+        "name": "python3",
+        "pid": 73827
+      },
+      {
+        "core_equivalents": 0.0009988126478808678,
+        "name": "nvidia-drm/timeline-6",
+        "pid": 2742
+      },
+      {
+        "core_equivalents": 0.0009988126478808678,
+        "name": "brave",
+        "pid": 4019
+      },
+      {
+        "core_equivalents": 0.0009988126478808678,
+        "name": "nvidia-drm/timeline-1e",
+        "pid": 5118
+      },
+      {
+        "core_equivalents": 0.0009988126478808678,
+        "name": "kworker/u48:1-events_unbound",
+        "pid": 14422
+      }
+    ],
+    "quiet": false
+  },
+  "host_preflight": {
+    "busy_core_equivalents": 0.34758212151465134,
+    "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+    "interval_seconds": 10.012022439000248,
+    "io_wait_core_equivalents": 0.044945963988963535,
+    "pressure_cpu": "some avg10=0.00 avg60=0.00 avg300=0.00 total=24160630\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "pressure_io": "some avg10=5.86 avg60=3.19 avg300=2.40 total=388326442\nfull avg10=5.77 avg60=3.12 avg300=2.33 total=365697072\n",
+    "processes": [
+      {
+        "core_equivalents": 0.14981987996321178,
+        "name": "warp-terminal",
+        "pid": 4841
+      },
+      {
+        "core_equivalents": 0.105872715174003,
+        "name": "gnome-shell",
+        "pid": 2690
+      },
+      {
+        "core_equivalents": 0.04794236158822777,
+        "name": "codex",
+        "pid": 6688
+      },
+      {
+        "core_equivalents": 0.017978385595585414,
+        "name": "codex",
+        "pid": 6810
+      },
+      {
+        "core_equivalents": 0.010986791197302198,
+        "name": "Xwayland",
+        "pid": 4273
+      },
+      {
+        "core_equivalents": 0.005992795198528471,
+        "name": "nvidia-modeset/kthread_q",
+        "pid": 836
+      },
+      {
+        "core_equivalents": 0.0029963975992642355,
+        "name": "brave",
+        "pid": 4269
+      },
+      {
+        "core_equivalents": 0.0019975983995094903,
+        "name": "nvidia-drm/timeline-6",
+        "pid": 2742
+      },
+      {
+        "core_equivalents": 0.0019975983995094903,
+        "name": "nvidia-drm/timeline-1e",
+        "pid": 5118
+      },
+      {
+        "core_equivalents": 0.0019975983995094903,
+        "name": "warp",
+        "pid": 5195
+      },
+      {
+        "core_equivalents": 0.0019975983995094903,
+        "name": "python3",
+        "pid": 73827
+      },
+      {
+        "core_equivalents": 0.0009987991997547452,
+        "name": "rcu_preempt",
+        "pid": 15
+      },
+      {
+        "core_equivalents": 0.0009987991997547452,
+        "name": "migration/11",
+        "pid": 84
+      },
+      {
+        "core_equivalents": 0.0009987991997547452,
+        "name": "systemd-resolve",
+        "pid": 593
+      }
+    ],
+    "quiet": false
+  },
+  "pairs": 8,
+  "quiet_endpoints": false,
+  "scope": "ordinary-load diagnostic",
+  "summary": [
+    {
+      "baseline_over_final": 0.9940835082098325,
+      "final_calculations_per_second": 5412.412546648834,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00014603000000000012,
+          "max_s": 0.011926477,
+          "median_s": 0.010285372000000001,
+          "min_s": 0.009998127,
+          "seconds": [
+            0.011926477,
+            0.009998127,
+            0.010723432,
+            0.010143249,
+            0.010165722,
+            0.010185239,
+            0.010385505,
+            0.010435309
+          ]
+        },
+        "final": {
+          "mad_s": 0.00023496150000000028,
+          "max_s": 0.018653885,
+          "median_s": 0.0103465875,
+          "min_s": 0.01001599,
+          "seconds": [
+            0.01029214,
+            0.01001599,
+            0.018653885,
+            0.01210329,
+            0.010265259,
+            0.010160403,
+            0.010401035,
+            0.010630326
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.002506912344251,
+      "final_calculations_per_second": 6420.345920077914,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.01025183399999996,
+          "max_s": 1.574486575,
+          "median_s": 1.561453113,
+          "min_s": 1.544015758,
+          "seconds": [
+            1.55180201,
+            1.56687907,
+            1.566998224,
+            1.5495766,
+            1.574486575,
+            1.544015758,
+            1.556027156,
+            1.572305678
+          ]
+        },
+        "final": {
+          "mad_s": 0.003914791499999959,
+          "max_s": 1.587265567,
+          "median_s": 1.5575484755,
+          "min_s": 1.542421467,
+          "seconds": [
+            1.560346098,
+            1.559780353,
+            1.559208697,
+            1.587265567,
+            1.549142082,
+            1.542421467,
+            1.555888254,
+            1.552516515
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0008995300140133,
+      "final_calculations_per_second": 8607.94271783033,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.000110794,
+          "max_s": 0.011328472,
+          "median_s": 0.0065114715,
+          "min_s": 0.006355487,
+          "seconds": [
+            0.007041529,
+            0.011328472,
+            0.006355487,
+            0.006453071,
+            0.006502314,
+            0.006520629,
+            0.006681291,
+            0.006445868
+          ]
+        },
+        "final": {
+          "mad_s": 4.200350000000026e-05,
+          "max_s": 0.007064803,
+          "median_s": 0.0065056195,
+          "min_s": 0.006312396,
+          "seconds": [
+            0.006527532,
+            0.006482677,
+            0.006809022,
+            0.006312396,
+            0.006494028,
+            0.007064803,
+            0.006517211,
+            0.006444555
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0104263952548904,
+      "final_calculations_per_second": 12195.121393515788,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.010540728499999985,
+          "max_s": 0.851372872,
+          "median_s": 0.828549682,
+          "min_s": 0.797309061,
+          "seconds": [
+            0.851372872,
+            0.842628346,
+            0.838525842,
+            0.822253531,
+            0.817444385,
+            0.824236085,
+            0.832863279,
+            0.797309061
+          ]
+        },
+        "final": {
+          "mad_s": 0.018431943499999992,
+          "max_s": 0.873642166,
+          "median_s": 0.8200000375000001,
+          "min_s": 0.800891877,
+          "seconds": [
+            0.846461003,
+            0.838590865,
+            0.873642166,
+            0.801726978,
+            0.800891877,
+            0.821693957,
+            0.818306118,
+            0.808924754
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.1296019080679838,
+      "final_calculations_per_second": 11131.32418232473,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0012394740000000004,
+          "max_s": 0.020457882,
+          "median_s": 0.0056828555,
+          "min_s": 0.004369006,
+          "seconds": [
+            0.004842638,
+            0.004517757,
+            0.006014074,
+            0.020457882,
+            0.012240689,
+            0.004369006,
+            0.01430685,
+            0.005351637
+          ]
+        },
+        "final": {
+          "mad_s": 0.00040112549999999974,
+          "max_s": 0.016312466,
+          "median_s": 0.005030848,
+          "min_s": 0.004477712,
+          "seconds": [
+            0.005075517,
+            0.006196268,
+            0.00458838,
+            0.004477712,
+            0.004671065,
+            0.005350625,
+            0.004986179,
+            0.016312466
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 0.9950169374683194,
+      "final_calculations_per_second": 22943.333172248193,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.006902823000000002,
+          "max_s": 0.448004165,
+          "median_s": 0.43368456099999997,
+          "min_s": 0.424525886,
+          "seconds": [
+            0.43043402,
+            0.436383543,
+            0.441742044,
+            0.424525886,
+            0.430985579,
+            0.427936398,
+            0.448004165,
+            0.442749571
+          ]
+        },
+        "final": {
+          "mad_s": 0.006825107000000025,
+          "max_s": 0.451739959,
+          "median_s": 0.435856461,
+          "min_s": 0.422039725,
+          "seconds": [
+            0.431683063,
+            0.440029859,
+            0.448881087,
+            0.422039725,
+            0.443041993,
+            0.430525563,
+            0.429391779,
+            0.451739959
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 1.056266912429209,
+      "final_calculations_per_second": 14515.576963727517,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0002860739999999999,
+          "max_s": 0.006100417,
+          "median_s": 0.004074998,
+          "min_s": 0.003647037,
+          "seconds": [
+            0.003647037,
+            0.004336756,
+            0.003804403,
+            0.006100417,
+            0.004193196,
+            0.0039568,
+            0.004494193,
+            0.003773445
+          ]
+        },
+        "final": {
+          "mad_s": 0.00013605150000000005,
+          "max_s": 0.004657069,
+          "median_s": 0.0038579245,
+          "min_s": 0.003700739,
+          "seconds": [
+            0.003848848,
+            0.003700739,
+            0.003867001,
+            0.003743007,
+            0.004657069,
+            0.003808081,
+            0.004253719,
+            0.004611874
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.009162742617414,
+      "final_calculations_per_second": 32908.568562451364,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.006658061999999992,
+          "max_s": 0.43417778,
+          "median_s": 0.3066565295,
+          "min_s": 0.295146156,
+          "seconds": [
+            0.317250257,
+            0.43417778,
+            0.295146156,
+            0.306513931,
+            0.42552095,
+            0.303934133,
+            0.305277283,
+            0.306799128
+          ]
+        },
+        "final": {
+          "mad_s": 0.006832439999999995,
+          "max_s": 0.445965065,
+          "median_s": 0.3038722265,
+          "min_s": 0.296756929,
+          "seconds": [
+            0.299472663,
+            0.445965065,
+            0.304525296,
+            0.420924414,
+            0.430349261,
+            0.297322644,
+            0.303219157,
+            0.296756929
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.0558742818224465,
+      "final_calculations_per_second": 168298.86836177512,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0008258354999999828,
+          "max_s": 0.129752893,
+          "median_s": 0.12547609999999998,
+          "min_s": 0.123648969,
+          "seconds": [
+            0.128188356,
+            0.124425341,
+            0.123648969,
+            0.124875188,
+            0.125114169,
+            0.125838031,
+            0.129752893,
+            0.125902733
+          ]
+        },
+        "final": {
+          "mad_s": 0.0005767105000000078,
+          "max_s": 0.121907781,
+          "median_s": 0.118836212,
+          "min_s": 0.117907969,
+          "seconds": [
+            0.121907781,
+            0.11891214,
+            0.119439312,
+            0.118760284,
+            0.11799887,
+            0.11830195,
+            0.117907969,
+            0.119386533
+          ]
+        }
+      },
+      "task": {
+        "count": 20000,
+        "kind": "integrated",
+        "mode": "xyz",
+        "molecule": "free",
+        "name": "free_xyz",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0062713096137652,
+      "final_calculations_per_second": 59975.341737997835,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0014865384999999953,
+          "max_s": 0.085562513,
+          "median_s": 0.083890419,
+          "min_s": 0.082156779,
+          "seconds": [
+            0.085562513,
+            0.085291312,
+            0.085494505,
+            0.084807661,
+            0.082973177,
+            0.082476422,
+            0.082331339,
+            0.082156779
+          ]
+        },
+        "final": {
+          "mad_s": 0.0013611680000000029,
+          "max_s": 0.087308861,
+          "median_s": 0.083367595,
+          "min_s": 0.081805088,
+          "seconds": [
+            0.085931598,
+            0.087308861,
+            0.08384041,
+            0.085997441,
+            0.082603842,
+            0.08289478,
+            0.081805088,
+            0.082207766
+          ]
+        }
+      },
+      "task": {
+        "count": 5000,
+        "kind": "integrated",
+        "mode": "electronic",
+        "molecule": "free",
+        "name": "free_electronic",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0019135881394814,
+      "final_calculations_per_second": 8377.094787841153,
+      "stats": {
+        "baseline": {
+          "mad_s": 9.305500000000161e-05,
+          "max_s": 0.06215659,
+          "median_s": 0.059800779,
+          "min_s": 0.059173082,
+          "seconds": [
+            0.059173082,
+            0.059682712,
+            0.059796576,
+            0.059757221,
+            0.059804982,
+            0.059868822,
+            0.06215659,
+            0.061955551
+          ]
+        },
+        "final": {
+          "mad_s": 0.0003366189999999998,
+          "max_s": 0.061540781,
+          "median_s": 0.0596865635,
+          "min_s": 0.059266929,
+          "seconds": [
+            0.059275785,
+            0.059266929,
+            0.059650421,
+            0.059949023,
+            0.059704833,
+            0.059668294,
+            0.061540781,
+            0.060454756
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "geometry",
+        "molecule": "free",
+        "name": "free_geometry",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0030027552775251,
+      "final_calculations_per_second": 6304.362557737637,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003292650000000022,
+          "max_s": 0.082645591,
+          "median_s": 0.0795483085,
+          "min_s": 0.07905556,
+          "seconds": [
+            0.082645591,
+            0.079341679,
+            0.079474199,
+            0.07905556,
+            0.079280755,
+            0.079622418,
+            0.079939285,
+            0.080888392
+          ]
+        },
+        "final": {
+          "mad_s": 0.00018059449999999894,
+          "max_s": 0.081894065,
+          "median_s": 0.0793101595,
+          "min_s": 0.078842549,
+          "seconds": [
+            0.079244847,
+            0.07934747,
+            0.078842549,
+            0.079272849,
+            0.07945933,
+            0.079098141,
+            0.081182234,
+            0.081894065
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "combined",
+        "molecule": "free",
+        "name": "free_combined",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0487811861801677,
+      "final_calculations_per_second": 114.79758194391309,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0014427764999999926,
+          "max_s": 0.190327414,
+          "median_s": 0.182718341,
+          "min_s": 0.178050857,
+          "seconds": [
+            0.183736663,
+            0.183008352,
+            0.184585572,
+            0.18242833,
+            0.190327414,
+            0.182248391,
+            0.178617774,
+            0.178050857
+          ]
+        },
+        "final": {
+          "mad_s": 0.000445755000000006,
+          "max_s": 0.17468018,
+          "median_s": 0.1742196975,
+          "min_s": 0.170784975,
+          "seconds": [
+            0.174607333,
+            0.174549934,
+            0.170849867,
+            0.173889461,
+            0.17468018,
+            0.174650725,
+            0.17230628,
+            0.170784975
+          ]
+        }
+      },
+      "task": {
+        "count": 20,
+        "kind": "integrated",
+        "mode": "certified",
+        "molecule": "free",
+        "name": "free_certified",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9846834266965389,
+      "final_calculations_per_second": 23762.688117023445,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00012290700000000022,
+          "max_s": 0.021753051,
+          "median_s": 0.0207191085,
+          "min_s": 0.020110568,
+          "seconds": [
+            0.020110568,
+            0.020628524,
+            0.020686131,
+            0.02091334,
+            0.020752086,
+            0.021753051,
+            0.020867674,
+            0.02062186
+          ]
+        },
+        "final": {
+          "mad_s": 0.00011033250000000092,
+          "max_s": 0.021234134,
+          "median_s": 0.0210413905,
+          "min_s": 0.020529377,
+          "seconds": [
+            0.021128104,
+            0.020529377,
+            0.021101784,
+            0.021234134,
+            0.021175342,
+            0.020980997,
+            0.020971539,
+            0.020799865
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "aggregation",
+        "molecule": "free",
+        "name": "free_aggregation",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0034632579384788,
+      "final_calculations_per_second": 6390.751240896661,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0006427099999999908,
+          "max_s": 0.254256451,
+          "median_s": 0.25122887,
+          "min_s": 0.250152403,
+          "seconds": [
+            0.254256451,
+            0.251787041,
+            0.251018634,
+            0.250152403,
+            0.251172534,
+            0.251285206,
+            0.252138634,
+            0.250501621
+          ]
+        },
+        "final": {
+          "mad_s": 0.000262865000000001,
+          "max_s": 0.25201469,
+          "median_s": 0.2503618025,
+          "min_s": 0.249316419,
+          "seconds": [
+            0.25201469,
+            0.25073464,
+            0.249316419,
+            0.250344705,
+            0.2503789,
+            0.25020891,
+            0.2503045,
+            0.250775797
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0181260313411418,
+      "final_calculations_per_second": 11813.600201971216,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00038947350000000103,
+          "max_s": 0.152196002,
+          "median_s": 0.1378920585,
+          "min_s": 0.133742255,
+          "seconds": [
+            0.137930531,
+            0.152196002,
+            0.138543515,
+            0.137853586,
+            0.137609557,
+            0.137686802,
+            0.138388504,
+            0.133742255
+          ]
+        },
+        "final": {
+          "mad_s": 0.002066079999999998,
+          "max_s": 0.137766402,
+          "median_s": 0.135437121,
+          "min_s": 0.131813443,
+          "seconds": [
+            0.133372619,
+            0.132893917,
+            0.137504779,
+            0.137766402,
+            0.136058226,
+            0.137118132,
+            0.131813443,
+            0.134816016
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0062211761062323,
+      "final_calculations_per_second": 21263.480531682166,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.001342598500000007,
+          "max_s": 0.078879589,
+          "median_s": 0.075714504,
+          "min_s": 0.073897799,
+          "seconds": [
+            0.074388582,
+            0.076488157,
+            0.077300345,
+            0.075824025,
+            0.075604983,
+            0.078879589,
+            0.073897799,
+            0.074355229
+          ]
+        },
+        "final": {
+          "mad_s": 0.0009469130000000006,
+          "max_s": 0.077878725,
+          "median_s": 0.075246383,
+          "min_s": 0.073087292,
+          "seconds": [
+            0.073087292,
+            0.077331414,
+            0.077878725,
+            0.076772191,
+            0.074958205,
+            0.074878365,
+            0.074922047,
+            0.075534561
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 0.9915573554890996,
+      "final_calculations_per_second": 27114.18194661677,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00012757000000000046,
+          "max_s": 0.059457087,
+          "median_s": 0.0585115115,
+          "min_s": 0.057683988,
+          "seconds": [
+            0.058406188,
+            0.059457087,
+            0.057683988,
+            0.05837516,
+            0.058579805,
+            0.059179013,
+            0.0586303,
+            0.058443218
+          ]
+        },
+        "final": {
+          "mad_s": 0.000691457000000003,
+          "max_s": 0.059870235,
+          "median_s": 0.0590097095,
+          "min_s": 0.058239153,
+          "seconds": [
+            0.059743727,
+            0.058239153,
+            0.059139129,
+            0.059856119,
+            0.058360813,
+            0.058393334,
+            0.05888029,
+            0.059870235
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.0596586884344164,
+      "final_calculations_per_second": 50124.65984105724,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.004596991500000036,
+          "max_s": 0.433596175,
+          "median_s": 0.42280932849999997,
+          "min_s": 0.413355933,
+          "seconds": [
+            0.423553986,
+            0.426672699,
+            0.433596175,
+            0.422064671,
+            0.421465503,
+            0.416674161,
+            0.428139941,
+            0.413355933
+          ]
+        },
+        "final": {
+          "mad_s": 0.003412696499999951,
+          "max_s": 0.412731207,
+          "median_s": 0.39900520149999996,
+          "min_s": 0.393974458,
+          "seconds": [
+            0.398680971,
+            0.404613952,
+            0.404407314,
+            0.399329432,
+            0.397210552,
+            0.393974458,
+            0.397527719,
+            0.412731207
+          ]
+        }
+      },
+      "task": {
+        "count": 20000,
+        "kind": "integrated",
+        "mode": "xyz",
+        "molecule": "metal",
+        "name": "metal_xyz",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.001753480981463,
+      "final_calculations_per_second": 18623.68054505762,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0005289809999999839,
+          "max_s": 0.278202862,
+          "median_s": 0.268946162,
+          "min_s": 0.268022633,
+          "seconds": [
+            0.268572067,
+            0.278202862,
+            0.275291159,
+            0.268022633,
+            0.269075906,
+            0.269630029,
+            0.268801108,
+            0.268816418
+          ]
+        },
+        "final": {
+          "mad_s": 0.0016967749999999837,
+          "max_s": 0.277722297,
+          "median_s": 0.2684753955,
+          "min_s": 0.266296623,
+          "seconds": [
+            0.269401609,
+            0.277722297,
+            0.268411014,
+            0.266702377,
+            0.266296623,
+            0.266854864,
+            0.270741012,
+            0.268539777
+          ]
+        }
+      },
+      "task": {
+        "count": 5000,
+        "kind": "integrated",
+        "mode": "electronic",
+        "molecule": "metal",
+        "name": "metal_electronic",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9977252796922084,
+      "final_calculations_per_second": 4732.542692350447,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.001798872,
+          "max_s": 0.1081688,
+          "median_s": 0.105411123,
+          "min_s": 0.101529459,
+          "seconds": [
+            0.101913472,
+            0.10625119,
+            0.10561927,
+            0.106032988,
+            0.102240397,
+            0.101529459,
+            0.105202976,
+            0.1081688
+          ]
+        },
+        "final": {
+          "mad_s": 0.0007559830000000017,
+          "max_s": 0.106448009,
+          "median_s": 0.1056514505,
+          "min_s": 0.101577208,
+          "seconds": [
+            0.10173735,
+            0.106004986,
+            0.106231653,
+            0.105297915,
+            0.10171567,
+            0.101577208,
+            0.106448009,
+            0.106366858
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "geometry",
+        "molecule": "metal",
+        "name": "metal_geometry",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0057882488414744,
+      "final_calculations_per_second": 2952.3868222883143,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003444639999999888,
+          "max_s": 0.176664727,
+          "median_s": 0.170334768,
+          "min_s": 0.169747552,
+          "seconds": [
+            0.176664727,
+            0.171820105,
+            0.169967095,
+            0.170656023,
+            0.170148297,
+            0.170194805,
+            0.170474731,
+            0.169747552
+          ]
+        },
+        "final": {
+          "mad_s": 0.0004391269999999975,
+          "max_s": 0.176702518,
+          "median_s": 0.16935450200000002,
+          "min_s": 0.168500444,
+          "seconds": [
+            0.176702518,
+            0.173945738,
+            0.168500444,
+            0.169525514,
+            0.169362177,
+            0.169281485,
+            0.16864726,
+            0.169346827
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "combined",
+        "molecule": "metal",
+        "name": "metal_combined",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0507370859612675,
+      "final_calculations_per_second": 117.17027230839966,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0002483075000000029,
+          "max_s": 0.184783134,
+          "median_s": 0.17935216250000002,
+          "min_s": 0.178686063,
+          "seconds": [
+            0.179575618,
+            0.179137483,
+            0.179423131,
+            0.184783134,
+            0.18437227,
+            0.179281194,
+            0.179079003,
+            0.178686063
+          ]
+        },
+        "final": {
+          "mad_s": 0.0009960499999999983,
+          "max_s": 0.177005288,
+          "median_s": 0.17069176,
+          "min_s": 0.169492242,
+          "seconds": [
+            0.169899178,
+            0.169492242,
+            0.175089251,
+            0.175515393,
+            0.177005288,
+            0.170678455,
+            0.170705065,
+            0.170481344
+          ]
+        }
+      },
+      "task": {
+        "count": 20,
+        "kind": "integrated",
+        "mode": "certified",
+        "molecule": "metal",
+        "name": "metal_certified",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9758643992439768,
+      "final_calculations_per_second": 7695.329529824369,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003911615000000007,
+          "max_s": 0.06667603,
+          "median_s": 0.0634062775,
+          "min_s": 0.062615665,
+          "seconds": [
+            0.063208622,
+            0.063375324,
+            0.062615665,
+            0.065565569,
+            0.06667603,
+            0.063154088,
+            0.063936411,
+            0.063437231
+          ]
+        },
+        "final": {
+          "mad_s": 0.000792596999999999,
+          "max_s": 0.06651697,
+          "median_s": 0.0649744755,
+          "min_s": 0.062987275,
+          "seconds": [
+            0.063817277,
+            0.062987275,
+            0.06651697,
+            0.06507793,
+            0.065565388,
+            0.065411498,
+            0.063980194,
+            0.064871021
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "aggregation",
+        "molecule": "metal",
+        "name": "metal_aggregation",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0071822494051603,
+      "final_calculations_per_second": 2970.895876641065,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0008271574999999531,
+          "max_s": 0.546800306,
+          "median_s": 0.5424261455,
+          "min_s": 0.540441383,
+          "seconds": [
+            0.540441383,
+            0.540953257,
+            0.546800306,
+            0.542645734,
+            0.541393556,
+            0.543034706,
+            0.543047871,
+            0.542206557
+          ]
+        },
+        "final": {
+          "mad_s": 0.0007406795000000077,
+          "max_s": 0.542293251,
+          "median_s": 0.538558087,
+          "min_s": 0.536307669,
+          "seconds": [
+            0.536846624,
+            0.538652054,
+            0.539381827,
+            0.542293251,
+            0.53846412,
+            0.536307669,
+            0.538812847,
+            0.537900468
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9953855392042852,
+      "final_calculations_per_second": 5538.966178757483,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0014298570000000344,
+          "max_s": 0.308743991,
+          "median_s": 0.28752962400000004,
+          "min_s": 0.286019931,
+          "seconds": [
+            0.291678015,
+            0.286179603,
+            0.286019931,
+            0.287010927,
+            0.287337973,
+            0.287721275,
+            0.294689276,
+            0.308743991
+          ]
+        },
+        "final": {
+          "mad_s": 0.0027309920000000154,
+          "max_s": 0.295614007,
+          "median_s": 0.288862569,
+          "min_s": 0.284700838,
+          "seconds": [
+            0.290770046,
+            0.290236932,
+            0.286201935,
+            0.284700838,
+            0.287488206,
+            0.286061219,
+            0.295614007,
+            0.293625332
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0068984919162254,
+      "final_calculations_per_second": 9707.550691889293,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0015074934999999984,
+          "max_s": 0.168879798,
+          "median_s": 0.1659571645,
+          "min_s": 0.162335044,
+          "seconds": [
+            0.165173439,
+            0.168879798,
+            0.168058201,
+            0.16639018,
+            0.165524149,
+            0.163881857,
+            0.166896844,
+            0.162335044
+          ]
+        },
+        "final": {
+          "mad_s": 0.0005391604999999966,
+          "max_s": 0.166459321,
+          "median_s": 0.164820154,
+          "min_s": 0.164132479,
+          "seconds": [
+            0.164701521,
+            0.164735084,
+            0.166459321,
+            0.164905224,
+            0.16593867,
+            0.164410783,
+            0.165489104,
+            0.164132479
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 1.0085210246906302,
+      "final_calculations_per_second": 12504.570567080205,
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0005229199999999962,
+          "max_s": 0.131008718,
+          "median_s": 0.129043507,
+          "min_s": 0.128368947,
+          "seconds": [
+            0.129529442,
+            0.128483602,
+            0.131008718,
+            0.12926321,
+            0.128823804,
+            0.128368947,
+            0.129853192,
+            0.128683008
+          ]
+        },
+        "final": {
+          "mad_s": 0.0006665155000000061,
+          "max_s": 0.1346745,
+          "median_s": 0.1279532145,
+          "min_s": 0.126618049,
+          "seconds": [
+            0.129456926,
+            0.127311145,
+            0.128314034,
+            0.127592395,
+            0.128442656,
+            0.126618049,
+            0.1346745,
+            0.127262253
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 6
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "calculations": 56,
+      "kind": "legacy",
+      "name": "conformers_56",
+      "threads": 1
+    },
+    {
+      "calculations": 10000,
+      "kind": "legacy",
+      "name": "descriptors_10000",
+      "threads": 1
+    },
+    {
+      "calculations": 56,
+      "kind": "legacy",
+      "name": "conformers_56",
+      "threads": 2
+    },
+    {
+      "calculations": 10000,
+      "kind": "legacy",
+      "name": "descriptors_10000",
+      "threads": 2
+    },
+    {
+      "calculations": 56,
+      "kind": "legacy",
+      "name": "conformers_56",
+      "threads": 4
+    },
+    {
+      "calculations": 10000,
+      "kind": "legacy",
+      "name": "descriptors_10000",
+      "threads": 4
+    },
+    {
+      "calculations": 56,
+      "kind": "legacy",
+      "name": "conformers_56",
+      "threads": 6
+    },
+    {
+      "calculations": 10000,
+      "kind": "legacy",
+      "name": "descriptors_10000",
+      "threads": 6
+    },
+    {
+      "count": 20000,
+      "kind": "integrated",
+      "mode": "xyz",
+      "molecule": "free",
+      "name": "free_xyz",
+      "threads": 1
+    },
+    {
+      "count": 5000,
+      "kind": "integrated",
+      "mode": "electronic",
+      "molecule": "free",
+      "name": "free_electronic",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "geometry",
+      "molecule": "free",
+      "name": "free_geometry",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "combined",
+      "molecule": "free",
+      "name": "free_combined",
+      "threads": 1
+    },
+    {
+      "count": 20,
+      "kind": "integrated",
+      "mode": "certified",
+      "molecule": "free",
+      "name": "free_certified",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "aggregation",
+      "molecule": "free",
+      "name": "free_aggregation",
+      "threads": 1
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "free",
+      "name": "free_batch",
+      "threads": 1
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "free",
+      "name": "free_batch",
+      "threads": 2
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "free",
+      "name": "free_batch",
+      "threads": 4
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "free",
+      "name": "free_batch",
+      "threads": 6
+    },
+    {
+      "count": 20000,
+      "kind": "integrated",
+      "mode": "xyz",
+      "molecule": "metal",
+      "name": "metal_xyz",
+      "threads": 1
+    },
+    {
+      "count": 5000,
+      "kind": "integrated",
+      "mode": "electronic",
+      "molecule": "metal",
+      "name": "metal_electronic",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "geometry",
+      "molecule": "metal",
+      "name": "metal_geometry",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "combined",
+      "molecule": "metal",
+      "name": "metal_combined",
+      "threads": 1
+    },
+    {
+      "count": 20,
+      "kind": "integrated",
+      "mode": "certified",
+      "molecule": "metal",
+      "name": "metal_certified",
+      "threads": 1
+    },
+    {
+      "count": 500,
+      "kind": "integrated",
+      "mode": "aggregation",
+      "molecule": "metal",
+      "name": "metal_aggregation",
+      "threads": 1
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "metal",
+      "name": "metal_batch",
+      "threads": 1
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "metal",
+      "name": "metal_batch",
+      "threads": 2
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "metal",
+      "name": "metal_batch",
+      "threads": 4
+    },
+    {
+      "count": 50,
+      "kind": "integrated",
+      "mode": "batch",
+      "molecule": "metal",
+      "name": "metal_batch",
+      "threads": 6
+    }
+  ],
+  "utc": "2026-11-30T22:45:09.655774+00:00",
+  "warmups_per_side": 1
+}

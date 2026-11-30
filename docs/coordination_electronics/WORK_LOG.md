@@ -96,3 +96,78 @@ converges but its 2.742 A P-P contact triggers an inferred-connectivity change;
 it is retained as an unresolved distance-heuristic conflict, not claimed ligand
 destruction. The initial crystal P-P separation is 2.943 A. No certificate of a
 vibrational minimum has been produced for these geometries.
+
+Final-source replay again preserves all 128,021 historical records exactly. Stable
+and Rust 1.85 suites each pass 399 tests; the rebuilt extension and independently
+installed local wheel each pass 74 Python tests. Apple ARM and Windows compile
+checks pass; no fresh runtime/Miri claim is made. The campaign-created untracked
+source-tree extension was archived and removed after the local wheel install.
+The original `docs/media/` remains untouched.
+
+The original 2008 rate table has one disagreement with the later workbook
+(m-fluoro/P(tBu)3, 3.853 versus 3.833). The frozen 390-row analysis is preserved,
+with separate 389-row conflict-excluded and 319-row original-verified results.
+No source value was silently corrected. Source2 supplementary retrieval remains
+unsuccessful, including additional publisher routes returning 403/404. All failed
+responses retain their receipt and content type.
+
+A fresh complete statistical rerun reproduces 46,800 raw predictions in eleven
+files exactly. A separately locked nine-Murcko-scaffold sensitivity adds 5,070
+predictions with no outer ligand overlap and unchanged inner tuning. It is
+secondary, not a replacement for the primary experiment. The frozen family key
+`acyclic` means neither Cy nor Ad and includes benzyl substituents; prose now
+clarifies that operational name without changing assignments or outcomes.
+
+The free P(iPr)3 DFT geometry converges; its initial polarizability tensor fails
+the unchanged symmetry check. A single tighter SCF/grid response calculation
+passes without symmetrization. Two independent reference attempts used an
+exact-symmetry shortcut; the general trace/Frobenius identity resolves their
+formula mismatch without altering Rust or tolerances. All failures are retained.
+
+The Pd optimization reaches its original 1,800 s limit without convergence.
+Its actual temporary geomeTRIC trajectory and final frame are preserved and
+structurally audited, but not admitted as optimized. A distinct single point on
+the original published PdL coordinates converges in 70.14 s. Ni singlet PBE
+converges in 919.79 s; a separate CIAH pilot fails to converge within its 600 s
+budget and is not retained as a solver replacement. This is not a universal
+solver ranking. Three remaining Ni jobs are administratively rescheduled at
+unchanged settings to run concurrently on six threads. Queue interruptions are
+preserved separately from chemical/SCF failures.
+
+Performance controls pass all 56 functional preflight executions and preserve
+the legacy workload fingerprints. The host was busy, so this is not quiet
+timing evidence. Original/final CLI binaries and an identical current parser
+harness with only the old WBO parser are sealed. The first shared Cargo-target
+parser-control build failed; the isolated-target retry succeeds. Deterministic
+allocation savings remain the accepted optimization evidence. Controlled timing
+must follow completion of the outstanding calculations and the requested quiet
+window confirmation.
+
+Both stable and Rust 1.85 all-feature configurations pass 403 tests, in addition
+to the 399 default-feature checks. The locally wheel-installed binding passes
+all 74 Python tests. Every Python example in API_USAGE.md was executed. The
+portable evidence design now includes original retrieved sources and all
+benchmark trial/resource JSON records, while large repeated stdout tables remain
+in the separately checksummed local diagnostic archive.
+
+Final Ni batch: TPSSh singlet converged in 1,335.65 s; PBE/TPSSh triplets
+reached 1,800.30 s timeouts without exports. No vertical spin gap is reported.
+The final integration audit accepts four of five new DFT exports; the original
+free-phosphine tensor remains rejected. Independent electronic checks accept
+six of seven exports including water/OH fixtures. All owned QC jobs finished.
+The user-requested quiet-window question was issued only after calculations,
+regression/model tests and final scientific integration finished.
+
+Ordinary-load timing completed 504 executions with exact legacy fingerprints.
+Both quiet endpoints failed (0.3476/0.3186 busy-core equivalents); no controlled
+speed claim is made and the quiet-window question remains pending. Six-thread
+legacy throughput is 32,908.6 files/s with a before/after interval crossing 1.0.
+Parser/combined timing intervals also cross 1.0; allocation savings remain exact.
+All trials, including noisy legacy runs and shifts in untouched modes, are kept.
+
+Archive verification succeeded: 3,153 portable science files and 5,517 local
+diagnostic files. Portable Rust replay reproduced all 85 requests exactly,
+including the failed original tensor response; only runtime keys were excluded.
+The final report explicitly marks controlled timing pending: no quiet-window
+answer has arrived, and no confirmation is inferred from elapsed time. All
+scientific computation and engineering validation are otherwise complete.

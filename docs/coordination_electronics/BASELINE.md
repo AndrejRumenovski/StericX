@@ -29,3 +29,7 @@ molecular steric descriptors remain Rust. Changes will be committed separately.
 Environment discovery found the previous temporary PySCF environment missing.
 The repository analysis environment and local xTB 6.4.0 / CREST 2.12 remain available.
 Fresh environment recovery and every failed calculation will be recorded.
+
+Default clarification: 2.28 Å is the existing CLI/predictive virtual-center
+convention used in this campaign. `BuriedVolumeConfig::default()` in the library
+uses 2.1 Å. Both remain unchanged; the new feature request supplies 2.28 explicitly.

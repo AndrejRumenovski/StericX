@@ -1,0 +1,277 @@
+{
+  "accepted": 4,
+  "actual_process_failures": [
+    {
+      "job": {
+        "identity": "Lu2022:P(iPr)3:PdL",
+        "multiplicity": 1,
+        "name": "PiPr3_PdL",
+        "optimize": true,
+        "response": false,
+        "solvent": "gas",
+        "xc": "PBE",
+        "xyz": ".stericx/coordination_electronics/sources/lu2022/SC-013-D2SC00174H-s142.xyz"
+      },
+      "receipt": {
+        "argv": [
+          "/tmp/stericx-coordination-qc/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+          "--xyz",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/sources/lu2022/SC-013-D2SC00174H-s142.xyz",
+          "--output",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/dft_v1/PiPr3_PdL",
+          "--charge",
+          "0",
+          "--multiplicity",
+          "1",
+          "--identity",
+          "Lu2022:P(iPr)3:PdL",
+          "--xc",
+          "PBE",
+          "--dispersion",
+          "d3bj",
+          "--solvent",
+          "gas",
+          "--threads",
+          "2",
+          "--optimize"
+        ],
+        "child_system_s": 104.094645,
+        "child_user_s": 3431.753949,
+        "cumulative_children_maxrss_kib": 2438644,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "2",
+          "OMP_NUM_THREADS": "2",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "error": "Command '['/tmp/stericx-coordination-qc/bin/python', '/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py', '--xyz', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/sources/lu2022/SC-013-D2SC00174H-s142.xyz', '--output', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/dft_v1/PiPr3_PdL', '--charge', '0', '--multiplicity', '1', '--identity', 'Lu2022:P(iPr)3:PdL', '--xc', 'PBE', '--dispersion', 'd3bj', '--solvent', 'gas', '--threads', '2', '--optimize']' timed out after 1799.9999894110001 seconds",
+        "started_utc": "2026-11-30T21:27:03.020305+00:00",
+        "timeout_s": 1800,
+        "wall_s": 1800.0158117559995
+      }
+    },
+    {
+      "job": {
+        "identity": "COD:2012029:Ni(dppe)Cl2",
+        "multiplicity": 3,
+        "name": "Ni_dppe_PBE_3",
+        "optimize": false,
+        "response": false,
+        "solvent": "gas",
+        "xc": "PBE",
+        "xyz": ".stericx/coordination_electronics/crystals_v3/2012029.xyz"
+      },
+      "receipt": {
+        "argv": [
+          "/tmp/stericx-coordination-qc/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+          "--xyz",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+          "--output",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_parallel_v1/Ni_dppe_PBE_3",
+          "--charge",
+          "0",
+          "--multiplicity",
+          "3",
+          "--identity",
+          "COD:2012029:Ni(dppe)Cl2",
+          "--xc",
+          "PBE",
+          "--dispersion",
+          "d3bj",
+          "--solvent",
+          "gas",
+          "--threads",
+          "2"
+        ],
+        "child_system_s": 202.687127,
+        "child_user_s": 9065.454653,
+        "cumulative_children_maxrss_kib": 2696012,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "2",
+          "OMP_NUM_THREADS": "2",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "error": "Command '['/tmp/stericx-coordination-qc/bin/python', '/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py', '--xyz', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz', '--output', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_parallel_v1/Ni_dppe_PBE_3', '--charge', '0', '--multiplicity', '3', '--identity', 'COD:2012029:Ni(dppe)Cl2', '--xc', 'PBE', '--dispersion', 'd3bj', '--solvent', 'gas', '--threads', '2']' timed out after 1799.9999877969994 seconds",
+        "started_utc": "2026-11-30T22:13:23.305621+00:00",
+        "timeout_s": 1800,
+        "wall_s": 1800.303449047
+      }
+    },
+    {
+      "job": {
+        "identity": "COD:2012029:Ni(dppe)Cl2",
+        "multiplicity": 3,
+        "name": "Ni_dppe_TPSSh_3",
+        "optimize": false,
+        "response": false,
+        "solvent": "gas",
+        "xc": "TPSSh",
+        "xyz": ".stericx/coordination_electronics/crystals_v3/2012029.xyz"
+      },
+      "receipt": {
+        "argv": [
+          "/tmp/stericx-coordination-qc/bin/python",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+          "--xyz",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+          "--output",
+          "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_parallel_v1/Ni_dppe_TPSSh_3",
+          "--charge",
+          "0",
+          "--multiplicity",
+          "3",
+          "--identity",
+          "COD:2012029:Ni(dppe)Cl2",
+          "--xc",
+          "TPSSh",
+          "--dispersion",
+          "d3bj",
+          "--solvent",
+          "gas",
+          "--threads",
+          "2"
+        ],
+        "child_system_s": 202.687127,
+        "child_user_s": 9065.454653,
+        "cumulative_children_maxrss_kib": 2696012,
+        "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+        "environment_overrides": {
+          "MKL_NUM_THREADS": "2",
+          "OMP_NUM_THREADS": "2",
+          "OPENBLAS_NUM_THREADS": "1"
+        },
+        "error": "Command '['/tmp/stericx-coordination-qc/bin/python', '/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py', '--xyz', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz', '--output', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_parallel_v1/Ni_dppe_TPSSh_3', '--charge', '0', '--multiplicity', '3', '--identity', 'COD:2012029:Ni(dppe)Cl2', '--xc', 'TPSSh', '--dispersion', 'd3bj', '--solvent', 'gas', '--threads', '2']' timed out after 1799.9999958520002 seconds",
+        "started_utc": "2026-11-30T22:13:23.306539+00:00",
+        "timeout_s": 1800,
+        "wall_s": 1800.3033181110004
+      }
+    }
+  ],
+  "administrative_reschedules": [
+    {
+      "argv": [
+        "/tmp/stericx-coordination-qc/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+        "--xyz",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+        "--output",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/dft_v1/Ni_dppe_PBE_3",
+        "--charge",
+        "0",
+        "--multiplicity",
+        "3",
+        "--identity",
+        "COD:2012029:Ni(dppe)Cl2",
+        "--xc",
+        "PBE",
+        "--dispersion",
+        "d3bj",
+        "--solvent",
+        "gas",
+        "--threads",
+        "2"
+      ],
+      "pid": 61497,
+      "reason": "administratively rescheduled with identical settings",
+      "utc": "2026-11-30T22:12:23.134989+00:00"
+    },
+    {
+      "argv": [
+        "/tmp/stericx-coordination-qc/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+        "--xyz",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+        "--output",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/dft_v1/Ni_dppe_TPSSh_1",
+        "--charge",
+        "0",
+        "--multiplicity",
+        "1",
+        "--identity",
+        "COD:2012029:Ni(dppe)Cl2",
+        "--xc",
+        "TPSSh",
+        "--dispersion",
+        "d3bj",
+        "--solvent",
+        "gas",
+        "--threads",
+        "2"
+      ],
+      "pid": 61499,
+      "reason": "administratively rescheduled with identical settings",
+      "utc": "2026-11-30T22:12:23.185379+00:00"
+    },
+    {
+      "argv": [
+        "/tmp/stericx-coordination-qc/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics/pyscf_export.py",
+        "--xyz",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+        "--output",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/dft_v1/Ni_dppe_TPSSh_3",
+        "--charge",
+        "0",
+        "--multiplicity",
+        "3",
+        "--identity",
+        "COD:2012029:Ni(dppe)Cl2",
+        "--xc",
+        "TPSSh",
+        "--dispersion",
+        "d3bj",
+        "--solvent",
+        "gas",
+        "--threads",
+        "2"
+      ],
+      "pid": 61500,
+      "reason": "administratively rescheduled with identical settings",
+      "utc": "2026-11-30T22:12:23.235679+00:00"
+    }
+  ],
+  "binding_sha256": "2d5fea868b29c472bf407a260695d9c5c065346095cea529762da6e3d3c27198",
+  "controller_sha256": "f3078b55a1c9bc048d0c94aff3632e7003e5cf789b13697ee173a75ab76fc279",
+  "exports": 5,
+  "solver_pilot_receipts": [
+    {
+      "argv": [
+        "/tmp/stericx-coordination-qc/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_ciah_PBE_1_v1/adapter.py",
+        "--xyz",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz",
+        "--output",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_ciah_PBE_1_v1/calculation",
+        "--charge",
+        "0",
+        "--multiplicity",
+        "1",
+        "--identity",
+        "COD:2012029:Ni(dppe)Cl2",
+        "--xc",
+        "PBE",
+        "--dispersion",
+        "d3bj",
+        "--threads",
+        "2"
+      ],
+      "child_system_s": 22.5544,
+      "child_user_s": 1172.214003,
+      "cumulative_children_maxrss_kib": 2363900,
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+      "environment_overrides": {
+        "MKL_NUM_THREADS": "2",
+        "OMP_NUM_THREADS": "2",
+        "OPENBLAS_NUM_THREADS": "1",
+        "PYTHONPATH": "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/coordination_electronics"
+      },
+      "error": "Command '['/tmp/stericx-coordination-qc/bin/python', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_ciah_PBE_1_v1/adapter.py', '--xyz', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/crystals_v3/2012029.xyz', '--output', '/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/ni_ciah_PBE_1_v1/calculation', '--charge', '0', '--multiplicity', '1', '--identity', 'COD:2012029:Ni(dppe)Cl2', '--xc', 'PBE', '--dispersion', 'd3bj', '--threads', '2']' timed out after 599.9999858829997 seconds",
+      "started_utc": "2026-11-30T22:03:23.105359+00:00",
+      "timeout_s": 600,
+      "wall_s": 600.0195015850004
+    }
+  ]
+}

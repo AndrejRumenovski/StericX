@@ -1,0 +1,561 @@
+{
+  "references_inferred_v2": {
+    "runner_summary": {
+      "commands_completed": true,
+      "interpretation": "Residuals and intentional convention changes require separate review",
+      "scientific_pass": false
+    },
+    "analysis/coverage": {
+      "Boltzmann_reductions": "Not reproduced: primary geometry exports and conformer-data endpoint do not provide per-conformer energies/weights. Published ligand-level Boltzmann values cannot serve as their own inputs.",
+      "available_DFT_conformers": 31721,
+      "available_DFT_ligands": 1546,
+      "complete_ligands_by_property": {
+        "buried_volume": 1544,
+        "far_vbur": 1544,
+        "max_delta_qvbur": 1544,
+        "near_vbur": 1544,
+        "ovbur_max": 1544,
+        "ovbur_min": 1544,
+        "percent_buried_volume": 1544,
+        "pyr_alpha": 1546,
+        "pyr_p": 1546,
+        "qvbur_max": 1544,
+        "qvbur_min": 1544,
+        "sterimol_b1": 1544,
+        "sterimol_b5": 1544,
+        "sterimol_l": 1544
+      },
+      "fresh_SUT_records": 31721,
+      "independent_topology_SUT_connectivity_disagreements": 8,
+      "metrics_count": 56,
+      "no_outliers_removed": true,
+      "operation_error_count": 16,
+      "operation_errors_by_message": {
+        "buried_volume: donor must be trivalent for the quadrant frame, found 4 bonded substituents": 8,
+        "sterimol_coordination: donor must be trivalent for the quadrant frame, found 4 bonded substituents": 8
+      },
+      "universe": 1566
+    },
+    "interpretation/same_center_analytic_metrics": {
+      "sterimol_b5": {
+        "MAE": 1.6211782042521433e-07,
+        "N": 31713,
+        "R2_one_to_one": 0.9999999999999821,
+        "RMSE": 1.9884004599695516e-07,
+        "intercept": -3.4666421703703386e-09,
+        "maximum_absolute_error": 6.983686944295187e-07,
+        "maximum_case": {
+          "absolute_error": 6.983686944295187e-07,
+          "axis_cos_Z": 0.8415801870858184,
+          "conformer_id": 40623,
+          "descriptor": "sterimol_b5",
+          "id": "KRAKEN:486:40623",
+          "molecule_id": 486,
+          "reference": 16.554848926265095,
+          "residual": 6.983686944295187e-07,
+          "sut": 16.55484962463379
+        },
+        "mean_signed_error": 1.2363700441170548e-09,
+        "median_absolute_error": 1.4557043748197884e-07,
+        "pearson_r": 0.9999999999999912,
+        "slope": 1.0000000006176206
+      },
+      "sterimol_l": {
+        "MAE": 3.564318021839493e-07,
+        "N": 31713,
+        "R2_one_to_one": 0.9999999999999196,
+        "RMSE": 4.3965196730396427e-07,
+        "intercept": 1.1288090307454924e-06,
+        "maximum_absolute_error": 1.3137623913195284e-06,
+        "maximum_case": {
+          "absolute_error": 1.3137623913195284e-06,
+          "axis_cos_Z": 0.5249961932880944,
+          "conformer_id": 41033,
+          "descriptor": "sterimol_l",
+          "id": "KRAKEN:504:41033",
+          "molecule_id": 504,
+          "reference": 11.23722398527118,
+          "residual": -1.3137623913195284e-06,
+          "sut": 11.237222671508789
+        },
+        "mean_signed_error": -1.7424937399667438e-07,
+        "median_absolute_error": 3.0795542116379693e-07,
+        "pearson_r": 0.9999999999999782,
+        "slope": 0.99999984490492
+      }
+    },
+    "interpretation/matched_default_percent": {
+      "equation": "100\u00d7first_orientation_occupied_volume/(4\u03c03.5\u00b3/3), versus original SUT percent output.",
+      "metrics": {
+        "MAE": 0.027149874300240587,
+        "N": 573,
+        "R2_one_to_one": 0.9999923693549163,
+        "RMSE": 0.03678412479121641,
+        "intercept": -0.00018810413747997703,
+        "maximum_absolute_error": 0.1687430424358496,
+        "maximum_case": {
+          "difference_percentage_points": -0.1687430424358496,
+          "id": "KRAKEN:1064:49584",
+          "reference_percent": 59.23546209761163,
+          "sut_percent": 59.06671905517578
+        },
+        "mean_signed_error": -0.0012570050784414064,
+        "median_absolute_error": 0.019471304191363004,
+        "pearson_r": 0.9999961893076479,
+        "slope": 0.9999732960583854
+      },
+      "source_manifest_sha256": "40b62a68fbb621935c8837e48a4f069af919ba90e333c7a3082f521273bd924a"
+    },
+    "delta_interpretation/expanded_matched_default_metrics": {
+      "buried_volume": {
+        "MAE": 0.05416174900821353,
+        "N": 2422,
+        "R2_one_to_one": 0.999991756344686,
+        "RMSE": 0.07183195002802428,
+        "intercept": -0.020783446298026968,
+        "maximum_absolute_error": 0.31470682720868126,
+        "maximum_case": {
+          "descriptor": "buried_volume",
+          "id": "KRAKEN:369:38375",
+          "reference": 124.66003987689288,
+          "residual": 0.31470682720868126,
+          "sut": 124.97474670410156
+        },
+        "mean_signed_error": 0.004061547682340552,
+        "median_absolute_error": 0.042733004923757534,
+        "pearson_r": 0.9999959490053272,
+        "slope": 1.000331495089908
+      },
+      "far_vbur": {
+        "MAE": 0.026412738785921118,
+        "N": 2422,
+        "R2_one_to_one": 0.9999940166766793,
+        "RMSE": 0.04239582191994777,
+        "intercept": -0.0014756172591941863,
+        "maximum_absolute_error": 0.26419909663047747,
+        "maximum_case": {
+          "descriptor": "far_vbur",
+          "id": "KRAKEN:369:38375",
+          "reference": 45.504702728320694,
+          "residual": 0.26419909663047747,
+          "sut": 45.76890182495117
+        },
+        "mean_signed_error": -0.00116971556985572,
+        "median_absolute_error": 0.015541209886522689,
+        "pearson_r": 0.9999970110942128,
+        "slope": 1.0000251028399356
+      },
+      "max_delta_qvbur": {
+        "MAE": 5.689226468493995e-06,
+        "N": 2422,
+        "R2_one_to_one": 0.9999999989875268,
+        "RMSE": 0.0002368633094593826,
+        "intercept": 1.548336077912453e-05,
+        "maximum_absolute_error": 0.011656810711858867,
+        "maximum_case": {
+          "descriptor": "max_delta_qvbur",
+          "id": "KRAKEN:1675:58993",
+          "reference": 1.608516643572809,
+          "residual": 0.011656810711858867,
+          "sut": 1.620173454284668
+        },
+        "mean_signed_error": 4.503377857446634e-06,
+        "median_absolute_error": 6.819200439878159e-07,
+        "pearson_r": 0.999999999494373,
+        "slope": 0.9999990753251042
+      },
+      "near_vbur": {
+        "MAE": 0.04381632099018093,
+        "N": 2422,
+        "R2_one_to_one": 0.9999686577515791,
+        "RMSE": 0.05584798767011504,
+        "intercept": -0.035824371651578174,
+        "maximum_absolute_error": 0.2175801997547353,
+        "maximum_case": {
+          "descriptor": "near_vbur",
+          "id": "KRAKEN:1019:49013",
+          "reference": 74.90092718549917,
+          "residual": 0.2175801997547353,
+          "sut": 75.1185073852539
+        },
+        "mean_signed_error": 0.0052312483490161415,
+        "median_absolute_error": 0.03691120064903686,
+        "pearson_r": 0.999984700699762,
+        "slope": 1.0006541439588421
+      },
+      "ovbur_max": {
+        "MAE": 1.0268484855456537e-05,
+        "N": 2422,
+        "R2_one_to_one": 0.9999999849564667,
+        "RMSE": 0.0003349480982203193,
+        "intercept": 2.2625334232957738e-05,
+        "maximum_absolute_error": 0.011656053236984931,
+        "maximum_case": {
+          "descriptor": "ovbur_max",
+          "id": "KRAKEN:1675:58993",
+          "reference": 15.60727380973909,
+          "residual": 0.011656053236984931,
+          "sut": 15.618929862976074
+        },
+        "mean_signed_error": 9.181859937405437e-06,
+        "median_absolute_error": 5.435085448368682e-07,
+        "pearson_r": 0.9999999924841149,
+        "slope": 0.9999993079726546
+      },
+      "ovbur_min": {
+        "MAE": 1.463124842772902e-08,
+        "N": 2422,
+        "R2_one_to_one": 0.9999999999999982,
+        "RMSE": 6.789986823057262e-08,
+        "intercept": 1.7057074350290764e-09,
+        "maximum_absolute_error": 1.0496953315453084e-06,
+        "maximum_case": {
+          "descriptor": "ovbur_min",
+          "id": "KRAKEN:1233:52788",
+          "reference": 18.87093076771291,
+          "residual": -1.0496953315453084e-06,
+          "sut": 18.870929718017578
+        },
+        "mean_signed_error": -1.0932623251213773e-08,
+        "median_absolute_error": 0.0,
+        "pearson_r": 1.0,
+        "slope": 0.999999971000176
+      },
+      "percent_buried_volume": {
+        "MAE": 0.030157890631295252,
+        "N": 2422,
+        "R2_one_to_one": 0.9999917562529973,
+        "RMSE": 0.03999699182345115,
+        "intercept": -0.011572503505124902,
+        "maximum_absolute_error": 0.17523309820538202,
+        "maximum_case": {
+          "descriptor": "percent_buried_volume",
+          "id": "KRAKEN:369:38375",
+          "reference": 69.4119937694704,
+          "residual": 0.17523309820538202,
+          "sut": 69.58722686767578
+        },
+        "mean_signed_error": 0.002262546244717472,
+        "median_absolute_error": 0.02379451684367595,
+        "pearson_r": 0.9999959489805226,
+        "slope": 1.000331521479362
+      },
+      "qvbur_max": {
+        "MAE": 1.0519005961019419e-05,
+        "N": 2422,
+        "R2_one_to_one": 0.9999999988870659,
+        "RMSE": 0.000334897070336198,
+        "intercept": 3.0245911808146488e-06,
+        "maximum_absolute_error": 0.011656053236984931,
+        "maximum_case": {
+          "descriptor": "qvbur_max",
+          "id": "KRAKEN:1675:58993",
+          "reference": 15.60727380973909,
+          "residual": 0.011656053236984931,
+          "sut": 15.618929862976074
+        },
+        "mean_signed_error": 8.985041530643526e-06,
+        "median_absolute_error": 6.989578764660109e-07,
+        "pearson_r": 0.9999999994439599,
+        "slope": 1.0000002293579004
+      },
+      "qvbur_min": {
+        "MAE": 4.5967975247409715e-07,
+        "N": 2422,
+        "R2_one_to_one": 0.9999999999999741,
+        "RMSE": 5.900335889404914e-07,
+        "intercept": 2.5928007797989982e-08,
+        "maximum_absolute_error": 2.949857375256215e-06,
+        "maximum_case": {
+          "descriptor": "qvbur_min",
+          "id": "KRAKEN:1067:49683",
+          "reference": 30.771622746610305,
+          "residual": -2.949857375256215e-06,
+          "sut": 30.77161979675293
+        },
+        "mean_signed_error": -3.394844565250324e-07,
+        "median_absolute_error": 3.8411871638999173e-07,
+        "pearson_r": 0.9999999999999916,
+        "slope": 0.9999999712100143
+      }
+    }
+  },
+  "references_topology_v1": {
+    "runner_summary": {
+      "commands_completed": true,
+      "interpretation": "Residuals and intentional convention changes require separate review",
+      "scientific_pass": false
+    },
+    "analysis/coverage": {
+      "Boltzmann_reductions": "Not reproduced: primary geometry exports and conformer-data endpoint do not provide per-conformer energies/weights. Published ligand-level Boltzmann values cannot serve as their own inputs.",
+      "available_DFT_conformers": 31721,
+      "available_DFT_ligands": 1546,
+      "complete_ligands_by_property": {
+        "buried_volume": 1546,
+        "far_vbur": 1546,
+        "max_delta_qvbur": 1546,
+        "near_vbur": 1546,
+        "ovbur_max": 1546,
+        "ovbur_min": 1546,
+        "percent_buried_volume": 1546,
+        "pyr_alpha": 1546,
+        "pyr_p": 1546,
+        "qvbur_max": 1546,
+        "qvbur_min": 1546,
+        "sterimol_b1": 1546,
+        "sterimol_b5": 1546,
+        "sterimol_l": 1546
+      },
+      "fresh_SUT_records": 31721,
+      "independent_topology_SUT_connectivity_disagreements": 8,
+      "metrics_count": 56,
+      "no_outliers_removed": true,
+      "operation_error_count": 0,
+      "operation_errors_by_message": {},
+      "universe": 1566
+    },
+    "interpretation/same_center_analytic_metrics": {
+      "sterimol_b5": {
+        "MAE": 1.6209637301561913e-07,
+        "N": 31721,
+        "R2_one_to_one": 0.9999999999999821,
+        "RMSE": 1.9882212900778598e-07,
+        "intercept": -3.5032517160041164e-09,
+        "maximum_absolute_error": 6.983686944295187e-07,
+        "maximum_case": {
+          "absolute_error": 6.983686944295187e-07,
+          "axis_cos_Z": 0.8415801870858184,
+          "conformer_id": 40623,
+          "descriptor": "sterimol_b5",
+          "id": "KRAKEN:486:40623",
+          "molecule_id": 486,
+          "reference": 16.554848926265095,
+          "residual": 6.983686944295187e-07,
+          "sut": 16.55484962463379
+        },
+        "mean_signed_error": 1.243013171083721e-09,
+        "median_absolute_error": 1.4555550453820842e-07,
+        "pearson_r": 0.9999999999999918,
+        "slope": 1.0000000006233059
+      },
+      "sterimol_l": {
+        "MAE": 3.564235160320916e-07,
+        "N": 31721,
+        "R2_one_to_one": 0.9999999999999196,
+        "RMSE": 4.396442811690838e-07,
+        "intercept": 1.1287546335900385e-06,
+        "maximum_absolute_error": 1.3137623913195284e-06,
+        "maximum_case": {
+          "absolute_error": 1.3137623913195284e-06,
+          "axis_cos_Z": 0.5249961932880944,
+          "conformer_id": 41033,
+          "descriptor": "sterimol_l",
+          "id": "KRAKEN:504:41033",
+          "molecule_id": 504,
+          "reference": 11.23722398527118,
+          "residual": -1.3137623913195284e-06,
+          "sut": 11.237222671508789
+        },
+        "mean_signed_error": -1.7428321316384074e-07,
+        "median_absolute_error": 3.0795542116379693e-07,
+        "pearson_r": 0.9999999999999777,
+        "slope": 0.9999998449065898
+      }
+    },
+    "interpretation/matched_default_percent": {
+      "equation": "100\u00d7first_orientation_occupied_volume/(4\u03c03.5\u00b3/3), versus original SUT percent output.",
+      "metrics": {
+        "MAE": 0.027289575293330703,
+        "N": 573,
+        "R2_one_to_one": 0.9999922726213281,
+        "RMSE": 0.037042029632496705,
+        "intercept": -0.0014603851772258935,
+        "maximum_absolute_error": 0.1687430424358496,
+        "maximum_case": {
+          "difference_percentage_points": -0.1687430424358496,
+          "id": "KRAKEN:1064:49584",
+          "reference_percent": 59.23546209761163,
+          "sut_percent": 59.06671905517578
+        },
+        "mean_signed_error": -0.0010191482487505038,
+        "median_absolute_error": 0.019471304191363004,
+        "pearson_r": 0.9999961394036074,
+        "slope": 1.0000110220238554
+      },
+      "source_manifest_sha256": "030962caea9115a67e1c3a9dd6285382aa13c4820897e6aa109fa85057d7b8a6"
+    },
+    "delta_interpretation/expanded_matched_default_metrics": {
+      "buried_volume": {
+        "MAE": 0.054244856765287286,
+        "N": 2417,
+        "R2_one_to_one": 0.9999918815550585,
+        "RMSE": 0.07177884760917977,
+        "intercept": -0.022245756347849272,
+        "maximum_absolute_error": 0.31470682720868126,
+        "maximum_case": {
+          "descriptor": "buried_volume",
+          "id": "KRAKEN:369:38375",
+          "reference": 124.66003987689288,
+          "residual": 0.31470682720868126,
+          "sut": 124.97474670410156
+        },
+        "mean_signed_error": 0.004458951851335166,
+        "median_absolute_error": 0.042735100009394955,
+        "pearson_r": 0.9999960224712428,
+        "slope": 1.0003554638289884
+      },
+      "far_vbur": {
+        "MAE": 0.02631788668252114,
+        "N": 2417,
+        "R2_one_to_one": 0.9999941108005215,
+        "RMSE": 0.04224664930310745,
+        "intercept": -0.00143862448218497,
+        "maximum_absolute_error": 0.26419909663047747,
+        "maximum_case": {
+          "descriptor": "far_vbur",
+          "id": "KRAKEN:369:38375",
+          "reference": 45.504702728320694,
+          "residual": 0.26419909663047747,
+          "sut": 45.76890182495117
+        },
+        "mean_signed_error": -0.001051588503542061,
+        "median_absolute_error": 0.015541211552168255,
+        "pearson_r": 0.9999970579207642,
+        "slope": 1.0000315423649329
+      },
+      "max_delta_qvbur": {
+        "MAE": 5.69696341735498e-06,
+        "N": 2417,
+        "R2_one_to_one": 0.9999999989676677,
+        "RMSE": 0.00023710814548906533,
+        "intercept": 1.5670692224014672e-05,
+        "maximum_absolute_error": 0.011656810711858867,
+        "maximum_case": {
+          "descriptor": "max_delta_qvbur",
+          "id": "KRAKEN:1675:58993",
+          "reference": 1.608516643572809,
+          "residual": 0.011656810711858867,
+          "sut": 1.620173454284668
+        },
+        "mean_signed_error": 4.517489689410317e-06,
+        "median_absolute_error": 6.849492244498379e-07,
+        "pearson_r": 0.9999999994844625,
+        "slope": 0.9999990596784128
+      },
+      "near_vbur": {
+        "MAE": 0.04393106364979604,
+        "N": 2417,
+        "R2_one_to_one": 0.9999690302924501,
+        "RMSE": 0.05599025436489799,
+        "intercept": -0.03763326159451185,
+        "maximum_absolute_error": 0.2175801997547353,
+        "maximum_case": {
+          "descriptor": "near_vbur",
+          "id": "KRAKEN:1019:49013",
+          "reference": 74.90092718549917,
+          "residual": 0.2175801997547353,
+          "sut": 75.1185073852539
+        },
+        "mean_signed_error": 0.005510514247308225,
+        "median_absolute_error": 0.03884726652914594,
+        "pearson_r": 0.9999849217513875,
+        "slope": 1.0006863905227883
+      },
+      "ovbur_max": {
+        "MAE": 1.0284845791968658e-05,
+        "N": 2417,
+        "R2_one_to_one": 0.9999999849461673,
+        "RMSE": 0.000335294358176258,
+        "intercept": 2.296654896411639e-05,
+        "maximum_absolute_error": 0.011656053236984931,
+        "maximum_case": {
+          "descriptor": "ovbur_max",
+          "id": "KRAKEN:1675:58993",
+          "reference": 15.60727380973909,
+          "residual": 0.011656053236984931,
+          "sut": 15.618929862976074
+        },
+        "mean_signed_error": 9.204629584375924e-06,
+        "median_absolute_error": 5.415382968720905e-07,
+        "pearson_r": 0.9999999924789966,
+        "slope": 0.9999992920446468
+      },
+      "ovbur_min": {
+        "MAE": 1.5224836115026204e-08,
+        "N": 2417,
+        "R2_one_to_one": 0.9999999999999982,
+        "RMSE": 6.878467605097687e-08,
+        "intercept": 1.5344909309712177e-09,
+        "maximum_absolute_error": 1.0496953315453084e-06,
+        "maximum_case": {
+          "descriptor": "ovbur_min",
+          "id": "KRAKEN:1233:52788",
+          "reference": 18.87093076771291,
+          "residual": -1.0496953315453084e-06,
+          "sut": 18.870929718017578
+        },
+        "mean_signed_error": -1.157164784346581e-08,
+        "median_absolute_error": 0.0,
+        "pearson_r": 0.9999999999999994,
+        "slope": 0.9999999706591947
+      },
+      "percent_buried_volume": {
+        "MAE": 0.03020416724457777,
+        "N": 2417,
+        "R2_one_to_one": 0.9999918814627298,
+        "RMSE": 0.039967428689119025,
+        "intercept": -0.012386725969645627,
+        "maximum_absolute_error": 0.17523309820538202,
+        "maximum_case": {
+          "descriptor": "percent_buried_volume",
+          "id": "KRAKEN:369:38375",
+          "reference": 69.4119937694704,
+          "residual": 0.17523309820538202,
+          "sut": 69.58722686767578
+        },
+        "mean_signed_error": 0.002483827193823634,
+        "median_absolute_error": 0.023795384360496996,
+        "pearson_r": 0.9999960224477104,
+        "slope": 1.0003554900456377
+      },
+      "qvbur_max": {
+        "MAE": 1.0542301864460608e-05,
+        "N": 2417,
+        "R2_one_to_one": 0.9999999988845436,
+        "RMSE": 0.000335243296341418,
+        "intercept": 3.116567029975493e-06,
+        "maximum_absolute_error": 0.011656053236984931,
+        "maximum_case": {
+          "descriptor": "qvbur_max",
+          "id": "KRAKEN:1675:58993",
+          "reference": 15.60727380973909,
+          "residual": 0.011656053236984931,
+          "sut": 15.618929862976074
+        },
+        "mean_signed_error": 8.997843461240507e-06,
+        "median_absolute_error": 7.011103839715815e-07,
+        "pearson_r": 0.9999999994426995,
+        "slope": 1.0000002260111733
+      },
+      "qvbur_min": {
+        "MAE": 0.00011620048596909776,
+        "N": 2417,
+        "R2_one_to_one": 0.999997637525147,
+        "RMSE": 0.005690101368986656,
+        "intercept": -0.0001505443484026226,
+        "maximum_absolute_error": 0.27974241915605624,
+        "maximum_case": {
+          "descriptor": "qvbur_min",
+          "id": "KRAKEN:1281:54241",
+          "reference": 15.210972607699413,
+          "residual": 0.27974241915605624,
+          "sut": 15.490715026855469
+        },
+        "mean_signed_error": 0.00011539741167392301,
+        "median_absolute_error": 3.8411871727817015e-07,
+        "pearson_r": 0.9999988195178579,
+        "slope": 1.0000208831736535
+      }
+    }
+  }
+}

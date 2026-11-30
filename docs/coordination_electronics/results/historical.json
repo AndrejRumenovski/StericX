@@ -1,0 +1,970 @@
+[
+  {
+    "accepted_metrics": {
+      "bias": -0.07369986445844852,
+      "mae": 1.3141629417365523,
+      "n": 20,
+      "r2": 0.1950269907747243,
+      "rmse": 1.4973648807157953
+    },
+    "coverage": 0.5405405405405406,
+    "dataset": "Niemeyer2016_Suzuki_author",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 4.576056805753664,
+          "mahalanobis_warning": true,
+          "nearest_identity": "72",
+          "nearest_standardized_distance": 2.555150857433198,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:0",
+            "B_single:2",
+            "B_single:4"
+          ],
+          "regularized_leverage_proxy": 0.9521143140355548,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "N2016:SMC:32",
+        "observed": 3.11,
+        "panel": "B_single",
+        "predicted": 3.9657548900827706,
+        "residual": 0.8557548900827707
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 3.7868346316673973,
+          "mahalanobis_warning": true,
+          "nearest_identity": "1",
+          "nearest_standardized_distance": 2.6557906961482485,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:2"
+          ],
+          "regularized_leverage_proxy": 0.6651499939534298,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "N2016:SMC:34",
+        "observed": 4.22,
+        "panel": "B_single",
+        "predicted": 3.9614218961980625,
+        "residual": -0.25857810380193724
+      }
+    ],
+    "metrics": {
+      "bias": -0.1898865436685653,
+      "mae": 1.6039007317966452,
+      "n": 37,
+      "r2": -0.004215610351590904,
+      "rmse": 1.9094985782161742
+    },
+    "n": 37,
+    "panel": "B_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.11033523948647508,
+      "mae": 1.0828501546989198,
+      "n": 16,
+      "r2": 0.32932332185425606,
+      "rmse": 1.3438274238348575
+    },
+    "coverage": 0.43243243243243246,
+    "dataset": "Niemeyer2016_Suzuki_author",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 4.592897683142975,
+          "mahalanobis_warning": true,
+          "nearest_identity": "69",
+          "nearest_standardized_distance": 2.985169765367188,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:0"
+          ],
+          "regularized_leverage_proxy": 0.9588279330936278,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "N2016:SMC:7",
+        "observed": 4.2,
+        "panel": "C_mean",
+        "predicted": 4.648597948163144,
+        "residual": 0.4485979481631439
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 2.1854255421178377,
+          "mahalanobis_warning": false,
+          "nearest_identity": "81",
+          "nearest_standardized_distance": 0.8398288759031025,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:1",
+            "C_mean:3"
+          ],
+          "regularized_leverage_proxy": 0.2390035333392102,
+          "warnings": [
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:SMC:18",
+        "observed": 4.0,
+        "panel": "C_mean",
+        "predicted": 3.3114295570117678,
+        "residual": -0.6885704429882322
+      }
+    ],
+    "metrics": {
+      "bias": -0.3943432828172362,
+      "mae": 1.3235547799226641,
+      "n": 37,
+      "r2": 0.17978305390972105,
+      "rmse": 1.7257195702234824
+    },
+    "n": 37,
+    "panel": "C_mean"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.229029373783522,
+      "mae": 0.7698358279751598,
+      "n": 16,
+      "r2": 0.6438508825002762,
+      "rmse": 0.9499435179757667
+    },
+    "coverage": 0.43243243243243246,
+    "dataset": "Niemeyer2016_Suzuki_author",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 150.65232193259538,
+          "mahalanobis_warning": true,
+          "nearest_identity": "15",
+          "nearest_standardized_distance": 119.57622405729214,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:3",
+            "D_single:5",
+            "D_single:6",
+            "D_single:8",
+            "D_single:9"
+          ],
+          "regularized_leverage_proxy": 945.7117543200983,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:SMC:23",
+        "observed": 3.32,
+        "panel": "D_single",
+        "predicted": 102.84567102933575,
+        "residual": 99.52567102933575
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Suzuki_author",
+        "domain": {
+          "mahalanobis_distance": 5.864541905037324,
+          "mahalanobis_warning": true,
+          "nearest_identity": "39",
+          "nearest_standardized_distance": 1.9941393407098067,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:6",
+            "D_single:9"
+          ],
+          "regularized_leverage_proxy": 1.4730354898307836,
+          "warnings": [
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:SMC:24",
+        "observed": 4.15,
+        "panel": "D_single",
+        "predicted": 5.446258988933613,
+        "residual": 1.2962589889336122
+      }
+    ],
+    "metrics": {
+      "bias": 2.9234590042220585,
+      "mae": 4.004873084509289,
+      "n": 37,
+      "r2": -73.67041919160417,
+      "rmse": 16.46569816320044
+    },
+    "n": 37,
+    "panel": "D_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.5737655102904258,
+      "mae": 0.8115378276797861,
+      "n": 10,
+      "r2": -1.5942278297821848,
+      "rmse": 0.9465581498097935
+    },
+    "coverage": 0.4166666666666667,
+    "dataset": "Niemeyer2016_Heck",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 8.39123104419229,
+          "mahalanobis_warning": true,
+          "nearest_identity": "11",
+          "nearest_standardized_distance": 6.97510333034087,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:3"
+          ],
+          "regularized_leverage_proxy": 4.756683895801095,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:25",
+        "observed": -0.212,
+        "panel": "B_single",
+        "predicted": -3.2537868944847,
+        "residual": -3.0417868944846997
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 6.332170751449169,
+          "mahalanobis_warning": true,
+          "nearest_identity": "9",
+          "nearest_standardized_distance": 4.9777654489948935,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:3"
+          ],
+          "regularized_leverage_proxy": 2.735592428367222,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:22",
+        "observed": -0.677,
+        "panel": "B_single",
+        "predicted": -2.866214208300508,
+        "residual": -2.189214208300508
+      }
+    ],
+    "metrics": {
+      "bias": -0.5444499603380847,
+      "mae": 1.1771848646070993,
+      "n": 24,
+      "r2": -2.850847038260668,
+      "rmse": 1.3401885227212398
+    },
+    "n": 24,
+    "panel": "B_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.45863443535875953,
+      "mae": 0.8106908370299569,
+      "n": 7,
+      "r2": -0.8886870595872165,
+      "rmse": 0.9297389551372366
+    },
+    "coverage": 0.2916666666666667,
+    "dataset": "Niemeyer2016_Heck",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 7.434507090698919,
+          "mahalanobis_warning": true,
+          "nearest_identity": "9",
+          "nearest_standardized_distance": 5.354423128797714,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:3",
+            "C_mean:4"
+          ],
+          "regularized_leverage_proxy": 3.7472930454434996,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:22",
+        "observed": -0.677,
+        "panel": "C_mean",
+        "predicted": -2.2853102550188718,
+        "residual": -1.6083102550188717
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 7.141897146964206,
+          "mahalanobis_warning": true,
+          "nearest_identity": "9",
+          "nearest_standardized_distance": 5.74926869963184,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:2",
+            "C_mean:3"
+          ],
+          "regularized_leverage_proxy": 3.4629463238543647,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:25",
+        "observed": -0.212,
+        "panel": "C_mean",
+        "predicted": -1.7976546861553806,
+        "residual": -1.5856546861553806
+      }
+    ],
+    "metrics": {
+      "bias": -0.3994579209018663,
+      "mae": 1.012386341647662,
+      "n": 24,
+      "r2": -1.6728426424805534,
+      "rmse": 1.1165404363783646
+    },
+    "n": 24,
+    "panel": "C_mean"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.08320002183485177,
+      "mae": 0.43521346591748,
+      "n": 6,
+      "r2": -0.005515482464855559,
+      "rmse": 0.5214270451023664
+    },
+    "coverage": 0.25,
+    "dataset": "Niemeyer2016_Heck",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 135.53359426963092,
+          "mahalanobis_warning": true,
+          "nearest_identity": "15",
+          "nearest_standardized_distance": 97.24810450888653,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:3",
+            "D_single:5",
+            "D_single:6",
+            "D_single:7",
+            "D_single:8",
+            "D_single:9"
+          ],
+          "regularized_leverage_proxy": 1224.686178376329,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:23",
+        "observed": -0.564,
+        "panel": "D_single",
+        "predicted": 6.3884774642778375,
+        "residual": 6.9524774642778375
+      },
+      {
+        "accepted": false,
+        "dataset": "Niemeyer2016_Heck",
+        "domain": {
+          "mahalanobis_distance": 15.725227665222265,
+          "mahalanobis_warning": true,
+          "nearest_identity": "70",
+          "nearest_standardized_distance": 8.773235074751383,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:3",
+            "D_single:5",
+            "D_single:6",
+            "D_single:7",
+            "D_single:9",
+            "D_single:10"
+          ],
+          "regularized_leverage_proxy": 16.54801900820478,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "N2016:Heck:22",
+        "observed": -0.677,
+        "panel": "D_single",
+        "predicted": -2.6348012877639677,
+        "residual": -1.9578012877639677
+      }
+    ],
+    "metrics": {
+      "bias": -0.13029384588252482,
+      "mae": 1.1812360456954687,
+      "n": 24,
+      "r2": -5.559045135039462,
+      "rmse": 1.749073540784103
+    },
+    "n": 24,
+    "panel": "D_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -2.259919779649649,
+      "mae": 21.479704543860084,
+      "n": 27,
+      "r2": 0.13897382998199503,
+      "rmse": 28.025129355281543
+    },
+    "coverage": 0.675,
+    "dataset": "PHOSS_C",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 3.5430035259779853,
+          "mahalanobis_warning": true,
+          "nearest_identity": "340",
+          "nearest_standardized_distance": 2.1737558342962604,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:1"
+          ],
+          "regularized_leverage_proxy": 0.43618141887394957,
+          "warnings": [
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:C:104",
+        "observed": 80.3,
+        "panel": "B_single",
+        "predicted": 77.89788059580619,
+        "residual": -2.4021194041938116
+      },
+      {
+        "accepted": true,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 2.317200358814233,
+          "mahalanobis_warning": false,
+          "nearest_identity": "458",
+          "nearest_standardized_distance": 0.897502270819161,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": false,
+          "range_violations": [],
+          "regularized_leverage_proxy": 0.19809732726830565,
+          "warnings": [
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "PHOSS:C:39",
+        "observed": 59.0,
+        "panel": "B_single",
+        "predicted": 50.70281777373576,
+        "residual": -8.29718222626424
+      }
+    ],
+    "metrics": {
+      "bias": -0.3873619642647359,
+      "mae": 22.75596892890457,
+      "n": 40,
+      "r2": 0.12272832237400044,
+      "rmse": 28.2865043936205
+    },
+    "n": 40,
+    "panel": "B_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": 3.3684185576619923,
+      "mae": 20.050075198650262,
+      "n": 22,
+      "r2": -0.09726064303381987,
+      "rmse": 24.275935222315816
+    },
+    "coverage": 0.55,
+    "dataset": "PHOSS_C",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 7.589660468616466,
+          "mahalanobis_warning": true,
+          "nearest_identity": "38",
+          "nearest_standardized_distance": 4.178224499375121,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:3",
+            "C_mean:4"
+          ],
+          "regularized_leverage_proxy": 2.546142580965776,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "PHOSS:C:89",
+        "observed": 4.1,
+        "panel": "C_mean",
+        "predicted": 76.46869811325081,
+        "residual": 72.36869811325082
+      },
+      {
+        "accepted": false,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 3.106581946851178,
+          "mahalanobis_warning": false,
+          "nearest_identity": "38",
+          "nearest_standardized_distance": 1.754269339231236,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:3"
+          ],
+          "regularized_leverage_proxy": 0.46126890112326047,
+          "warnings": [
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_aryl)",
+        "observation_id": "PHOSS:C:340",
+        "observed": 45.6,
+        "panel": "C_mean",
+        "predicted": 57.18897996221726,
+        "residual": 11.588979962217259
+      }
+    ],
+    "metrics": {
+      "bias": 2.1422883524032637,
+      "mae": 25.791726135722012,
+      "n": 40,
+      "r2": -0.05457741046876596,
+      "rmse": 31.01354843405277
+    },
+    "n": 40,
+    "panel": "C_mean"
+  },
+  {
+    "accepted_metrics": {
+      "bias": -0.6441669733607844,
+      "mae": 25.812836596532186,
+      "n": 21,
+      "r2": -0.08132712411749665,
+      "rmse": 30.68078729554744
+    },
+    "coverage": 0.525,
+    "dataset": "PHOSS_C",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 117.38206715895984,
+          "mahalanobis_warning": true,
+          "nearest_identity": "449",
+          "nearest_standardized_distance": 101.66988597687104,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:1",
+            "D_single:6",
+            "D_single:8"
+          ],
+          "regularized_leverage_proxy": 444.5005948551793,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:C:104",
+        "observed": 80.3,
+        "panel": "D_single",
+        "predicted": -111.23931162606215,
+        "residual": -191.53931162606216
+      },
+      {
+        "accepted": true,
+        "dataset": "PHOSS_C",
+        "domain": {
+          "mahalanobis_distance": 2.249163611571642,
+          "mahalanobis_warning": false,
+          "nearest_identity": "529",
+          "nearest_standardized_distance": 1.096210635503172,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": false,
+          "range_violations": [],
+          "regularized_leverage_proxy": 0.1944350629554191,
+          "warnings": [
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:C:458",
+        "observed": 4.8,
+        "panel": "D_single",
+        "predicted": 36.93383797072003,
+        "residual": 32.13383797072003
+      }
+    ],
+    "metrics": {
+      "bias": -7.929513094644555,
+      "mae": 31.001395000893,
+      "n": 40,
+      "r2": -1.0892116261131228,
+      "rmse": 43.65192938371384
+    },
+    "n": 40,
+    "panel": "D_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": 2.3222147143214387,
+      "mae": 3.3151123736011443,
+      "n": 20,
+      "r2": -7.121333964741725,
+      "rmse": 4.347689593673445
+    },
+    "coverage": 0.5555555555555556,
+    "dataset": "PHOSS_D",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 3.418885363678881,
+          "mahalanobis_warning": true,
+          "nearest_identity": "449",
+          "nearest_standardized_distance": 1.763006265775236,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:2"
+          ],
+          "regularized_leverage_proxy": 0.40830732677347337,
+          "warnings": [
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "PHOSS:D:79",
+        "observed": 0.1,
+        "panel": "B_single",
+        "predicted": 10.303900047356613,
+        "residual": 10.203900047356614
+      },
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 3.2985935001225797,
+          "mahalanobis_warning": false,
+          "nearest_identity": "458",
+          "nearest_standardized_distance": 2.1330150336434235,
+          "neighbor_warning": false,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "B_single:0"
+          ],
+          "regularized_leverage_proxy": 0.38224093803390097,
+          "warnings": [
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_alkyl,C_alkyl,C_alkyl)",
+        "observation_id": "PHOSS:D:239",
+        "observed": 0.0,
+        "panel": "B_single",
+        "predicted": 10.04539723444271,
+        "residual": 10.04539723444271
+      }
+    ],
+    "metrics": {
+      "bias": -3.7108764341727403,
+      "mae": 9.001437140953644,
+      "n": 36,
+      "r2": -0.13976605046476265,
+      "rmse": 21.732494601827913
+    },
+    "n": 36,
+    "panel": "B_single"
+  },
+  {
+    "accepted_metrics": {
+      "bias": 2.2555026037112875,
+      "mae": 2.2555026037112875,
+      "n": 15,
+      "r2": null,
+      "rmse": 2.8507959190136014
+    },
+    "coverage": 0.4166666666666667,
+    "dataset": "PHOSS_D",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 4.226162252623502,
+          "mahalanobis_warning": true,
+          "nearest_identity": "102",
+          "nearest_standardized_distance": 1.932519603755989,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:1"
+          ],
+          "regularized_leverage_proxy": 0.6723558795313951,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:D:104",
+        "observed": 0.0,
+        "panel": "C_mean",
+        "predicted": 9.617856330653222,
+        "residual": 9.617856330653222
+      },
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 5.689116366391802,
+          "mahalanobis_warning": true,
+          "nearest_identity": "217",
+          "nearest_standardized_distance": 3.4775906871066122,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "C_mean:0",
+            "C_mean:2"
+          ],
+          "regularized_leverage_proxy": 1.1904129382759416,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:D:487",
+        "observed": 0.0,
+        "panel": "C_mean",
+        "predicted": 9.592163800958346,
+        "residual": 9.592163800958346
+      }
+    ],
+    "metrics": {
+      "bias": -4.2263506214058575,
+      "mae": 8.324360512687832,
+      "n": 36,
+      "r2": -0.12188902993208273,
+      "rmse": 21.56138591085283
+    },
+    "n": 36,
+    "panel": "C_mean"
+  },
+  {
+    "accepted_metrics": {
+      "bias": 4.646954516892999,
+      "mae": 4.646954516892999,
+      "n": 13,
+      "r2": null,
+      "rmse": 5.327696551968583
+    },
+    "coverage": 0.3611111111111111,
+    "dataset": "PHOSS_D",
+    "extremes": [
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 110.41393587766865,
+          "mahalanobis_warning": true,
+          "nearest_identity": "449",
+          "nearest_standardized_distance": 97.07050766455744,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:1",
+            "D_single:6",
+            "D_single:7",
+            "D_single:8"
+          ],
+          "regularized_leverage_proxy": 435.4358126156894,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:D:104",
+        "observed": 0.0,
+        "panel": "D_single",
+        "predicted": 18.928515046140742,
+        "residual": 18.928515046140742
+      },
+      {
+        "accepted": false,
+        "dataset": "PHOSS_D",
+        "domain": {
+          "mahalanobis_distance": 29.412638322083875,
+          "mahalanobis_warning": true,
+          "nearest_identity": "449",
+          "nearest_standardized_distance": 22.570963982614977,
+          "neighbor_warning": true,
+          "novel_family": true,
+          "numerical_abstention": true,
+          "range_violations": [
+            "D_single:8"
+          ],
+          "regularized_leverage_proxy": 30.931028939539157,
+          "warnings": [
+            "nearest training identity exceeds training-only distance threshold",
+            "regularized multivariate distance exceeds training-only threshold",
+            "descriptor range extrapolation",
+            "ligand family absent from training: numerical proximity does not establish chemical support"
+          ]
+        },
+        "family": "P(C_aryl,C_aryl,C_aryl)",
+        "observation_id": "PHOSS:D:15",
+        "observed": 0.0,
+        "panel": "D_single",
+        "predicted": 9.687969713395564,
+        "residual": 9.687969713395564
+      }
+    ],
+    "metrics": {
+      "bias": -2.5822577286009145,
+      "mae": 9.943948586612512,
+      "n": 36,
+      "r2": -0.1684239414645985,
+      "rmse": 22.004015675766905
+    },
+    "n": 36,
+    "panel": "D_single"
+  }
+]

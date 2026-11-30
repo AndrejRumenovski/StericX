@@ -1,0 +1,252 @@
+[
+  {
+    "accepted": true,
+    "charge_sums": [
+      -7.105427357601002e-15
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": 0.422630091120089,
+      "dipole_debye": [
+        -1.8060194914490353e-14,
+        2.4256743754917673e-16,
+        1.8022177057273991
+      ],
+      "dipole_magnitude_debye": 1.8022177057273991,
+      "esp_max_hartree_per_e": 0.019164090455822347,
+      "esp_mean_hartree_per_e": -2.6774555401602555e-05,
+      "esp_min_hartree_per_e": -0.022107910674418196,
+      "frontier": [
+        {
+          "channel": "spatial",
+          "gap_ev": 7.433918926926184,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -6.2635742551799325,
+          "lumo_ev": 1.1703446717462516,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": 0.7122193818629549,
+      "warnings": []
+    },
+    "max_arithmetic_error": 2.7755575615628914e-16,
+    "n_arithmetic_checks": 6,
+    "path": "tests/data/electronic/water_pyscf.json",
+    "scf_converged": true,
+    "sha256": "c3fd10b15d6554e32c91f95833efe3359aebdf89770c726b718315ffb70cf188"
+  },
+  {
+    "accepted": true,
+    "charge_sums": [
+      -2.220446049250313e-15
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": null,
+      "dipole_debye": [
+        1.5783660865055214e-16,
+        -5.544921182819601e-16,
+        1.6686689370263168
+      ],
+      "dipole_magnitude_debye": 1.6686689370263168,
+      "esp_max_hartree_per_e": null,
+      "esp_mean_hartree_per_e": null,
+      "esp_min_hartree_per_e": null,
+      "frontier": [
+        {
+          "channel": "alpha",
+          "gap_ev": 8.048411282520595,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -7.103013964625452,
+          "lumo_ev": 0.9453973178951425,
+          "unavailable_reason": null
+        },
+        {
+          "channel": "beta",
+          "gap_ev": 0.8397750718087647,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -6.444922175928472,
+          "lumo_ev": -5.605147104119707,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": null,
+      "warnings": []
+    },
+    "max_arithmetic_error": 0.0,
+    "n_arithmetic_checks": 4,
+    "path": "tests/data/electronic/oh_pyscf.json",
+    "scf_converged": true,
+    "sha256": "0eb496ef09371cc51fd3b3b23cac7dbe3b0fcff1b82affcca0ca12ec5625d4e1"
+  },
+  {
+    "accepted": true,
+    "charge_sums": [
+      2.8310687127941492e-14
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": null,
+      "dipole_debye": [
+        -5.47901163218351e-10,
+        -9.26591665298282,
+        1.0632883317797087e-10
+      ],
+      "dipole_magnitude_debye": 9.26591665298282,
+      "esp_max_hartree_per_e": null,
+      "esp_mean_hartree_per_e": null,
+      "esp_min_hartree_per_e": null,
+      "frontier": [
+        {
+          "channel": "spatial",
+          "gap_ev": 1.7996654698545416,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -4.12682469017226,
+          "lumo_ev": -2.3271592203177183,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": null,
+      "warnings": []
+    },
+    "max_arithmetic_error": 0.0,
+    "n_arithmetic_checks": 3,
+    "path": ".stericx/coordination_electronics/dft_v1/Ni_dppe_PBE_1/electronic.json",
+    "scf_converged": true,
+    "sha256": "070d86f3a00d891dc4acbfd7e125bd20556ea1ff9ee631ae3b482d2d5ab8bb73"
+  },
+  {
+    "accepted": false,
+    "path": ".stericx/coordination_electronics/dft_v1/PiPr3_free/electronic.json",
+    "raw_polarizability": {
+      "calculation": "central finite electric field dipole response; field +/-0.0001 au; raw field SCFs in response.json; tensor not symmetrized",
+      "tensor": [
+        [
+          110.81690787193565,
+          1.9270011634375805,
+          -2.4211733742163233
+        ],
+        [
+          1.91855219217274,
+          141.6651810919234,
+          -2.4548998554863033
+        ],
+        [
+          -2.5437639876324525,
+          -2.455099694271823,
+          135.48764073615604
+        ]
+      ],
+      "unit": "atomic_unit"
+    },
+    "rust_error": {
+      "code": "invalid_result",
+      "field": "polarizability",
+      "message": "static response tensor must be symmetric within numerical tolerance"
+    },
+    "scf_converged": true,
+    "sha256": "5672c9de7a2b352b8b7090d3b21d1c4be948a07d6f356efb6bbd2229909e2a32"
+  },
+  {
+    "accepted": true,
+    "charge_sums": [
+      -1.2656542480726785e-14
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": 4.326036886855298,
+      "dipole_debye": [
+        -1.1573663411451278,
+        0.1481928774994243,
+        -0.0223475633442434
+      ],
+      "dipole_magnitude_debye": 1.1670293013222268,
+      "esp_max_hartree_per_e": 3.4233608263778628,
+      "esp_mean_hartree_per_e": 0.6586030552604895,
+      "esp_min_hartree_per_e": -0.026883267506150332,
+      "frontier": [
+        {
+          "channel": "spatial",
+          "gap_ev": 5.385674755348801,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -4.915655730818616,
+          "lumo_ev": 0.47001902453018457,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": 19.1377815545044,
+      "warnings": []
+    },
+    "max_arithmetic_error": 3.552713678800501e-15,
+    "n_arithmetic_checks": 6,
+    "path": ".stericx/coordination_electronics/response_refinement_v1/calculation/electronic.json",
+    "scf_converged": true,
+    "sha256": "c8f51e6df5fdac00b450f717bfc6cc96d46d7f63cd1a1f4a0117500910eddece"
+  },
+  {
+    "accepted": true,
+    "charge_sums": [
+      1.4555023852835802e-13
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": null,
+      "dipole_debye": [
+        -1.6985475318030776,
+        0.07103104340144181,
+        0.021596434369282446
+      ],
+      "dipole_magnitude_debye": 1.700169265955155,
+      "esp_max_hartree_per_e": null,
+      "esp_mean_hartree_per_e": null,
+      "esp_min_hartree_per_e": null,
+      "frontier": [
+        {
+          "channel": "spatial",
+          "gap_ev": 2.228044992054954,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -3.834870836554481,
+          "lumo_ev": -1.606825844499527,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": null,
+      "warnings": []
+    },
+    "max_arithmetic_error": 0.0,
+    "n_arithmetic_checks": 3,
+    "path": ".stericx/coordination_electronics/pd_source_sp_v1/calculation/electronic.json",
+    "scf_converged": true,
+    "sha256": "11f21782e9e9c36cb6b1ff929e0bc3a5da7c349927eb7222dc49ee1cb1bd0cbe"
+  },
+  {
+    "accepted": true,
+    "charge_sums": [
+      9.43689570931383e-15
+    ],
+    "derived": {
+      "anisotropy_polarizability_angstrom3": null,
+      "dipole_debye": [
+        1.8349158033122197e-11,
+        -9.882915485125935,
+        1.0948993166909776e-13
+      ],
+      "dipole_magnitude_debye": 9.882915485125935,
+      "esp_max_hartree_per_e": null,
+      "esp_mean_hartree_per_e": null,
+      "esp_min_hartree_per_e": null,
+      "frontier": [
+        {
+          "channel": "spatial",
+          "gap_ev": 3.0700097405823064,
+          "highest_singly_occupied_ev": null,
+          "homo_ev": -4.92178630200088,
+          "lumo_ev": -1.8517765614185742,
+          "unavailable_reason": null
+        }
+      ],
+      "isotropic_polarizability_angstrom3": null,
+      "warnings": []
+    },
+    "max_arithmetic_error": 0.0,
+    "n_arithmetic_checks": 3,
+    "path": ".stericx/coordination_electronics/ni_parallel_v1/Ni_dppe_TPSSh_1/electronic.json",
+    "scf_converged": true,
+    "sha256": "4aab1eb00d397e37f734b828016d5df29284ca23423967f09a2563db986de05e"
+  }
+]

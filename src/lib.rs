@@ -2,6 +2,7 @@
 //! and kinetic simulation.
 
 pub mod coordination;
+pub mod electronic;
 pub mod density;
 pub mod ensemble;
 pub mod geometry;

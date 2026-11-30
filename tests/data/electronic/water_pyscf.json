@@ -1,0 +1,181 @@
+{
+  "atom_labels": [
+    "a0",
+    "a1",
+    "a2"
+  ],
+  "atomic_numbers": [
+    8,
+    1,
+    1
+  ],
+  "bond_orders": null,
+  "charges": [
+    {
+      "scheme": "mulliken",
+      "values_e": [
+        -0.2507202740707797,
+        0.12536013703538795,
+        0.12536013703538462
+      ]
+    }
+  ],
+  "converged": true,
+  "dipole": {
+    "convention": "total nuclear-minus-electronic in source Cartesian axes",
+    "origin_angstrom": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "unit": "atomic_unit",
+    "vector": [
+      -7.105427357601002e-15,
+      9.543337239634273e-17,
+      0.7090469981779672
+    ]
+  },
+  "electrostatic_potential": {
+    "points_angstrom": [
+      [
+        -3.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -3.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -3.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.0
+      ]
+    ],
+    "sampling_definition": "six Cartesian +/- axis points 3 angstrom from atom 0; total Coulomb potential for +1e test charge; not a density-isosurface mean",
+    "values_hartree_per_e": [
+      0.0088852206319745,
+      0.008885220631975388,
+      -0.007493634188881826,
+      -0.007493634188881826,
+      -0.022107910674418196,
+      0.019164090455822347
+    ]
+  },
+  "energy_unit": "hartree",
+  "orbital_energy_unit": "hartree",
+  "orbital_representation": "restricted_closed_shell",
+  "orbitals": [
+    {
+      "channel": "spatial",
+      "energies": [
+        -18.723898235853703,
+        -0.9043331259209113,
+        -0.4909644047105495,
+        -0.2912149819306782,
+        -0.2301821082748048,
+        0.043009373398575246,
+        0.12088656460992908,
+        0.5831853911679072,
+        0.5886965503898014,
+        0.8636999008349213,
+        0.8740746010672842,
+        0.9593088113853199,
+        1.0370534603476713,
+        1.27409038540643,
+        1.4482085231396535,
+        1.5466305381504712,
+        1.7257723079982166,
+        2.2806430708369323,
+        2.291837440311504,
+        2.8665911646537263,
+        3.0069351466355014,
+        3.1015633814902865,
+        3.563537929929,
+        3.7181340859145906
+      ],
+      "occupations": [
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "polarizability": {
+    "calculation": "central finite electric field dipole response; field +/-0.0001 au; raw field SCFs in response.json; tensor not symmetrized",
+    "tensor": [
+      [
+        6.528296759629737,
+        -1.021405182655144e-10,
+        9.103828801926284e-11
+      ],
+      [
+        1.7755185482123307e-13,
+        3.247134247050151,
+        1.9677306967816488e-12
+      ],
+      [
+        -8.548717289613705e-11,
+        -1.099120794378905e-10,
+        4.64345288971213
+      ]
+    ],
+    "unit": "atomic_unit"
+  },
+  "provenance": {
+    "basis": "def2-svp",
+    "dispersion": "none",
+    "ecp": "none",
+    "formal_charge": 0,
+    "geometry_sha256": "cb4aa62b9636fcdc65c13e25eba9b7857b011b2c8f14c6a90d09c43d491f40b5",
+    "method": "PBE",
+    "molecular_identity": "water analytic input",
+    "multiplicity": 1,
+    "program": "PySCF",
+    "solvent": "gas",
+    "source": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/fixtures/water_pyscf/pyscf.log",
+    "version": "2.15.1"
+  },
+  "reported_gap_ev": null,
+  "represented_electrons": 10,
+  "schema_version": 1,
+  "spin_squared": null,
+  "total_energy": -76.26306563229568
+}

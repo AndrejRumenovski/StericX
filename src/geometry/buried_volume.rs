@@ -127,6 +127,48 @@ impl CertifiedBuriedVolumeFrame {
 }
 
 impl BuriedVolumeCalculator {
+    /// One explicit frame with independently selected occupancy atoms.
+    ///
+    /// Frame indices refer to `frame_molecule`, while only `occupancy_molecule`
+    /// contributes atom balls. This opt-in interface does not infer coordination,
+    /// require a trivalent donor, or change the historical three-plane average.
+    pub fn compute_explicit_frame(
+        frame_molecule: &Molecule,
+        occupancy_molecule: &Molecule,
+        donor_idx: usize,
+        plane_idx: usize,
+        center: Vec3,
+        config: BuriedVolumeConfig,
+    ) -> Result<RegionalBuriedVolume, BuriedVolumeError> {
+        validate_config(config)?;
+        if donor_idx == plane_idx
+            || donor_idx >= frame_molecule.atoms.len()
+            || plane_idx >= frame_molecule.atoms.len()
+        {
+            return Err(BuriedVolumeError(
+                "donor and plane atoms must be valid and distinct".into(),
+            ));
+        }
+        let basis = coordinate_basis(frame_molecule, donor_idx, plane_idx, center)?;
+        let sphere = reusable_integration_grid(config);
+        if sphere.is_empty() {
+            return Err(BuriedVolumeError(
+                "integration grid contains no points".into(),
+            ));
+        }
+        let atoms = aligned_atoms(occupancy_molecule, center, basis, config)?;
+        let volumes = occupied_grid_volumes(&sphere, &atoms, config.sphere_radius);
+        Ok(RegionalBuriedVolume {
+            plane_atom_index: plane_idx,
+            axes: [basis.x.to_array(), basis.y.to_array(), basis.z.to_array()],
+            buried_volume: volumes.buried_volume,
+            quadrants: volumes.quadrants,
+            octants: volumes.octants,
+            near_vbur: volumes.near_vbur,
+            far_vbur: volumes.far_vbur,
+        })
+    }
+
     /// Prepare one explicit donor-plane frame, independently of finite-grid density.
     /// The center and plane atom are supplied, so no coordination/protonation or
     /// ensemble population is inferred. Repeat for each desired molecular plane.

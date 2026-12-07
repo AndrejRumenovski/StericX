@@ -113,6 +113,20 @@ def peak_rss_bytes():
     return value if sys.platform == "darwin" else value * 1024
 
 
+def current_rss_bytes():
+    """Linux resident-memory sample; absent on unsupported platforms."""
+    if sys.platform != "linux":
+        return None
+    try:
+        with Path("/proc/self/status").open() as stream:
+            for line in stream:
+                if line.startswith("VmRSS:"):
+                    return int(line.split()[1]) * 1024
+    except (OSError, ValueError):
+        pass
+    return None
+
+
 def write_json(path, value):
     with path.open("x", encoding="utf-8") as stream:
         json.dump(value, stream, indent=2, allow_nan=False)
@@ -160,6 +174,7 @@ def main():
         unique_molecules=None,
         uniqueness_note="record counts are calculations; no molecular deduplication",
         chunk_count=0,
+        memory_samples=[],
         engine_and_transport_wall_seconds=0.0,
         serialization_and_write_wall_seconds=0.0,
         chunk_engine_latency_min_seconds=None,
@@ -200,11 +215,21 @@ def main():
             ] += 1
         output.flush()
         report["serialization_and_write_wall_seconds"] += time.perf_counter() - stage
+        # At most 32 logarithmically spaced samples; never a growing per-record log.
+        count = report["chunk_count"]
+        if count & (count - 1) == 0 and len(report["memory_samples"]) < 32:
+            report["memory_samples"].append(
+                dict(
+                    records_written=report["records_written"],
+                    current_rss_bytes=current_rss_bytes(),
+                    peak_rss_bytes=peak_rss_bytes(),
+                )
+            )
 
     try:
         with (
             args.input.open("rb") as source,
-            (args.output / "results.jsonl").open("xb") as output,
+            (args.output / "results.jsonl").open("xb", buffering=1024 * 1024) as output,
         ):
             chunk = []
             for record in records(source, args.max_record_bytes, digest):
@@ -221,6 +246,7 @@ def main():
             wall_seconds=wall,
             process_cpu_seconds=time.process_time() - cpu_started,
             peak_rss_bytes=peak_rss_bytes(),
+            final_current_rss_bytes=current_rss_bytes(),
             records_per_second=report["records_written"] / wall,
             consumed_input_sha256=digest.hexdigest(),
             written_output_sha256=output_digest.hexdigest(),

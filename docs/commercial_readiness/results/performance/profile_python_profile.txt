@@ -1,0 +1,60 @@
+Mon Dec  7 17:32:06 2026    /run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/python.pstats
+
+         450129 function calls (449307 primitive calls) in 3.079 seconds
+
+   Ordered by: cumulative time
+   List reduced from 801 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    158/1    0.008    0.000    3.079    3.079 {built-in method builtins.exec}
+        1    0.000    0.000    3.079    3.079 evaluate.py:1(<module>)
+        1    0.028    0.028    3.055    3.055 evaluate.py:136(main)
+       79    0.023    0.000    2.845    0.036 evaluate.py:190(process)
+    10079    0.012    0.000    1.495    0.000 evaluate.py:49(calculate)
+       79    0.000    0.000    1.475    0.019 __init__.py:48(molecular_features)
+       79    1.132    0.014    1.132    0.014 {built-in method stericx._native.molecular_features}
+    10000    0.936    0.000    0.936    0.000 {method 'write' of '_io.BufferedWriter' objects}
+    10080    0.014    0.000    0.419    0.000 __init__.py:183(dumps)
+    10080    0.010    0.000    0.403    0.000 encoder.py:183(encode)
+    10079    0.014    0.000    0.397    0.000 __init__.py:299(loads)
+    10082    0.389    0.000    0.389    0.000 encoder.py:205(iterencode)
+    10079    0.010    0.000    0.357    0.000 decoder.py:333(decode)
+    10079    0.338    0.000    0.338    0.000 decoder.py:344(raw_decode)
+    10001    0.011    0.000    0.156    0.000 evaluate.py:26(records)
+       79    0.000    0.000    0.062    0.001 __init__.py:109(_json)
+    20000    0.043    0.000    0.043    0.000 {method 'update' of '_hashlib.HASH' objects}
+    47/11    0.000    0.000    0.028    0.003 <frozen importlib._bootstrap>:1349(_find_and_load)
+    47/11    0.000    0.000    0.028    0.003 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+    38/11    0.000    0.000    0.027    0.002 <frozen importlib._bootstrap>:911(_load_unlocked)
+    24/10    0.000    0.000    0.027    0.003 <frozen importlib._bootstrap_external>:993(exec_module)
+    89/22    0.000    0.000    0.025    0.001 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+        3    0.000    0.000    0.017    0.006 __init__.py:1(<module>)
+    10001    0.015    0.000    0.015    0.000 {method 'readline' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.015    0.015 _types.py:1(<module>)
+       22    0.000    0.000    0.014    0.001 dataclasses.py:1264(wrap)
+       22    0.001    0.000    0.014    0.001 dataclasses.py:921(_process_class)
+       78    0.011    0.000    0.011    0.000 {method 'clear' of 'list' objects}
+    10001    0.010    0.000    0.010    0.000 decoder.py:285(__init__)
+    10000    0.006    0.000    0.010    0.000 __init__.py:244(detect_encoding)
+      132    0.000    0.000    0.009    0.000 dataclasses.py:449(_create_fn)
+    64197    0.007    0.000    0.007    0.000 {built-in method builtins.isinstance}
+        1    0.000    0.000    0.006    0.006 platform.py:1220(platform)
+        1    0.000    0.000    0.006    0.006 platform.py:862(__iter__)
+        1    0.000    0.000    0.006    0.006 functools.py:982(__get__)
+        1    0.000    0.000    0.006    0.006 platform.py:858(processor)
+        1    0.000    0.000    0.006    0.006 platform.py:797(get)
+        1    0.000    0.000    0.006    0.006 platform.py:819(from_subprocess)
+    20556    0.005    0.000    0.005    0.000 {method 'match' of 're.Pattern' objects}
+    31326    0.004    0.000    0.004    0.000 {method 'get' of 'dict' objects}
+        1    0.000    0.000    0.004    0.004 pathlib.py:1(<module>)
+    10004    0.004    0.000    0.004    0.000 {method 'decode' of 'bytes' objects}
+    30022    0.004    0.000    0.004    0.000 {method 'startswith' of 'bytes' objects}
+        1    0.000    0.000    0.003    0.003 subprocess.py:417(check_output)
+        1    0.000    0.000    0.003    0.003 subprocess.py:506(run)
+41771/41719    0.003    0.000    0.003    0.000 {built-in method builtins.len}
+       24    0.000    0.000    0.003    0.000 <frozen importlib._bootstrap_external>:1066(get_code)
+    10042    0.003    0.000    0.003    0.000 {method 'encode' of 'str' objects}
+       22    0.000    0.000    0.003    0.000 dataclasses.py:638(_frozen_get_del_attr)
+       22    0.000    0.000    0.003    0.000 dataclasses.py:568(_init_fn)
+
+

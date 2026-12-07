@@ -230,3 +230,44 @@ this log is not a declaration of readiness.
 - Tests cover both callers, ordinary aliases/order and special files. Production
   binary tests, full Rust regression and strict all-target Clippy pass. Traversal
   is not a sandbox against concurrent filesystem mutation or external symlinks.
+
+## 2026-12-07 — Security, integration and local evaluation
+
+- Patched serde_json/PyO3 and isolated research-environment advisories. Current
+  native/wheel dependency audits pass against the frozen RustSec snapshot;
+  Python scans pass for the new environments. The old research environment is
+  preserved for reproduction. See SECURITY_AUDIT and its before/after receipts.
+- Replayed all 128,021 historical outputs exactly after dependency updates;
+  418 Rust tests and 74 tests in each Python variant pass. Bounded ASan fuzzing,
+  targeted Miri, Memcheck and network-syscall checks are recorded with limits.
+- LICENSE_AUDIT preserves existing terms, ownership questions and dataset
+  exclusions. Generic source packages remain uncleared. API_CONTRACT specifies
+  actual public schemas/defaults/error limitations; no zero-copy input claim.
+- Added six executed local integration examples and a bounded ordered JSONL
+  evaluator. Fresh portable electronic checks preserve 85 feature rows, audit
+  seven canonical exports and independently pass 4,126 electronic comparisons.
+
+## 2026-12-07 — Industrial diagnostics and bounded output optimization
+
+- Sequential diagnostics cover 100/1,000/10,000/100,000 JSONL records, thread
+  scaling, native stage/allocation measurements and one million repeated native
+  calculations. Inputs are explicitly synthetic; quiet gates fail, so these
+  results establish no new controlled competitor ratio. All thread-output
+  fingerprints match. Memory samples plateau over the measured 100,000 rows.
+- Separate Callgrind flamegraphs and Python profiles identify occupancy work in
+  large geometries and significant output/JSON overhead in the Python workflow.
+  Hardware counters remain unavailable. Instrumented instruction counts are not
+  CPU time, cycles, IPC or measured cache behavior.
+- Froze one buffer experiment before changing the evaluator. Four alternating
+  pairs preserve every output byte; median 10,000-record wall time is
+  2.983/2.244 s before/after, with equal paired median peak RSS. Write syscalls
+  fall from 10,003 to 82 in separate traces. Accepted a fixed 1 MiB output buffer,
+  still flushed after every bounded chunk. No scientific code changed.
+- Eight adversarial workflows and the radius/1,000-conformer/SIGINT checks pass
+  with the new buffer. Original radius equality checking incorrectly compared
+  timing instrumentation; preserved failure/diagnostic rows show only
+  elapsed/preparation seconds differ. Corrected checks require exact equality of
+  every scientific field. Requested profile tolerances remain visibly unmet.
+- A final measurement controller initially failed on a deliberately absent
+  electronic input after its evaluation runs; retained its controller/logs and
+  corrected optional-input handling. No engine result or fixture was changed.

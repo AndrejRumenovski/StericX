@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540">
+<rect width="100%" height="100%" fill="#faf9f6"/>
+<text x="20" y="25" font-family="sans-serif" font-size="18">StericX: Callgrind instruction flamegraph</text>
+<text x="20" y="48" font-family="sans-serif" font-size="12">558,396,901 modeled instructions; caller contexts limited to 40 frames; widths are not CPU time. Hover for counts.</text>
+<g><title>all instructions: 558,396,901 instructions (100.000%)</title><rect x="20.000" y="515" width="1360.000" height="18" fill="rgb(245,191,108)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.000" y="528" font-family="monospace" font-size="10">all instructions</text>
+</g>
+<g><title>0x00000000000232c0: 87,066,975 instructions (15.592%)</title><rect x="20.000" y="495" width="212.055" height="18" fill="rgb(245,166,93)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.000" y="508" font-family="monospace" font-size="10">0x00000000000232c0</text>
+</g>
+<g><title>(below main): 86,790,653 instructions (15.543%)</title><rect x="20.000" y="475" width="211.382" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.000" y="488" font-family="monospace" font-size="10">(below main)</text>
+</g>
+<g><title>__libc_start_main@@GLIBC_2.34: 86,790,641 instructions (15.543%)</title><rect x="20.000" y="455" width="211.382" height="18" fill="rgb(245,126,69)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.000" y="468" font-family="monospace" font-size="10">__libc_start_main@@GLIBC_2.34</text>
+</g>
+<g><title>(below main): 86,790,460 instructions (15.543%)</title><rect x="20.000" y="435" width="211.382" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.000" y="448" font-family="monospace" font-size="10">(below main)</text>
+</g>
+<g><title>main: 86,787,280 instructions (15.542%)</title><rect x="20.008" y="415" width="211.374" height="18" fill="rgb(245,114,62)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.008" y="428" font-family="monospace" font-size="10">main</text>
+</g>
+<g><title>std::rt::lang_start_internal: 86,787,269 instructions (15.542%)</title><rect x="20.008" y="395" width="211.374" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.008" y="408" font-family="monospace" font-size="10">std::rt::lang_start_internal</text>
+</g>
+<g><title>pthread_getattr_np@@GLIBC_2.32: 104,510 instructions (0.019%)</title><rect x="20.010" y="375" width="0.255" height="18" fill="rgb(245,195,111)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__isoc23_sscanf: 91,249 instructions (0.016%)</title><rect x="20.011" y="355" width="0.222" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__vfscanf_internal: 81,860 instructions (0.015%)</title><rect x="20.028" y="335" width="0.199" height="18" fill="rgb(245,191,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>std::rt::lang_start::&lt;core::result::Result&lt;(), alloc::boxed::Box&lt;dyn core::error::Error&gt;&gt;&gt;::{closure#0}: 86,680,546 instructions (15.523%)</title><rect x="20.265" y="375" width="211.114" height="18" fill="rgb(245,123,68)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.265" y="388" font-family="monospace" font-size="10">std::rt::lang_start::&lt;core::re</text>
+</g>
+<g><title>std::sys::backtrace::__rust_begin_short_backtrace::&lt;fn() -&gt; core::result::Result&lt;(), alloc::boxed::Box&lt;dyn core::error::Error&gt;&gt;, core::result::Result&lt;(), alloc::boxed::Box&lt;dyn core::error::Error&gt;&gt;&gt;: 86,680,532 instructions (15.523%)</title><rect x="20.265" y="355" width="211.114" height="18" fill="rgb(245,120,66)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.265" y="368" font-family="monospace" font-size="10">std::sys::backtrace::__rust_be</text>
+</g>
+<g><title>coordination_benchmark::main: 86,680,528 instructions (15.523%)</title><rect x="20.265" y="335" width="211.114" height="18" fill="rgb(245,129,71)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.265" y="348" font-family="monospace" font-size="10">coordination_benchmark::main</text>
+</g>
+<g><title>steric_x::featurization::extract: 86,549,798 instructions (15.500%)</title><rect x="20.579" y="315" width="210.796" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+<text x="23.579" y="328" font-family="monospace" font-size="10">steric_x::featurization::extra</text>
+</g>
+<g><title>&lt;steric_x::geometry::buried_volume::BuriedVolumeCalculator&gt;::compute_explicit_frame: 1,535,093 instructions (0.275%)</title><rect x="20.606" y="295" width="3.739" height="18" fill="rgb(245,186,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_grid_volumes: 290,092 instructions (0.052%)</title><rect x="20.618" y="275" width="0.707" height="18" fill="rgb(245,121,67)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_prepared_avx2: 289,706 instructions (0.052%)</title><rect x="20.619" y="255" width="0.706" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::sterimol::SterimolCalculator&gt;::compute_with_dummy: 113,946 instructions (0.020%)</title><rect x="24.349" y="295" width="0.278" height="18" fill="rgb(245,131,72)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::sterimol::project: 113,906 instructions (0.020%)</title><rect x="24.349" y="275" width="0.277" height="18" fill="rgb(245,124,68)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::sterimol::params_from_projection: 112,268 instructions (0.020%)</title><rect x="24.349" y="255" width="0.273" height="18" fill="rgb(245,177,100)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>alloc::fmt::format::format_inner: 61,643 instructions (0.011%)</title><rect x="24.633" y="295" width="0.150" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::featurization::add::&lt;alloc::string::String&gt;: 84,277 instructions (0.015%)</title><rect x="24.807" y="295" width="0.205" height="18" fill="rgb(245,139,77)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::sphere_union_volume_certified_regions: 84,664,886 instructions (15.162%)</title><rect x="25.017" y="295" width="206.205" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+<text x="28.017" y="308" font-family="monospace" font-size="10">steric_x::geometry::continuous</text>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::integrate_regions: 84,660,819 instructions (15.161%)</title><rect x="25.019" y="275" width="206.195" height="18" fill="rgb(245,160,90)" stroke="#fff" stroke-width="0.3"/>
+<text x="28.019" y="288" font-family="monospace" font-size="10">steric_x::geometry::continuous</text>
+</g>
+<g><title>&lt;alloc::collections::binary_heap::BinaryHeap&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::push: 1,792,044 instructions (0.321%)</title><rect x="25.019" y="255" width="4.365" height="18" fill="rgb(245,116,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::grow_one: 370,984 instructions (0.066%)</title><rect x="25.019" y="235" width="0.904" height="18" fill="rgb(245,177,100)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 370,456 instructions (0.066%)</title><rect x="25.019" y="215" width="0.902" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>realloc: 368,743 instructions (0.066%)</title><rect x="25.021" y="195" width="0.898" height="18" fill="rgb(245,164,92)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_realloc: 366,987 instructions (0.066%)</title><rect x="25.021" y="175" width="0.894" height="18" fill="rgb(245,117,64)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>0x0000000004b136a0: 361,655 instructions (0.065%)</title><rect x="25.021" y="155" width="0.881" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms: 361,633 instructions (0.065%)</title><rect x="25.021" y="135" width="0.881" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>free: 1,422,238 instructions (0.255%)</title><rect x="29.388" y="255" width="3.464" height="18" fill="rgb(245,167,94)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_chunk: 971,634 instructions (0.174%)</title><rect x="29.388" y="235" width="2.366" height="18" fill="rgb(245,187,106)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_merge_chunk: 787,969 instructions (0.141%)</title><rect x="29.388" y="215" width="1.919" height="18" fill="rgb(245,132,73)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_maybe_trim: 152,034 instructions (0.027%)</title><rect x="29.388" y="195" width="0.370" height="18" fill="rgb(245,156,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>unlink_chunk.isra.0: 121,037 instructions (0.022%)</title><rect x="29.758" y="195" width="0.295" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::measure: 22,900,570 instructions (4.101%)</title><rect x="32.853" y="255" width="55.775" height="18" fill="rgb(245,143,80)" stroke="#fff" stroke-width="0.3"/>
+<text x="35.853" y="268" font-family="monospace" font-size="10">steric</text>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 6,159,952 instructions (1.103%)</title><rect x="32.853" y="235" width="15.003" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::regional_cell: 44,199,084 instructions (7.915%)</title><rect x="88.628" y="255" width="107.649" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+<text x="91.628" y="268" font-family="monospace" font-size="10">steric_x::geom</text>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;usize&gt;&gt;::grow_one: 2,209,792 instructions (0.396%)</title><rect x="88.630" y="235" width="5.382" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::grow_amortized: 2,118,344 instructions (0.379%)</title><rect x="88.630" y="215" width="5.159" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 1,765,616 instructions (0.316%)</title><rect x="88.630" y="195" width="4.300" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>malloc: 1,386,760 instructions (0.248%)</title><rect x="88.630" y="175" width="3.378" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__libc_malloc2: 1,045,712 instructions (0.187%)</title><rect x="88.630" y="155" width="2.547" height="18" fill="rgb(245,157,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_malloc: 804,070 instructions (0.144%)</title><rect x="88.630" y="135" width="1.958" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 516,048 instructions (0.092%)</title><rect x="94.015" y="235" width="1.257" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval&gt;::mul: 574,014 instructions (0.103%)</title><rect x="95.272" y="235" width="1.398" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;usize, &lt;[usize]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_smooth::{closure#1}&gt;::{closure#0}&gt;: 184,532 instructions (0.033%)</title><rect x="96.670" y="235" width="0.449" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_endpoint_value: 1,925,712 instructions (0.345%)</title><rect x="97.119" y="235" width="4.690" height="18" fill="rgb(245,148,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_length: 3,199,640 instructions (0.573%)</title><rect x="101.810" y="235" width="7.793" height="18" fill="rgb(245,147,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;(f64, f64), &lt;[(f64, f64)]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_length::{closure#1}&gt;::{closure#0}&gt;: 992,760 instructions (0.178%)</title><rect x="101.810" y="215" width="2.418" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 1,476,052 instructions (0.264%)</title><rect x="109.603" y="235" width="3.595" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_span: 13,479,790 instructions (2.414%)</title><rect x="113.198" y="235" width="32.831" height="18" fill="rgb(245,173,98)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 9,043,430 instructions (1.620%)</title><rect x="113.198" y="215" width="22.026" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_dl_start: 275,250 instructions (0.049%)</title><rect x="231.385" y="475" width="0.670" height="18" fill="rgb(245,134,74)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_dl_sysdep_start: 274,630 instructions (0.049%)</title><rect x="231.385" y="455" width="0.669" height="18" fill="rgb(245,159,89)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>dl_main: 242,323 instructions (0.043%)</title><rect x="231.464" y="435" width="0.590" height="18" fill="rgb(245,189,107)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_dl_relocate_object: 189,023 instructions (0.034%)</title><rect x="231.578" y="415" width="0.460" height="18" fill="rgb(245,164,92)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_dl_relocate_object_no_relro: 188,830 instructions (0.034%)</title><rect x="231.578" y="395" width="0.460" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_dl_lookup_symbol_x: 129,860 instructions (0.023%)</title><rect x="231.578" y="375" width="0.316" height="18" fill="rgb(245,121,66)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>do_lookup_x: 94,921 instructions (0.017%)</title><rect x="231.578" y="355" width="0.231" height="18" fill="rgb(245,194,110)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>clone: 471,329,926 instructions (84.408%)</title><rect x="232.055" y="495" width="1147.945" height="18" fill="rgb(245,170,96)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="508" font-family="monospace" font-size="10">clone</text>
+</g>
+<g><title>start_thread: 471,329,919 instructions (84.408%)</title><rect x="232.055" y="475" width="1147.945" height="18" fill="rgb(245,116,64)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="488" font-family="monospace" font-size="10">start_thread</text>
+</g>
+<g><title>&lt;std::sys::thread::unix::Thread&gt;::new::thread_start: 471,329,216 instructions (84.408%)</title><rect x="232.055" y="455" width="1147.943" height="18" fill="rgb(245,137,76)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="468" font-family="monospace" font-size="10">&lt;std::sys::thread::unix::Thread&gt;::new::thread_start</text>
+</g>
+<g><title>&lt;std::thread::lifecycle::spawn_unchecked&lt;&lt;rayon_core::registry::DefaultSpawn as rayon_core::registry::ThreadSpawn&gt;::spawn::{closure#0}, ()&gt;::{closure#1} as core::ops::function::FnOnce&lt;()&gt;&gt;::call_once::{shim:vtable#0}: 471,326,396 instructions (84.407%)</title><rect x="232.055" y="435" width="1147.936" height="18" fill="rgb(245,186,105)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="448" font-family="monospace" font-size="10">&lt;std::thread::lifecycle::spawn_unchecked&lt;&lt;rayon_core::registry::DefaultSpawn as rayon_core::registry::ThreadSpawn&gt;::spawn::{closure#0}, ()&gt;::{closure#1} as core::ops::function::</text>
+</g>
+<g><title>std::sys::backtrace::__rust_begin_short_backtrace::&lt;&lt;rayon_core::registry::DefaultSpawn as rayon_core::registry::ThreadSpawn&gt;::spawn::{closure#0}, ()&gt;: 471,326,041 instructions (84.407%)</title><rect x="232.055" y="415" width="1147.935" height="18" fill="rgb(245,129,71)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="428" font-family="monospace" font-size="10">std::sys::backtrace::__rust_begin_short_backtrace::&lt;&lt;rayon_core::registry::DefaultSpawn as rayon_core::registry::ThreadSpawn&gt;::spawn::{closure#0}, ()&gt;</text>
+</g>
+<g><title>&lt;rayon_core::registry::ThreadBuilder&gt;::run: 471,326,039 instructions (84.407%)</title><rect x="232.055" y="395" width="1147.935" height="18" fill="rgb(245,195,111)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.055" y="408" font-family="monospace" font-size="10">&lt;rayon_core::registry::ThreadBuilder&gt;::run</text>
+</g>
+<g><title>&lt;rayon_core::registry::WorkerThread&gt;::wait_until_cold: 471,325,481 instructions (84.407%)</title><rect x="232.057" y="375" width="1147.934" height="18" fill="rgb(245,183,104)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.057" y="388" font-family="monospace" font-size="10">&lt;rayon_core::registry::WorkerThread&gt;::wait_until_cold</text>
+</g>
+<g><title>&lt;rayon_core::job::StackJob&lt;rayon_core::latch::LatchRef&lt;rayon_core::latch::LockLatch&gt;, &lt;rayon_core::registry::Registry&gt;::in_worker_cold&lt;&lt;rayon_core::thread_pool::ThreadPool&gt;::install&lt;coordination_benchmark::main::{closure#0}, core::result::Result&lt;(), alloc::string::String&gt;&gt;::{closure#0}, core::result::Result&lt;(), alloc::string::String&gt;&gt;::{closure#0}::{closure#0}, core::result::Result&lt;(), alloc::string::String&gt;&gt; as rayon_core::job::Job&gt;::execute: 43,872,776 instructions (7.857%)</title><rect x="232.057" y="355" width="106.854" height="18" fill="rgb(245,134,74)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.057" y="368" font-family="monospace" font-size="10">&lt;rayon_core::j</text>
+</g>
+<g><title>coordination_benchmark::main::{closure#0}: 43,872,673 instructions (7.857%)</title><rect x="232.057" y="335" width="106.854" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.057" y="348" font-family="monospace" font-size="10">coordination_b</text>
+</g>
+<g><title>steric_x::featurization::extract: 43,854,371 instructions (7.854%)</title><rect x="232.101" y="315" width="106.809" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+<text x="235.101" y="328" font-family="monospace" font-size="10">steric_x::feat</text>
+</g>
+<g><title>&lt;steric_x::geometry::buried_volume::BuriedVolumeCalculator&gt;::compute_explicit_frame: 1,389,892 instructions (0.249%)</title><rect x="232.114" y="295" width="3.385" height="18" fill="rgb(245,186,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_grid_volumes: 144,885 instructions (0.026%)</title><rect x="232.128" y="275" width="0.353" height="18" fill="rgb(245,121,67)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_prepared_avx2: 144,853 instructions (0.026%)</title><rect x="232.128" y="255" width="0.353" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::sphere_union_volume_certified_regions: 42,288,941 instructions (7.573%)</title><rect x="235.836" y="295" width="102.997" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+<text x="238.836" y="308" font-family="monospace" font-size="10">steric_x::geom</text>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::integrate_regions: 42,286,672 instructions (7.573%)</title><rect x="235.838" y="275" width="102.991" height="18" fill="rgb(245,160,90)" stroke="#fff" stroke-width="0.3"/>
+<text x="238.838" y="288" font-family="monospace" font-size="10">steric_x::geom</text>
+</g>
+<g><title>&lt;alloc::collections::binary_heap::BinaryHeap&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::push: 849,829 instructions (0.152%)</title><rect x="235.838" y="255" width="2.070" height="18" fill="rgb(245,116,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::grow_one: 139,299 instructions (0.025%)</title><rect x="235.838" y="235" width="0.339" height="18" fill="rgb(245,177,100)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 139,035 instructions (0.025%)</title><rect x="235.838" y="215" width="0.339" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>realloc: 138,366 instructions (0.025%)</title><rect x="235.838" y="195" width="0.337" height="18" fill="rgb(245,164,92)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_realloc: 137,456 instructions (0.025%)</title><rect x="235.838" y="175" width="0.335" height="18" fill="rgb(245,117,64)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>0x0000000004b136a0: 134,125 instructions (0.024%)</title><rect x="235.838" y="155" width="0.327" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms: 134,115 instructions (0.024%)</title><rect x="235.838" y="135" width="0.327" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>free: 704,967 instructions (0.126%)</title><rect x="237.910" y="255" width="1.717" height="18" fill="rgb(245,167,94)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_chunk: 470,167 instructions (0.084%)</title><rect x="237.910" y="235" width="1.145" height="18" fill="rgb(245,187,106)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_merge_chunk: 378,353 instructions (0.068%)</title><rect x="237.910" y="215" width="0.921" height="18" fill="rgb(245,132,73)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_maybe_trim: 76,004 instructions (0.014%)</title><rect x="237.910" y="195" width="0.185" height="18" fill="rgb(245,156,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::measure: 11,450,285 instructions (2.051%)</title><rect x="239.627" y="255" width="27.888" height="18" fill="rgb(245,143,80)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 3,079,976 instructions (0.552%)</title><rect x="239.627" y="235" width="7.501" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::regional_cell: 22,108,071 instructions (3.959%)</title><rect x="267.515" y="255" width="53.845" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+<text x="270.515" y="268" font-family="monospace" font-size="10">steric</text>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;usize&gt;&gt;::grow_one: 1,113,265 instructions (0.199%)</title><rect x="267.517" y="235" width="2.711" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::grow_amortized: 1,067,541 instructions (0.191%)</title><rect x="267.517" y="215" width="2.600" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 891,177 instructions (0.160%)</title><rect x="267.517" y="195" width="2.171" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>malloc: 701,749 instructions (0.126%)</title><rect x="267.517" y="175" width="1.709" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__libc_malloc2: 531,221 instructions (0.095%)</title><rect x="267.517" y="155" width="1.294" height="18" fill="rgb(245,157,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_malloc: 400,882 instructions (0.072%)</title><rect x="267.517" y="135" width="0.976" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 258,024 instructions (0.046%)</title><rect x="270.229" y="235" width="0.628" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval&gt;::mul: 287,007 instructions (0.051%)</title><rect x="270.858" y="235" width="0.699" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;usize, &lt;[usize]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_smooth::{closure#1}&gt;::{closure#0}&gt;: 92,266 instructions (0.017%)</title><rect x="271.557" y="235" width="0.225" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_endpoint_value: 962,856 instructions (0.172%)</title><rect x="271.782" y="235" width="2.345" height="18" fill="rgb(245,148,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_length: 1,599,820 instructions (0.287%)</title><rect x="274.127" y="235" width="3.896" height="18" fill="rgb(245,147,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;(f64, f64), &lt;[(f64, f64)]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_length::{closure#1}&gt;::{closure#0}&gt;: 496,380 instructions (0.089%)</title><rect x="274.127" y="215" width="1.209" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 738,026 instructions (0.132%)</title><rect x="278.023" y="235" width="1.797" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_span: 6,739,895 instructions (1.207%)</title><rect x="279.821" y="235" width="16.415" height="18" fill="rgb(245,173,98)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 4,521,715 instructions (0.810%)</title><rect x="279.821" y="215" width="11.013" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;rayon_core::job::StackJob&lt;rayon_core::latch::LatchRef&lt;rayon_core::latch::LockLatch&gt;, &lt;rayon_core::registry::Registry&gt;::in_worker_cold&lt;&lt;rayon_core::thread_pool::ThreadPool&gt;::install&lt;coordination_benchmark::main::{closure#1}, core::result::Result&lt;(), alloc::string::String&gt;&gt;::{closure#0}, core::result::Result&lt;(), alloc::string::String&gt;&gt;::{closure#0}::{closure#0}, core::result::Result&lt;(), alloc::string::String&gt;&gt; as rayon_core::job::Job&gt;::execute: 427,442,972 instructions (76.548%)</title><rect x="338.911" y="355" width="1041.056" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+<text x="341.911" y="368" font-family="monospace" font-size="10">&lt;rayon_core::job::StackJob&lt;rayon_core::latch::LatchRef&lt;rayon_core::latch::LockLatch&gt;, &lt;rayon_core::registry::Registry&gt;::in_worker_cold&lt;&lt;rayon_core::thread_pool:</text>
+</g>
+<g><title>coordination_benchmark::main::{closure#0}: 427,442,793 instructions (76.548%)</title><rect x="338.911" y="335" width="1041.056" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+<text x="341.911" y="348" font-family="monospace" font-size="10">coordination_benchmark::main::{closure#0}</text>
+</g>
+<g><title>core::ptr::drop_glue::&lt;steric_x::featurization::FeatureRow&gt;: 178,197 instructions (0.032%)</title><rect x="338.918" y="315" width="0.434" height="18" fill="rgb(245,134,74)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>free: 160,487 instructions (0.029%)</title><rect x="338.918" y="295" width="0.391" height="18" fill="rgb(245,167,94)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_chunk: 112,059 instructions (0.020%)</title><rect x="338.918" y="275" width="0.273" height="18" fill="rgb(245,187,106)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_merge_chunk: 89,497 instructions (0.016%)</title><rect x="338.918" y="255" width="0.218" height="18" fill="rgb(245,132,73)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::featurization::extract: 427,260,976 instructions (76.516%)</title><rect x="339.352" y="315" width="1040.613" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+<text x="342.352" y="328" font-family="monospace" font-size="10">steric_x::featurization::extract</text>
+</g>
+<g><title>&lt;steric_x::geometry::buried_volume::BuriedVolumeCalculator&gt;::compute_explicit_frame: 1,464,630 instructions (0.262%)</title><rect x="339.500" y="295" width="3.567" height="18" fill="rgb(245,186,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_grid_volumes: 1,448,850 instructions (0.259%)</title><rect x="339.522" y="275" width="3.529" height="18" fill="rgb(245,121,67)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::buried_volume::occupied_prepared_avx2: 1,448,530 instructions (0.259%)</title><rect x="339.522" y="255" width="3.528" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::sterimol::SterimolCalculator&gt;::compute_with_dummy: 569,730 instructions (0.102%)</title><rect x="343.087" y="295" width="1.388" height="18" fill="rgb(245,131,72)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::sterimol::project: 569,530 instructions (0.102%)</title><rect x="343.087" y="275" width="1.387" height="18" fill="rgb(245,124,68)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::sterimol::params_from_projection: 561,340 instructions (0.101%)</title><rect x="343.090" y="255" width="1.367" height="18" fill="rgb(245,177,100)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__sincosf_fma: 164,120 instructions (0.029%)</title><rect x="343.090" y="235" width="0.400" height="18" fill="rgb(245,165,93)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>alloc::fmt::format::format_inner: 279,932 instructions (0.050%)</title><rect x="344.508" y="295" width="0.682" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::fmt::write: 168,470 instructions (0.030%)</title><rect x="344.508" y="275" width="0.410" height="18" fill="rgb(245,147,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::featurization::add::&lt;alloc::string::String&gt;: 394,663 instructions (0.071%)</title><rect x="345.297" y="295" width="0.961" height="18" fill="rgb(245,139,77)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::collections::btree::map::BTreeMap&lt;alloc::string::String, steric_x::featurization::Feature&gt;&gt;::insert: 252,016 instructions (0.045%)</title><rect x="345.297" y="275" width="0.614" height="18" fill="rgb(245,166,94)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__memcmp_avx2_movbe: 64,551 instructions (0.012%)</title><rect x="345.297" y="255" width="0.157" height="18" fill="rgb(245,172,97)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>malloc: 105,667 instructions (0.019%)</title><rect x="345.940" y="275" width="0.257" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__libc_malloc2: 86,187 instructions (0.015%)</title><rect x="345.940" y="255" width="0.210" height="18" fill="rgb(245,157,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_malloc: 68,557 instructions (0.012%)</title><rect x="345.940" y="235" width="0.167" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::sphere_union_volume_certified_regions: 424,110,975 instructions (75.952%)</title><rect x="346.278" y="295" width="1032.941" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+<text x="349.278" y="308" font-family="monospace" font-size="10">steric_x::geometry::continuous_volume::certified::regional::sphere_union_volume_certified_regions</text>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::integrate_regions: 424,092,905 instructions (75.948%)</title><rect x="346.286" y="275" width="1032.897" height="18" fill="rgb(245,160,90)" stroke="#fff" stroke-width="0.3"/>
+<text x="349.286" y="288" font-family="monospace" font-size="10">steric_x::geometry::continuous_volume::certified::regional::integrate_regions</text>
+</g>
+<g><title>&lt;alloc::collections::binary_heap::BinaryHeap&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::push: 9,639,075 instructions (1.726%)</title><rect x="346.286" y="255" width="23.476" height="18" fill="rgb(245,116,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;steric_x::geometry::continuous_volume::certified::regional::RegionalCell&gt;&gt;::grow_one: 2,533,775 instructions (0.454%)</title><rect x="346.286" y="235" width="6.171" height="18" fill="rgb(245,177,100)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 2,531,135 instructions (0.453%)</title><rect x="346.286" y="215" width="6.165" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>realloc: 2,522,901 instructions (0.452%)</title><rect x="346.294" y="195" width="6.145" height="18" fill="rgb(245,164,92)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_realloc: 2,513,801 instructions (0.450%)</title><rect x="346.294" y="175" width="6.122" height="18" fill="rgb(245,117,64)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>0x0000000004b136a0: 2,484,216 instructions (0.445%)</title><rect x="346.294" y="155" width="6.050" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__memcpy_avx_unaligned_erms: 2,484,102 instructions (0.445%)</title><rect x="346.294" y="135" width="6.050" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>free: 7,091,532 instructions (1.270%)</title><rect x="369.786" y="255" width="17.272" height="18" fill="rgb(245,167,94)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_chunk: 4,741,612 instructions (0.849%)</title><rect x="369.786" y="235" width="11.548" height="18" fill="rgb(245,187,106)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_merge_chunk: 3,814,192 instructions (0.683%)</title><rect x="369.786" y="215" width="9.290" height="18" fill="rgb(245,132,73)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_free_maybe_trim: 769,680 instructions (0.138%)</title><rect x="369.786" y="195" width="1.875" height="18" fill="rgb(245,156,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>unlink_chunk.isra.0: 604,920 instructions (0.108%)</title><rect x="371.660" y="195" width="1.473" height="18" fill="rgb(245,119,65)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::measure: 114,502,850 instructions (20.506%)</title><rect x="387.058" y="255" width="278.877" height="18" fill="rgb(245,143,80)" stroke="#fff" stroke-width="0.3"/>
+<text x="390.058" y="268" font-family="monospace" font-size="10">steric_x::geometry::continuous_volume::ce</text>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 30,799,760 instructions (5.516%)</title><rect x="387.058" y="235" width="75.014" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+<text x="390.058" y="248" font-family="monospace" font-size="10">&lt;steric_x</text>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval&gt;::mul: 148,780 instructions (0.027%)</title><rect x="462.072" y="235" width="0.362" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::regional::regional_cell: 221,125,788 instructions (39.600%)</title><rect x="665.935" y="255" width="538.561" height="18" fill="rgb(245,175,99)" stroke="#fff" stroke-width="0.3"/>
+<text x="668.935" y="268" font-family="monospace" font-size="10">steric_x::geometry::continuous_volume::certified::regional::regional_cell</text>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVec&lt;usize&gt;&gt;::grow_one: 11,181,776 instructions (2.002%)</title><rect x="665.942" y="235" width="27.234" height="18" fill="rgb(245,178,101)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::grow_amortized: 10,724,536 instructions (1.921%)</title><rect x="665.942" y="215" width="26.120" height="18" fill="rgb(245,190,108)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;alloc::raw_vec::RawVecInner&gt;::finish_grow: 8,960,896 instructions (1.605%)</title><rect x="665.942" y="195" width="21.825" height="18" fill="rgb(245,142,79)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>malloc: 7,066,616 instructions (1.266%)</title><rect x="665.942" y="175" width="17.211" height="18" fill="rgb(245,185,105)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>__libc_malloc2: 5,362,592 instructions (0.960%)</title><rect x="665.942" y="155" width="13.061" height="18" fill="rgb(245,157,88)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>_int_malloc: 4,052,765 instructions (0.726%)</title><rect x="665.942" y="135" width="9.871" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>alloc_perturb: 136,905 instructions (0.025%)</title><rect x="665.942" y="115" width="0.333" height="18" fill="rgb(245,127,70)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval as steric_x::geometry::continuous_volume::certified::PositiveChordArithmetic&gt;::chord_div_positive: 2,580,240 instructions (0.462%)</title><rect x="693.189" y="235" width="6.284" height="18" fill="rgb(245,125,69)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>&lt;steric_x::geometry::continuous_volume::Interval&gt;::mul: 2,870,070 instructions (0.514%)</title><rect x="699.473" y="235" width="6.990" height="18" fill="rgb(245,115,63)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;usize, &lt;[usize]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_smooth::{closure#1}&gt;::{closure#0}&gt;: 922,660 instructions (0.165%)</title><rect x="706.463" y="235" width="2.247" height="18" fill="rgb(245,180,102)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_endpoint_value: 9,628,560 instructions (1.724%)</title><rect x="708.711" y="235" width="23.451" height="18" fill="rgb(245,148,82)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_length: 15,998,200 instructions (2.865%)</title><rect x="732.161" y="235" width="38.964" height="18" fill="rgb(245,147,82)" stroke="#fff" stroke-width="0.3"/>
+<text x="735.161" y="248" font-family="monospace" font-size="10">ster</text>
+</g>
+<g><title>core::slice::sort::shared::smallsort::insertion_sort_shift_left::&lt;(f64, f64), &lt;[(f64, f64)]&gt;::sort_unstable_by&lt;steric_x::geometry::continuous_volume::certified::chord_length::{closure#1}&gt;::{closure#0}&gt;: 4,963,800 instructions (0.889%)</title><rect x="732.161" y="215" width="12.090" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 7,380,260 instructions (1.322%)</title><rect x="771.126" y="235" width="17.975" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_span: 67,398,950 instructions (12.070%)</title><rect x="789.101" y="235" width="164.153" height="18" fill="rgb(245,173,98)" stroke="#fff" stroke-width="0.3"/>
+<text x="792.101" y="248" font-family="monospace" font-size="10">steric_x::geometry::con</text>
+</g>
+<g><title>steric_x::geometry::continuous_volume::certified::chord_q: 45,217,150 instructions (8.098%)</title><rect x="789.101" y="215" width="110.128" height="18" fill="rgb(245,154,86)" stroke="#fff" stroke-width="0.3"/>
+<text x="792.101" y="228" font-family="monospace" font-size="10">steric_x::geome</text>
+</g>
+<g><title>steric_x::geometry::xyz::parse_xyz: 97,800 instructions (0.018%)</title><rect x="1379.219" y="295" width="0.238" height="18" fill="rgb(245,111,61)" stroke="#fff" stroke-width="0.3"/>
+</g>
+</svg>

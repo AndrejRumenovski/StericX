@@ -1,0 +1,44 @@
+[
+  {
+    "side": "baseline",
+    "argv": [
+      "strace",
+      "-c",
+      "-e",
+      "trace=write,writev",
+      "-o",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_syscalls_v1/baseline.strace",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_experiment_v1/baseline.py",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_10000.jsonl",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_syscalls_v1/baseline",
+      "--threads",
+      "1",
+      "--chunk-size",
+      "128"
+    ],
+    "returncode": 0,
+    "script_sha256": "eeee56acd6372a0bf9016a4d938af56ee358a8b9b4ce153c52a07b5559200c3a"
+  },
+  {
+    "side": "candidate",
+    "argv": [
+      "strace",
+      "-c",
+      "-e",
+      "trace=write,writev",
+      "-o",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_syscalls_v1/candidate.strace",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_experiment_v1/candidate.py",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_10000.jsonl",
+      "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/buffer_syscalls_v1/candidate",
+      "--threads",
+      "1",
+      "--chunk-size",
+      "128"
+    ],
+    "returncode": 0,
+    "script_sha256": "42c562340998b98220205b4924c6dedc275d5d0fcae12b7d65ea509e73122ff2"
+  }
+]

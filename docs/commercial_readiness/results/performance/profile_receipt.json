@@ -1,0 +1,254 @@
+{
+  "complete": true,
+  "scope": "Instrumented diagnostics; no CPU-cycle/IPC or native speed claim",
+  "runs": [
+    {
+      "name": "geometry",
+      "argv": [
+        "/tmp/stericx-commercial-valgrind/usr/bin/valgrind.bin",
+        "--tool=callgrind",
+        "--separate-callers=40",
+        "--callgrind-out-file=/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/geometry.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "geometry",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_preparation/large.json",
+        "100",
+        "1"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "geometry_flamegraph",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/callgrind_flamegraph.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/geometry.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/geometry.svg"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "combined",
+      "argv": [
+        "/tmp/stericx-commercial-valgrind/usr/bin/valgrind.bin",
+        "--tool=callgrind",
+        "--separate-callers=40",
+        "--callgrind-out-file=/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/combined.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "combined",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_preparation/electronic.json",
+        "100",
+        "1"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "combined_flamegraph",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/callgrind_flamegraph.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/combined.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/combined.svg"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "certified",
+      "argv": [
+        "/tmp/stericx-commercial-valgrind/usr/bin/valgrind.bin",
+        "--tool=callgrind",
+        "--separate-callers=40",
+        "--callgrind-out-file=/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/certified.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "certified",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_preparation/free.json",
+        "10",
+        "1"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "certified_flamegraph",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/callgrind_flamegraph.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/certified.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/certified.svg"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "aggregation",
+      "argv": [
+        "/tmp/stericx-commercial-valgrind/usr/bin/valgrind.bin",
+        "--tool=callgrind",
+        "--separate-callers=40",
+        "--callgrind-out-file=/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/aggregation.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "aggregation",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_preparation/electronic.json",
+        "100",
+        "1"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "aggregation_flamegraph",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/callgrind_flamegraph.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/aggregation.callgrind",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/aggregation.svg"
+      ],
+      "returncode": 0
+    },
+    {
+      "name": "python_profile",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "-m",
+        "cProfile",
+        "-o",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/python.pstats",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/commercial_readiness/evaluation/evaluate.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_10000.jsonl",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/production_profiles_v1/python_evaluation",
+        "--threads",
+        "1",
+        "--chunk-size",
+        "128"
+      ],
+      "returncode": 0
+    }
+  ],
+  "files": {
+    "combined.json": {
+      "bytes": 1761527,
+      "sha256": "4e4ecf5a8c3ab058400d65f83e93eec7f4dda2c9500e941819727c89cd0499e0"
+    },
+    "combined.stderr": {
+      "bytes": 714,
+      "sha256": "91bb05ecdcb416204bbb193c58a1fdc5d307ed6066fb96fcdfbb1952ca56ea7c"
+    },
+    "combined.stdout": {
+      "bytes": 308,
+      "sha256": "e38b9590ac639302103770a6448108ab3251f66a732d05d40cd1279f9746c585"
+    },
+    "combined.svg": {
+      "bytes": 101940,
+      "sha256": "5c5078ac20443cc4e8f1e21b98e54a7a30390ac238d14c755542753683f4b056"
+    },
+    "combined_flamegraph.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "combined_flamegraph.stdout": {
+      "bytes": 64,
+      "sha256": "64e230283312db21851f06ddd35762a9c65d434290024d6120e517a9c259b87a"
+    },
+    "geometry.callgrind": {
+      "bytes": 1443890,
+      "sha256": "42d68c3161ba1db409e98f1d12490e6aa5bc8aba39b8cd3e1c9597ac10aefa01"
+    },
+    "geometry.json": {
+      "bytes": 1120288,
+      "sha256": "8279d329a64d86c6f7f41b4817eb6d52fa0339578e1f413c300985e53ba0e502"
+    },
+    "geometry.stderr": {
+      "bytes": 711,
+      "sha256": "cf93a33d151ec9aa5abf520dfe1d525304e469c62d69d44b75ce65f448c269b9"
+    },
+    "geometry.stdout": {
+      "bytes": 308,
+      "sha256": "0dee05070d49d7bd91bd7c48260acfa778426af865e7c47ac0901472745e4727"
+    },
+    "geometry.svg": {
+      "bytes": 38519,
+      "sha256": "0bee59672eab72b03ef7add12f4939fc3071523227307b842235465f3f717395"
+    },
+    "geometry_flamegraph.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "geometry_flamegraph.stdout": {
+      "bytes": 65,
+      "sha256": "fe041d078f5cae16fa625eef3975680f02d21de70ec7422b5297e0b63a829e5f"
+    },
+    "python.pstats": {
+      "bytes": 109750,
+      "sha256": "35803f986ae01c4881b7fd3f157d54fde6bef35f5b3dcfe6a24206b96b874d29"
+    },
+    "python_profile.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "python_profile.stdout": {
+      "bytes": 2760,
+      "sha256": "5506d190848602216cff24ea52ecda0f959474a30057cb29fe1da3033a0e9802"
+    },
+    "python_profile.txt": {
+      "bytes": 4369,
+      "sha256": "55487530ac1669f09c32d5b2afaa01bf6248294e3712275a3074d2e16dfd4d7e"
+    },
+    "aggregation.callgrind": {
+      "bytes": 1774524,
+      "sha256": "5659d78565f86e239420d9eb29da126ed1ea3f069b7064725d49476d181603de"
+    },
+    "aggregation.json": {
+      "bytes": 1410228,
+      "sha256": "0e006ab3c03a061f825260d942235ed5168dd8fb97dd033578d69e98341c18b9"
+    },
+    "aggregation.stderr": {
+      "bytes": 717,
+      "sha256": "33d8201b51e419e2f11f4a91299c25e07e6bbb584f5ed5cb5230913dac211fe4"
+    },
+    "aggregation.stdout": {
+      "bytes": 311,
+      "sha256": "d614daa9eefa98eba678238be0d4efc0ae1885be96bf431d81413b67c6927c2a"
+    },
+    "aggregation.svg": {
+      "bytes": 88634,
+      "sha256": "ca402817981c5fea0de8e23ac92b2566cbc4e0097a141f3a125c474edceef435"
+    },
+    "aggregation_flamegraph.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "aggregation_flamegraph.stdout": {
+      "bytes": 64,
+      "sha256": "1d2461b8f4d06d0abe88bf6a2fe397722e0eb6a61479fe86fd0f05f1e9c55770"
+    },
+    "certified.callgrind": {
+      "bytes": 1782539,
+      "sha256": "f09e5b041f574e41d1f945d363e7030094fb7b17495086aaa40a482e1ede510f"
+    },
+    "certified.json": {
+      "bytes": 1442552,
+      "sha256": "7556f6d5ce2d4fb9b3a9245fb69c48d1895e1bf34cd537429cbc27c75c35a6d3"
+    },
+    "certified.stderr": {
+      "bytes": 710,
+      "sha256": "27a59a078f0cabc228690ea358136d64ea1a58a56dd8237521d3f4484ea80cdb"
+    },
+    "certified.stdout": {
+      "bytes": 307,
+      "sha256": "1f0c2fc40d82a7fa8bcf06fba16db4936397339b2e97a189bcf4c33cec6b8744"
+    },
+    "certified.svg": {
+      "bytes": 41802,
+      "sha256": "ef11ac9a83aed2f285d3d3021f3985a7f95985caa8372396bd5cea0469aaadfe"
+    },
+    "certified_flamegraph.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "certified_flamegraph.stdout": {
+      "bytes": 65,
+      "sha256": "d47b69734a9a2de54e6022178539e3299e697b8fb2ebdf4f0b5b6dc8ed043e78"
+    },
+    "combined.callgrind": {
+      "bytes": 2168580,
+      "sha256": "df37fa34d52106959c576c6d00fe47d726f39cd95133a27b7f7a6ff237623b6e"
+    }
+  }
+}

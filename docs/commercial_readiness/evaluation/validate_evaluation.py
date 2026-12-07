@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import copy
 import hashlib
 import json
@@ -13,9 +14,11 @@ from synthetic_inputs import free_request, metal_request
 
 
 def main():
-    root = Path(__file__).resolve().parents[3]
-    base = root / ".stericx/commercial_readiness/evaluation_validation"
-    base.mkdir(exist_ok=False)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path, help="new local validation directory")
+    args = parser.parse_args()
+    base = args.output.resolve()
+    base.mkdir(parents=True, exist_ok=False)
     script = Path(__file__).with_name("evaluate.py")
     receipts = []
 
@@ -111,7 +114,7 @@ def main():
         ).hexdigest(),
         cases=receipts,
     )
-    path = root / "docs/commercial_readiness/results/evaluation_validation.json"
+    path = base / "validation_report.json"
     with path.open("x") as stream:
         json.dump(result, stream, indent=2)
         stream.write("\n")

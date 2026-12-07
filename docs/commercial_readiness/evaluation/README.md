@@ -18,6 +18,7 @@ evaluation_env/bin/python -m pip install --no-index --no-deps /path/to/stericx.w
 evaluation_env/bin/python docs/commercial_readiness/evaluation/examples.py example_output
 evaluation_env/bin/python docs/commercial_readiness/evaluation/synthetic_inputs.py inputs.jsonl --calculations 100
 evaluation_env/bin/python docs/commercial_readiness/evaluation/evaluate.py inputs.jsonl evaluation_report --chunk-size 128 --threads 2
+evaluation_env/bin/python docs/commercial_readiness/evaluation/validate_evaluation.py validation_output
 ```
 
 Replace the wheel path with the actual compatible local filename. The commands
@@ -77,6 +78,9 @@ The output directory must not already exist. It contains:
   input/output hashes, wall/CPU time, peak process RSS where available, throughput
   and API/chunk/write timing. Records are calculations; unique molecules are not
   inferred from labels.
+  Linux current-RSS samples are stored at logarithmically spaced chunk counts
+  (at most 32 samples), plus a final sample. They are observations, not a proven
+  heap bound; kernel RSS counters and process high-water values can differ.
 
 Exit 0 means complete processing with no failed/unmet records; exit 3 means
 processing completed with explicit failed records or unmet tolerances. Fatal

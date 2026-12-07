@@ -104,9 +104,9 @@ impl ElectronicResult {
             };
             let mean = (0..3).map(|i| p.tensor[i][i] / 3.).sum::<f64>();
             let mut norm = 0.;
-            for i in 0..3 {
-                for j in 0..3 {
-                    norm += (p.tensor[i][j] - if i == j { mean } else { 0. }).powi(2);
+            for (i, row) in p.tensor.iter().enumerate() {
+                for (j, &value) in row.iter().enumerate() {
+                    norm += (value - if i == j { mean } else { 0. }).powi(2);
                 }
             }
             (mean * factor, (1.5 * norm).sqrt() * factor)

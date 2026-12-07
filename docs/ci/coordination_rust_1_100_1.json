@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-07T20:15:09.388544+00:00",
+  "base_commit": "e3a43de673d1140d2233ff8e165a1c4c5e94c48d",
+  "toolchain": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "rust_tests_passed": 403,
+  "rust_tests_failed": 0,
+  "checks": [
+    "cargo +1.100.1 fmt --all --check",
+    "cargo +1.100.1 clippy --all-targets --all-features -- -D warnings",
+    "RUSTDOCFLAGS=-D warnings cargo +1.100.1 doc --no-deps --all-features",
+    "cargo +1.100.1 test --all-targets --all-features"
+  ],
+  "electronic_source_sha256": "a0374c426eaeb251b6b89622a9dc91735677eb8cb229b6470192bfae1504afd6",
+  "portable_replay": {
+    "binary_sha256": "d6ddf8cd2e1e6220f4e70c3a93cad7c58c9e8b8c100e3dc8c2586ecc592235b5",
+    "bundle_sha256": "b0fd4a394da6413f7aba2870d553fa19f8149d7ba490be5ef4b767900c18ca1d",
+    "controller_sha256": "6908a5e7534b1096edc91eabc2c13f96e5f1efdea439603126e09112abf330fd",
+    "excluded_fields": "keys ending _seconds only",
+    "replayed_rows": 85,
+    "scientific_values_exact": true,
+    "scope": "80 GFN2 integrated rows plus five representative DFT requests, including the deliberately rejected original response",
+    "verified_archive_files": 3153
+  },
+  "scope": "Row-major iterator spelling preserves the polarizability calculation order. Exact replay excludes only runtime fields as specified by the original replay controller. No new speed claim.",
+  "local_log_sha256": {
+    "rust_ci_1_100_1_v2_0.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rust_ci_1_100_1_v2_1.log": "43ffe9072a3a89f3695ec3cdfe5e26160d26693dbea875286e0ae48a8a4e294e",
+    "rust_ci_1_100_1_v2_2.log": "035f0af9f6e0bc6d21ca78ec2e582f9beb56e69fd2d0afdd32048c4c86f1860e",
+    "rust_ci_1_100_1_v2_3.log": "e443ad5d41ed8547c29b7515ce07b96072be49701191ff1db4ff1aa5a4b1f545",
+    "rust_ci_1_100_1_v2_4.log": "d23d57f78a28fd79f4b8cafdceef06d32e2177a0fcc27dfe567071e8b7d030ee",
+    "rust_ci_1_100_1_v2_5.log": "7fa1d2be786a2136fa7f43616ec6b3b96b033b9203d7020820171d1406e8e364"
+  }
+}

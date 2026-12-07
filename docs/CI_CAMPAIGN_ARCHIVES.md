@@ -44,3 +44,22 @@ quantum output and generated SVG files are preserved. They are evidence bytes,
 not reformatted source code. The pre-existing untracked `docs/media/` directory
 is unrelated to this push and remains untouched. No CI workflow, assertion or
 scientific acceptance threshold was removed to obtain passing checks.
+
+
+## Rust 1.100.1 follow-up
+
+The first hosted quality job used Rust 1.100.1, newer than the local Rust 1.97
+preflight, and rejected index-only tensor loops under `needless_range_loop`.
+The polarizability anisotropy traversal now enumerates the same three rows and
+three elements in exactly the same order. Each subtraction, square and addition
+is unchanged. This does not change the tensor formula or suppress the lint.
+The original failed CI run remains visible; a corrective commit receives its own
+full CI run. The exact hosted toolchain and archived integrated-feature replay
+are used for validation before the corrective push.
+
+The exact Rust 1.100.1 preflight passes formatting, strict Clippy, Rustdoc and all
+403 all-feature tests. All 85 archived integrated-feature requests replay exactly,
+including the deliberately rejected response; only existing `_seconds` fields
+are excluded. [Validation receipt](ci/coordination_rust_1_100_1.json). The historical
+benchmark measurements remain bound to their original binaries; this spelling
+change is not a new performance claim.

@@ -85,5 +85,28 @@
   audits, clean source/distribution reproduction, claims/value/use-case reports,
   final broad regression and candid final readiness assessment.
 
+## 2026-12-07 — Atomic output security/reliability
+
+- Reproduced all three output-writer defects before remediation: an existing
+  predictable `.tmp` symlink overwrote an unrelated synthetic file, failed CSV
+  serialization left partial output, and concurrent writers collided. Failure
+  evidence is `results/atomic_output_before.json` and its preserved raw log.
+- Shared writers now reserve a same-directory temporary using `create_new`,
+  bounded collision retries and a per-process atomic counter. A guard closes and
+  removes only its own unfinished temporary; successful rename disarms cleanup.
+  JSON/text/CSV contents and descriptor calculations are unchanged. No unsafe
+  code or dependency added; process umask still controls output permissions.
+- All three witnesses pass (`atomic_output_after.json`); full all-feature Rust
+  regression passes 410 tests (`atomic_output_regression.json`) and strict Clippy
+  passes (`atomic_output_clippy.json`). This is per-file atomic replacement, not
+  a transaction across a table and manifest, a power-loss durability guarantee,
+  or cleanup after uncatchable process termination. Those limits must remain in
+  the final security/API documentation.
+- Recovered the exact Sonogashira panel for the next controlled ablation:
+  spatial HOMO, spatial LUMO and donor GFN2 atomic charge, plus the common
+  substrate oxidative-addition covariate. Original 390-row dataset, panels,
+  predictions and prefit lock are in `.stericx/coordination_electronics/models_v1`.
+  No ablation models have yet been fit in this campaign.
+
 Completion is assessed in `FINAL_REPORT.md` after implementation and verification;
 this log is not a declaration of readiness.

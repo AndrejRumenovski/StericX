@@ -158,7 +158,10 @@ pub fn parse_xyz(input: &str) -> Result<Molecule, GeometryError> {
     lines
         .next()
         .ok_or_else(|| GeometryError::Format("XYZ file has no comment line".into()))?;
-    let mut atoms = Vec::with_capacity(atom_count);
+    // A count is untrusted: a tiny truncated file can declare usize::MAX atoms.
+    // Bound the initial reservation by the supplied bytes (an atom line needs
+    // at least "H 0 0 0"). Keep parsing in order to preserve existing errors.
+    let mut atoms = Vec::with_capacity(atom_count.min(input.len() / 8));
 
     for atom_index in 0..atom_count {
         let line = lines.next().ok_or_else(|| {
@@ -239,7 +242,7 @@ fn parse_mol_block(block: &str, block_number: usize) -> Result<MolecularFrame, G
                 "SDF record {block_number} has an invalid counts line"
             ))
         })?;
-    if lines.len() < 4 + atom_count {
+    if atom_count > lines.len() - 4 {
         return Err(GeometryError::Format(format!(
             "SDF record {block_number} declares {atom_count} atoms but is truncated"
         )));
@@ -259,7 +262,9 @@ fn parse_mol_block(block: &str, block_number: usize) -> Result<MolecularFrame, G
         .map_err(|_| {
             GeometryError::Format(format!("SDF record {block_number} has invalid bond count"))
         })?;
-    if lines.len() < 4 + atom_count + bond_count {
+    // The atom boundary is now known to fit. Subtract before comparing so an
+    // adversarial whitespace-fallback bond count cannot overflow the index.
+    if bond_count > lines.len() - (4 + atom_count) {
         return Err(GeometryError::Format(format!(
             "SDF record {block_number} has truncated bond records"
         )));

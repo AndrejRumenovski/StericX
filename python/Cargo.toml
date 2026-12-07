@@ -12,8 +12,12 @@ name = "_native"
 path = "rust/lib.rs"
 crate-type = ["cdylib"]
 
+[features]
+default = []
+research = ["steric_x/research"]
+
 [dependencies]
-steric_x = { path = ".." }
+steric_x = { path = "..", default-features = false }
 pyo3 = { version = "=0.28.2", features = ["extension-module", "abi3-py311"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = { version = "1.0", features = ["float_roundtrip"] }

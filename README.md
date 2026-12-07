@@ -6,6 +6,14 @@ pyramidalization, and provides a separately defined electron-density-grid
 buried-volume mode. Independent comparisons, failed cases and reproducible
 inputs accompany the implementation.
 
+The [production boundary](docs/commercial_readiness/PRODUCT_BOUNDARY.md) separates
+descriptor calculations from legacy reaction-model research. Production Python
+wheels omit research code; `assess_feature_domain` requires an explicit research
+build. Rust defaults preserve existing callers; production library integrations
+use `default-features = false`. The
+[feature audit](docs/commercial_readiness/FEATURE_AUDIT.md) records the purpose,
+evidence and limitations of each capability.
+
 The [experimental chemistry and certified geometry campaign](docs/experimental_validation/FINAL_REPORT.md)
 adds explicit Rust APIs for certified quadrant, octant and radius-profile volumes.
 A separately selectable geometric method meets **all eighteen original analytical
@@ -61,7 +69,7 @@ failure does not silently remove a conformer.
 For the standalone CLI:
 
 ```bash
-cargo build --release --locked
+cargo build --release --locked --no-default-features --features cli
 ./target/release/stericx descriptors ligand.xyz --sterimol-axis coordination --format json
 ./target/release/stericx --help
 ```

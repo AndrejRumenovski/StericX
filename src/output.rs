@@ -5,6 +5,7 @@ use serde::Serialize;
 use std::error::Error;
 use std::fs;
 use std::path::{Path, PathBuf};
+#[cfg(feature = "research")]
 use std::time::Duration;
 
 fn temporary_sibling(path: &Path) -> PathBuf {
@@ -43,6 +44,7 @@ pub(crate) fn write_atomic_text(path: &Path, contents: &str) -> Result<(), Box<d
     Ok(())
 }
 
+#[cfg(feature = "research")]
 pub(crate) fn atomic_write_csv_rows<T: Serialize>(
     rows: &[T],
     path: &Path,
@@ -60,10 +62,12 @@ pub(crate) fn atomic_write_csv_rows<T: Serialize>(
     Ok(())
 }
 
+#[cfg(feature = "research")]
 pub(crate) fn display_optional_metric(value: Option<f64>) -> String {
     value.map_or_else(|| "unavailable".into(), |value| format!("{value:.8}"))
 }
 
+#[cfg(feature = "research")]
 pub(crate) fn fnv1a64(bytes: &[u8]) -> u64 {
     bytes.iter().fold(0xcbf2_9ce4_8422_2325, |hash, byte| {
         (hash ^ u64::from(*byte)).wrapping_mul(0x0000_0100_0000_01b3)
@@ -94,6 +98,7 @@ pub(crate) fn print_memory_metrics(start: Option<u64>, end: Option<u64>) {
     }
 }
 
+#[cfg(feature = "research")]
 pub(crate) fn millis(duration: Duration) -> f64 {
     duration.as_secs_f64() * 1_000.0
 }

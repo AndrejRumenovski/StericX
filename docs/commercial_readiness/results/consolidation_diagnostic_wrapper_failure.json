@@ -1,0 +1,23 @@
+{
+  "status": "controller completed; outer receipt write failed",
+  "error": "FileExistsError: controller summary and outer run_check receipt both used results/consolidation_diagnostic.json. Existing summary retained; no rerun or deletion.",
+  "command": [
+    "python3",
+    "docs/commercial_readiness/measure_consolidation.py"
+  ],
+  "result": "docs/commercial_readiness/results/consolidation_diagnostic.json",
+  "raw_files": {
+    ".stericx/commercial_readiness/checks/consolidation_diagnostic/resources.txt": {
+      "sha256": "3d4b5998ad82590d829917f3bd3cc22fdc57278f3f34dcbfb8c6d9059abb1ecb",
+      "bytes": 783
+    },
+    ".stericx/commercial_readiness/checks/consolidation_diagnostic/stderr.txt": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    ".stericx/commercial_readiness/checks/consolidation_diagnostic/stdout.txt": {
+      "sha256": "fa11e1f8d6bf256306b80c347220f679a7cdeb3de6e1b84712611cfe30cc56b9",
+      "bytes": 587
+    }
+  }
+}

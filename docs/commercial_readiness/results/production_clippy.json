@@ -1,0 +1,35 @@
+{
+  "command": [
+    "cargo",
+    "clippy",
+    "--locked",
+    "--offline",
+    "--no-default-features",
+    "--features",
+    "cli",
+    "--all-targets",
+    "--",
+    "-D",
+    "warnings"
+  ],
+  "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX",
+  "started_utc": "2026-12-07T21:01:02.284661+00:00",
+  "source_commit": "6dd72f6f27df17cccdbac492481960732d9f1ba2",
+  "environment": {},
+  "returncode": 0,
+  "wall_seconds": 3.721796120000363,
+  "files": {
+    "resources.txt": {
+      "bytes": 829,
+      "sha256": "b47913be14e9f2f9f8d08d150570d688eedd20e68196463c2c36c075979f7ed6"
+    },
+    "stderr.txt": {
+      "bytes": 156,
+      "sha256": "a0101266076a89034b19b98fe89332074059429eb692bdd6b6f375e6993a6c11"
+    },
+    "stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -74,6 +74,7 @@ pub(crate) struct DescriptorResult {
 }
 
 /// Only the values screening consumes; validation still matches full descriptors.
+#[cfg(any(feature = "research", test))]
 pub(crate) struct ScreeningDescriptors {
     pub(crate) conformers: usize,
     pub(crate) file: String,
@@ -114,6 +115,7 @@ fn sterimol_for_conformer(
 }
 
 /// Preserve full descriptor acceptance/errors while avoiding unused calculations.
+#[cfg(any(feature = "research", test))]
 pub(crate) fn screening_descriptors_for_file(
     path: &Path,
     donor_element: &str,

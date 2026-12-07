@@ -3,6 +3,7 @@ mod commands;
 mod descriptors;
 mod digest;
 mod output;
+#[cfg(feature = "research")]
 mod reaction;
 #[cfg(test)]
 mod test_support;
@@ -10,8 +11,11 @@ mod test_support;
 use clap::Parser;
 use cli::{Cli, Command};
 use std::error::Error;
+use steric_x::BuriedVolumeConfig;
+#[cfg(feature = "research")]
+use steric_x::FitOptions;
+#[cfg(feature = "research")]
 use steric_x::model::ReactionProvenance;
-use steric_x::{BuriedVolumeConfig, FitOptions};
 
 #[cfg(feature = "profiling")]
 #[global_allocator]
@@ -37,11 +41,13 @@ fn main() {
 fn run() -> Result<(), Box<dyn Error>> {
     steric_x::profile_scope!("orchestration", "cli::run");
     match Cli::parse().command {
+        #[cfg(feature = "research")]
         Command::Parse {
             csv,
             xyz_dir,
             output,
         } => commands::parse::parse_command(&csv, &xyz_dir, &output),
+        #[cfg(feature = "research")]
         Command::BuriedVolume {
             csv,
             xyz_dir,
@@ -66,7 +72,9 @@ fn run() -> Result<(), Box<dyn Error>> {
             },
             require_explicit_centers,
         ),
+        #[cfg(feature = "research")]
         Command::Predict { data, weights } => commands::predict::predict_command(&data, &weights),
+        #[cfg(feature = "research")]
         Command::Fit(cli::FitArgs {
             data,
             metadata,
@@ -115,6 +123,7 @@ fn run() -> Result<(), Box<dyn Error>> {
                 descriptor_aggregation,
             },
         ),
+        #[cfg(feature = "research")]
         Command::Evaluate {
             data,
             metadata,
@@ -122,6 +131,7 @@ fn run() -> Result<(), Box<dyn Error>> {
             predictions,
             output,
         } => commands::evaluate::evaluate_command(&data, &metadata, &model, &predictions, &output),
+        #[cfg(feature = "research")]
         Command::Model { action } => match action {
             cli::ModelCommand::Inspect { model, format } => {
                 commands::model::inspect_command(&model, format)
@@ -227,6 +237,7 @@ fn run() -> Result<(), Box<dyn Error>> {
                 },
             })
         }
+        #[cfg(feature = "research")]
         Command::Screen(cli::ScreenArgs {
             model,
             library,

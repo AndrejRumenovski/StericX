@@ -288,6 +288,7 @@ fn _native(m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<DensityEngine>()?;
     m.add_function(wrap_pyfunction!(batch, m)?)?;
     m.add_function(wrap_pyfunction!(molecular_features, m)?)?;
+    #[cfg(feature = "research")]
     m.add_function(wrap_pyfunction!(assess_feature_domain, m)?)?;
     m.add_function(wrap_pyfunction!(molecular_feature_ensemble, m)?)?;
     m.add("InputError", m.py().get_type::<InputError>())?;
@@ -299,37 +300,76 @@ fn _native(m: &Bound<'_, PyModule>) -> PyResult<()> {
 }
 
 #[pyfunction]
-fn molecular_feature_ensemble(py: Python<'_>, requests_json: &str, correspondence: &str, weighting_json: &str) -> PyResult<String> {
-    use steric_x::featurization::{FeatureRequest,FeatureWeighting,extract_batch,aggregate_features};
+fn molecular_feature_ensemble(
+    py: Python<'_>,
+    requests_json: &str,
+    correspondence: &str,
+    weighting_json: &str,
+) -> PyResult<String> {
+    use steric_x::featurization::{
+        FeatureRequest, FeatureWeighting, aggregate_features, extract_batch,
+    };
     let requests: Vec<FeatureRequest> = decode(requests_json)?;
     let weighting: FeatureWeighting = decode(weighting_json)?;
     py.detach(|| {
-        let rows=extract_batch(&requests).into_iter().collect::<Result<Vec<_>,_>>().map_err(CalculationError::new_err)?;
-        encode(&aggregate_features(&rows,correspondence,&weighting).map_err(CalculationError::new_err)?)
+        let rows = extract_batch(&requests)
+            .into_iter()
+            .collect::<Result<Vec<_>, _>>()
+            .map_err(CalculationError::new_err)?;
+        encode(
+            &aggregate_features(&rows, correspondence, &weighting)
+                .map_err(CalculationError::new_err)?,
+        )
     })
 }
 
+#[cfg(feature = "research")]
 #[pyfunction]
-fn assess_feature_domain(py: Python<'_>, feature_names: Vec<String>, training_json: &str, candidates_json: &str, shrinkage: f64, quantile: f64) -> PyResult<String> {
+fn assess_feature_domain(
+    py: Python<'_>,
+    feature_names: Vec<String>,
+    training_json: &str,
+    candidates_json: &str,
+    shrinkage: f64,
+    quantile: f64,
+) -> PyResult<String> {
     let training: Vec<steric_x::reliability::DomainPoint> = decode(training_json)?;
     let candidates: Vec<steric_x::reliability::DomainPoint> = decode(candidates_json)?;
     py.detach(|| {
-        let domain = steric_x::reliability::FeatureDomainModel::fit(feature_names, &training, shrinkage, quantile).map_err(InputError::new_err)?;
-        let assessments = candidates.iter().map(|r|domain.assess(&r.values,&r.family)).collect::<Vec<_>>();
+        let domain = steric_x::reliability::FeatureDomainModel::fit(
+            feature_names,
+            &training,
+            shrinkage,
+            quantile,
+        )
+        .map_err(InputError::new_err)?;
+        let assessments = candidates
+            .iter()
+            .map(|r| domain.assess(&r.values, &r.family))
+            .collect::<Vec<_>>();
         encode(&serde_json::json!({"training_domain":domain,"assessments":assessments}))
     })
 }
 
 /// One GIL release and one explicit Rayon pool for an integrated request batch.
 #[pyfunction]
-fn molecular_features(py: Python<'_>, requests_json: &str, threads: Option<usize>) -> PyResult<String> {
+fn molecular_features(
+    py: Python<'_>,
+    requests_json: &str,
+    threads: Option<usize>,
+) -> PyResult<String> {
     let requests: Vec<steric_x::featurization::FeatureRequest> = decode(requests_json)?;
-    if threads == Some(0) { return Err(InputError::new_err("threads must be positive")); }
+    if threads == Some(0) {
+        return Err(InputError::new_err("threads must be positive"));
+    }
     py.detach(|| {
         let work = || steric_x::featurization::extract_batch(&requests);
         let rows = match threads {
-            Some(n) => rayon::ThreadPoolBuilder::new().num_threads(n).build()
-                .map_err(|e|InputError::new_err(e.to_string()))?.install(work),
+            Some(n) => rayon::ThreadPoolBuilder::new()
+                .num_threads(n)
+                .build()
+                .map_err(|e| InputError::new_err(e.to_string()))?
+                .install(work),
             None => work(),
         };
         encode(&rows)

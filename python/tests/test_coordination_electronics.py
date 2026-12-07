@@ -48,6 +48,10 @@ def test_native_electronics_against_independent_array_parse():
 
 
 def test_domain_against_numpy_and_deduplicated_training():
+    if not hasattr(stericx._native, "assess_feature_domain"):
+        with pytest.raises(NotImplementedError, match="research build"):
+            stericx.assess_feature_domain(["a"], [], [])
+        return
     x = np.array([[0.0, 1.0, 2.0], [1.0, 2.0, 2.0], [3.0, 4.0, 2.0], [4.0, 3.0, 2.0]])
     train = [
         dict(identity=str(i), family="known", values=row.tolist())

@@ -15,17 +15,24 @@ include = ["/src/**", "/tests/**", "/Cargo.toml", "/Cargo.lock", "/LICENSE-*", "
 [[bin]]
 name = "stericx"
 path = "src/main.rs"
+required-features = ["cli"]
 
 [features]
+# Preserve existing Rust/CLI callers. Production library consumers opt out of
+# defaults; production CLI builds select only `cli`. Python opts out below.
+default = ["cli", "research"]
+cli = ["dep:clap"]
+# Legacy reaction regression, applicability diagnostics, and sigpack workflows.
+research = ["dep:bytemuck", "dep:memmap2"]
 # Diagnostic probes only; disabled in production and baseline builds.
 profiling = []
 
 [dependencies]
-bytemuck = { version = "1.23", features = ["derive"] }
-clap = { version = "4.5", features = ["derive"] }
+bytemuck = { version = "1.23", features = ["derive"], optional = true }
+clap = { version = "4.5", features = ["derive"], optional = true }
 csv = "1.3"
 glam = "0.30"
-memmap2 = "0.9"
+memmap2 = { version = "0.9", optional = true }
 rayon = "1.10"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = { version = "1.0", features = ["float_roundtrip"] }
@@ -33,3 +40,68 @@ serde_json = { version = "1.0", features = ["float_roundtrip"] }
 [profile.release]
 lto = "thin"
 codegen-units = 1
+
+[[test]]
+name = "cli_screen"
+path = "tests/cli_screen.rs"
+required-features = ["cli", "research"]
+
+[[test]]
+name = "cli_model"
+path = "tests/cli_model.rs"
+required-features = ["cli", "research"]
+
+[[test]]
+name = "response_convention"
+path = "tests/response_convention.rs"
+required-features = ["cli", "research"]
+
+[[test]]
+name = "screening_regression"
+path = "tests/screening_regression.rs"
+required-features = ["cli", "research"]
+
+[[test]]
+name = "sigpack_roundtrip"
+path = "tests/sigpack_roundtrip.rs"
+required-features = ["research"]
+
+[[test]]
+name = "portable_model_format"
+path = "tests/portable_model_format.rs"
+required-features = ["research"]
+
+[[test]]
+name = "model_training_api"
+path = "tests/model_training_api.rs"
+required-features = ["research"]
+
+[[test]]
+name = "model_scientific_remediation"
+path = "tests/model_scientific_remediation.rs"
+required-features = ["research"]
+
+[[test]]
+name = "reliability"
+path = "tests/reliability.rs"
+required-features = ["research"]
+
+[[test]]
+name = "profiling_cli"
+path = "tests/profiling_cli.rs"
+required-features = ["cli", "profiling"]
+
+[[test]]
+name = "descriptor_batch_parallel"
+path = "tests/descriptor_batch_parallel.rs"
+required-features = ["cli"]
+
+[[example]]
+name = "profile_predictions"
+path = "examples/profile_predictions.rs"
+required-features = ["research"]
+
+[[example]]
+name = "ensemble_report"
+path = "examples/ensemble_report.rs"
+required-features = ["cli"]

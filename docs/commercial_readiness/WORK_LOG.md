@@ -30,5 +30,39 @@
   effects. Default legacy Rust callers must retain their existing feature set;
   any Python research-only capability change requires explicit migration notes.
 
+## 2026-12-07 — Feature consolidation
+
+- Added `FEATURE_AUDIT.md` and a reproducible ledger of all 480 frozen public
+  declaration records, Python exports and thirteen CLI operations. No unjustified
+  public deletion; research evidence stays at its reproducible historical paths.
+- Added `cli` / `research` Cargo boundaries. Existing Rust defaults retain both;
+  production library consumers disable defaults, production CLI selects `cli`,
+  normal Python wheels disable both. Research Python explicitly enables its
+  existing domain function; the normal wheel retains a clear unsupported-feature
+  error and migration instructions.
+- Production library/CLI tests pass 140/172; full compatibility passes 407.
+  Fresh offline production and research Python installs each pass 74 tests,
+  including zero-heavy-dependency smoke calculations before optional adapters.
+- Strict production/all-feature Clippy and formatting pass. Added production
+  feature selections to CI, without pushing or running remote workflows.
+- `CONSOLIDATION.md` records dependency counts, binary/module sizes, real RSS and
+  twenty identical-output diagnostic trials. No runtime acceleration claim.
+- Preserved all failed configuration/runner attempts. The diagnostic controller
+  completed but its wrapper refused a colliding summary name; raw measurements
+  are intact. Check runner now preserves local start/final provenance receipts.
+- Initial wheel inspection found cache bytecode and missing bundled license
+  texts. These wheels are diagnostic only; packaging cleanup and license review
+  are required before the final evaluation bundle.
+- Full historical replay is running from a fresh source snapshot. First build
+  exposed Cargo's inference of absent test/example targets in the minimal replay
+  archive; explicit paths fix this without touching the sealed oracle helpers.
+  A prematurely started observation command correctly failed before the build
+  manifest existed. Both failed attempts remain recorded. Wait for the build
+  receipt before starting another observation.
+- Minimum-Rust production testing has also been started. Final broad regression,
+  numerical assurance, electronic ablation, industrial scale measurements,
+  security/licensing, clean packaging, specification and final report remain
+  required campaign work; this is not a readiness declaration.
+
 Completion is assessed in `FINAL_REPORT.md` after implementation and verification;
 this log is not a declaration of readiness.

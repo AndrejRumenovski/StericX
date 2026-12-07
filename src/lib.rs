@@ -1,9 +1,13 @@
-//! High-performance molecular steric featurization, packed storage, regression,
-//! and kinetic simulation.
+//! Molecular descriptor and featurization engine.
+//!
+//! Use `default-features = false` for the production library. The default
+//! `research` feature preserves legacy regression, domain and packed reaction
+//! APIs for existing callers; those are outside the production descriptor scope.
 
 pub mod coordination;
 pub mod electronic;
 pub mod featurization;
+#[cfg(feature = "research")]
 pub mod reliability;
 // The shared binary helper also contains a file-hashing entry point unused here.
 pub mod density;
@@ -12,10 +16,12 @@ mod digest;
 pub mod ensemble;
 pub mod geometry;
 pub mod kinetics;
+#[cfg(feature = "research")]
 pub mod model;
 pub mod profiles;
 #[cfg(feature = "profiling")]
 pub mod profiling;
+#[cfg(feature = "research")]
 pub mod storage;
 
 /// Time a function or lexical scope in diagnostic builds only.
@@ -56,11 +62,13 @@ pub use geometry::{
     coordination_center, covalent_radius, parse_coordinate_file,
 };
 pub use kinetics::{EyringKineticLink, ProductRatio};
+#[cfg(feature = "research")]
 pub use model::{
     EvaluationSummary, FitOptions, FrozenPrediction, ReactionLabel, RegressXPredictor,
     ScientificFitReport, ScoredPrediction, TrainedModel, TrainingSplit, fit_scientific_model,
     fit_scientific_model_grouped, score_frozen_predictions, train_scientific_model,
 };
+#[cfg(feature = "research")]
 pub use storage::{
     PackedBuriedVolumeRecord, PackedReactionRecord, PackedReactionRecordV2, SigPackHeaderV2,
     SigPackReader, SigPackV2Reader, SigPackV2Writer, SigPackWriter,

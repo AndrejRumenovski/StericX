@@ -70,7 +70,16 @@ def assess_feature_domain(
     Each row contains identity, family and ordered values. Repeated identities
     must have identical features. Returned warnings are not calibrated error bars.
     Raw predictions, if any, remain the caller's responsibility.
+
+    Experimental: requires a wheel built with the Cargo ``research`` feature.
+    Production wheels retain this name but raise ``NotImplementedError``.
     """
+    if not hasattr(_native, "assess_feature_domain"):
+        raise NotImplementedError(
+            "Experimental feature-domain diagnostics require a research build. "
+            "Build from python/ with `maturin build --release --features research` "
+            "and install that local wheel."
+        )
     return json.loads(
         _native.assess_feature_domain(
             list(feature_names),

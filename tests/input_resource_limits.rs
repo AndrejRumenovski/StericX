@@ -17,7 +17,10 @@ fn xyz_count_cannot_force_an_allocation_unrelated_to_input_size() {
 #[test]
 fn sdf_atom_count_cannot_overflow_the_record_boundary() {
     // The accepted whitespace fallback must be as safe as fixed-width counts.
-    let text = format!("title\nprogram\ncomment\n   {} 0\nM  END\n$$$$\n", usize::MAX);
+    let text = format!(
+        "title\nprogram\ncomment\n   {} 0\nM  END\n$$$$\n",
+        usize::MAX
+    );
     let error = parse_sdf(&text).unwrap_err().to_string();
     assert!(error.contains("declares"), "{error}");
     assert!(error.contains("truncated"), "{error}");
@@ -25,7 +28,10 @@ fn sdf_atom_count_cannot_overflow_the_record_boundary() {
 
 #[test]
 fn sdf_bond_count_cannot_overflow_the_record_boundary() {
-    let text = format!("title\nprogram\ncomment\n   0 {}\nM  END\n$$$$\n", usize::MAX);
+    let text = format!(
+        "title\nprogram\ncomment\n   0 {}\nM  END\n$$$$\n",
+        usize::MAX
+    );
     let error = parse_sdf(&text).unwrap_err().to_string();
     assert!(error.contains("truncated bond records"), "{error}");
 }

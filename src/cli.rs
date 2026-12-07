@@ -7,7 +7,7 @@ use std::path::PathBuf;
 #[command(
     name = "stericx",
     version,
-    about = "SIMD physical-organic featurization and selectivity prediction"
+    about = "Molecular descriptors and featurization"
 )]
 pub(crate) struct Cli {
     #[command(subcommand)]
@@ -20,6 +20,7 @@ pub(crate) struct Cli {
 #[derive(Debug, Subcommand)]
 pub(crate) enum Command {
     /// Parse reaction metadata and XYZ files into a flat binary matrix.
+    #[cfg(feature = "research")]
     Parse {
         /// Reaction CSV produced by the data-preparation pipeline.
         #[arg(long)]
@@ -32,6 +33,7 @@ pub(crate) enum Command {
         output: PathBuf,
     },
     /// Calculate coordination-aware buried volumes and write `.sigpack` v2.
+    #[cfg(feature = "research")]
     BuriedVolume {
         /// Reaction CSV produced by the data-preparation pipeline.
         #[arg(long)]
@@ -62,6 +64,7 @@ pub(crate) enum Command {
         require_explicit_centers: bool,
     },
     /// Run parallel SIMD regression over a mapped `.sigpack` matrix.
+    #[cfg(feature = "research")]
     Predict {
         /// Input `.sigpack` matrix.
         #[arg(long)]
@@ -71,8 +74,10 @@ pub(crate) enum Command {
         weights: PathBuf,
     },
     /// Fit and freeze an interpretable physical-organic regression model.
+    #[cfg(feature = "research")]
     Fit(FitArgs),
     /// Reveal and score previously frozen non-training predictions.
+    #[cfg(feature = "research")]
     Evaluate {
         /// Input `.sigpack` matrix containing experimental targets.
         #[arg(long)]
@@ -91,6 +96,7 @@ pub(crate) enum Command {
         output: PathBuf,
     },
     /// Inspect and validate saved model documents.
+    #[cfg(feature = "research")]
     Model {
         #[command(subcommand)]
         action: ModelCommand,
@@ -164,6 +170,7 @@ pub(crate) enum Command {
     /// selected an electronic term (`nbo_charge`, `ir_frequency`, or an
     /// interaction) cannot be screened from geometry alone, and `screen` says so
     /// rather than guessing the missing quantity.
+    #[cfg(feature = "research")]
     Screen(ScreenArgs),
     /// Compare two or more ligands side by side.
     ///
@@ -358,6 +365,7 @@ pub(crate) struct SearchArgs {
 }
 
 #[derive(Debug, clap::Args)]
+#[cfg(feature = "research")]
 pub(crate) struct FitArgs {
     /// Input `.sigpack` matrix.
     #[arg(long)]
@@ -427,6 +435,7 @@ pub(crate) struct FitArgs {
 }
 
 #[derive(Debug, clap::Args)]
+#[cfg(feature = "research")]
 pub(crate) struct ScreenArgs {
     /// Fitted model JSON produced by `stericx fit`.
     #[arg(value_name = "MODEL")]
@@ -519,6 +528,7 @@ pub(crate) struct ScreenArgs {
 }
 
 #[derive(Debug, Subcommand)]
+#[cfg(feature = "research")]
 pub(crate) enum ModelCommand {
     /// Print a scientific summary of a saved model.
     Inspect {
@@ -545,6 +555,7 @@ pub(crate) enum ModelCommand {
 
 /// Which training-spacing statistic bounds the applicability domain.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum)]
+#[cfg(feature = "research")]
 pub(crate) enum DomainRuleArg {
     /// Largest nearest-neighbour distance in the training set. Permissive:
     /// one isolated training point widens it for every candidate.
@@ -556,6 +567,7 @@ pub(crate) enum DomainRuleArg {
     MeanPlus2sd,
 }
 
+#[cfg(feature = "research")]
 impl From<DomainRuleArg> for steric_x::model::DomainRule {
     fn from(value: DomainRuleArg) -> Self {
         match value {
@@ -568,6 +580,7 @@ impl From<DomainRuleArg> for steric_x::model::DomainRule {
 
 /// Optimization direction recorded in a portable model.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum)]
+#[cfg(feature = "research")]
 pub(crate) enum OptimizeDirection {
     /// Larger predictions are better.
     Maximize,
@@ -579,6 +592,7 @@ pub(crate) enum OptimizeDirection {
     Unspecified,
 }
 
+#[cfg(feature = "research")]
 impl From<OptimizeDirection> for steric_x::model::Optimization {
     fn from(value: OptimizeDirection) -> Self {
         match value {
@@ -592,6 +606,7 @@ impl From<OptimizeDirection> for steric_x::model::Optimization {
 
 /// Output format for the `model` subcommands.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum)]
+#[cfg(feature = "research")]
 pub(crate) enum ReportFormat {
     /// Human-readable report.
     Text,
@@ -643,6 +658,7 @@ mod tests {
 
     #[test]
     fn clap_accepts_all_command_contracts() {
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -656,6 +672,7 @@ mod tests {
             ])
             .is_ok()
         );
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -671,6 +688,7 @@ mod tests {
             ])
             .is_ok()
         );
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -686,6 +704,7 @@ mod tests {
             ])
             .is_ok()
         );
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -703,6 +722,7 @@ mod tests {
             ])
             .is_ok()
         );
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -731,7 +751,9 @@ mod tests {
             ])
             .is_ok()
         );
+        #[cfg(feature = "research")]
         assert!(Cli::try_parse_from(["stericx", "model", "inspect", "model.json"]).is_ok());
+        #[cfg(feature = "research")]
         assert!(
             Cli::try_parse_from([
                 "stericx",
@@ -747,6 +769,21 @@ mod tests {
         // Both `model` subcommands require exactly one model path.
         assert!(Cli::try_parse_from(["stericx", "model", "inspect"]).is_err());
         assert!(Cli::try_parse_from(["stericx", "model"]).is_err());
+        #[cfg(not(feature = "research"))]
+        for command in [
+            "parse",
+            "buried-volume",
+            "fit",
+            "evaluate",
+            "predict",
+            "model",
+            "screen",
+        ] {
+            assert!(
+                Cli::try_parse_from(["stericx", command, "--help"])
+                    .is_err_and(|e| e.kind() == clap::error::ErrorKind::InvalidSubcommand)
+            );
+        }
         // `descriptors` requires at least one input file.
         assert!(Cli::try_parse_from(["stericx", "descriptors"]).is_err());
     }

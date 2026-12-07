@@ -78,6 +78,7 @@ pub(crate) fn sha256_hex(bytes: &[u8]) -> String {
 }
 
 /// SHA-256 of a file's exact bytes.
+#[cfg(feature = "research")]
 pub(crate) fn sha256_file(path: &std::path::Path) -> std::io::Result<(String, u64)> {
     let bytes = std::fs::read(path)?;
     Ok((sha256_hex(&bytes), bytes.len() as u64))

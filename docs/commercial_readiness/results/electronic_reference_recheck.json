@@ -1,0 +1,555 @@
+{
+  "successful": true,
+  "electronic_results": 60,
+  "numerical_comparisons": 4126,
+  "scope": "Original raw xTB arrays/charge/WBO checks; fresh current native extraction",
+  "assumptions": "Correct extraction does not establish external method accuracy",
+  "sources": {
+    ".stericx/coordination_electronics/features_v3/requests.jsonl": "9a4a944e56c6819c412ae5756e66436ae51393b9f295d7dcff1245a23e47e59c",
+    ".stericx/coordination_electronics/xtb_opt_v1/000_PdL2/charges": "81ea388583140c828724dad2e0e16606abb990e68c023d3b3edd8409bbc4cfe1",
+    ".stericx/coordination_electronics/xtb_opt_v1/000_PdL2/wbo": "97b267e1f81cdc87a49075e258541051d57e4701043de3a97e8dc2f2ea2147fc",
+    ".stericx/coordination_electronics/xtb_opt_v1/001_PdL2/charges": "94470df3e92e37eebd7c9fb6d50ade3bead244138c3a0d621808365cbacf677f",
+    ".stericx/coordination_electronics/xtb_opt_v1/001_PdL2/wbo": "f13dacb63f1e2261881acb654feaeac0dad209ad1f9cd657b715eeb754d8ae16",
+    ".stericx/coordination_electronics/xtb_opt_v1/002_PdL2/charges": "b492aca4f781e263d7d602ab92070774907f025e0068e537391bc1f77968ad57",
+    ".stericx/coordination_electronics/xtb_opt_v1/002_PdL2/wbo": "36ff9036a4302b0c16b7bacbb0555a75c7f39c781912d1f8e708f26b66d74329",
+    ".stericx/coordination_electronics/xtb_opt_v1/003_PdL/charges": "c250fcb6b88d1ab3b5ef888cc7ae7c631f2bc4ec12e0c3358d168d23df0a1462",
+    ".stericx/coordination_electronics/xtb_opt_v1/003_PdL/wbo": "7ce8ead13208d22bb943036d2fba4c144b8d5ccc406ab8aac162cf35a05f2756",
+    ".stericx/coordination_electronics/xtb_opt_v1/004_PdL/charges": "ef084a8ca9cf24286a916f237e37e83c1be562a830c9106fd941ee1cb616e8ac",
+    ".stericx/coordination_electronics/xtb_opt_v1/004_PdL/wbo": "d7d927d141376fd1b20bfe24b394b74cf62f47c71bd46542bee23682479663f5",
+    ".stericx/coordination_electronics/xtb_opt_v1/005_PdL/charges": "385cbdc562b6f62290860aa7aef1dc8f06e1456e3e48b4ed68a009cdbb01e29d",
+    ".stericx/coordination_electronics/xtb_opt_v1/005_PdL/wbo": "de22edbb9a3eef1f18c231577ba8013cb3f2a0ef0f9ad267321c59e306cc9669",
+    ".stericx/coordination_electronics/xtb_opt_v1/006_free/charges": "7f229b2ea99346308a74eeb50c1a12c8c40ccfe6afc0ab500ddfb0374c984605",
+    ".stericx/coordination_electronics/xtb_opt_v1/006_free/wbo": "022f58dfc3ea9e429a86dd56b569b3c0c5fe101252661aafa85157e91c07ddcb",
+    ".stericx/coordination_electronics/xtb_opt_v1/007_free/charges": "e73738a739a7711ed6d2792d09f235e315b387a187a73bd1601d9e27b95d2ea6",
+    ".stericx/coordination_electronics/xtb_opt_v1/007_free/wbo": "f0d1ea3ef5ff6c4782f3e2935c4cf53947c008d5d9d8337c752ad6690d4eb50e",
+    ".stericx/coordination_electronics/xtb_opt_v1/008_free/charges": "ba1b7ef37a2af372d9ece165d6e011adb96886f03af4b904f8c8300392c6cc26",
+    ".stericx/coordination_electronics/xtb_opt_v1/008_free/wbo": "67659da3cdc99723ac5c418d84ecff343cf6b824f4d3f9e6578157ffe25733aa",
+    ".stericx/coordination_electronics/xtb_single_v2/000_PdL2/charges": "53690ccf34941c421496ade94268802291579b4d6ad8c8fe764f36e1d62e948b",
+    ".stericx/coordination_electronics/xtb_single_v2/000_PdL2/wbo": "f8ffe1eb5a9b11c23eee1cbbce13de54f46817c0a28e53490a771b0743892365",
+    ".stericx/coordination_electronics/xtb_single_v2/001_PdL2/charges": "024842c32717b2c4297f77378b843e85b3d0240e31924a520ac19a66d7b10bda",
+    ".stericx/coordination_electronics/xtb_single_v2/001_PdL2/wbo": "40327685844cd961deb5dd30876c51ef1bf6a7b361c992d0b963ebce8ebb4f26",
+    ".stericx/coordination_electronics/xtb_single_v2/002_PdL2/charges": "83f839efeba1aef25b8397ab27cb1b9a7a313b632d37a5ffd1e90b2b0a8a35e1",
+    ".stericx/coordination_electronics/xtb_single_v2/002_PdL2/wbo": "3e2996a956203cde9cedb054ddfbc96f6d770c42e7f2dddb4cbdbba2d8f64504",
+    ".stericx/coordination_electronics/xtb_single_v2/003_PdL2/charges": "6d04982192a04c27e6dfc55ca9d93cc6c3085f16b6c409fce901a1d788325435",
+    ".stericx/coordination_electronics/xtb_single_v2/003_PdL2/wbo": "d07abd7c9020d69e4fc240465a20cb90b288acff3e72cbf1ab025433fe6fe001",
+    ".stericx/coordination_electronics/xtb_single_v2/004_PdL2/charges": "1f2d5d8de70897b9a8a1e26d79e183bcc81cacbd7b5e23990118f77c426caf71",
+    ".stericx/coordination_electronics/xtb_single_v2/004_PdL2/wbo": "b7d20e5f18c892f7100cd3dab6283e84f342eadc058385abce675818d1cae196",
+    ".stericx/coordination_electronics/xtb_single_v2/005_PdL2/charges": "243d657fb920d3379d8c4cee691a52853717b238600cbf1a52180f6a3028f583",
+    ".stericx/coordination_electronics/xtb_single_v2/005_PdL2/wbo": "91d88f84260e6fd65dd1a93e95b68abe72fb0fba1e87eef2e8061da52eaae67e",
+    ".stericx/coordination_electronics/xtb_single_v2/006_PdL2/charges": "54f82a3d86029f34297fca809e75210bb56dd8c41cf01c6c5f0d28602796a109",
+    ".stericx/coordination_electronics/xtb_single_v2/006_PdL2/wbo": "10af8311a3c06c90f7c5f1222d18096fc3b5287b7772281b68667dde71de2160",
+    ".stericx/coordination_electronics/xtb_single_v2/007_PdL2/charges": "9898568a881c20512267387f90d4bd17917dda0a2de21de7d949fdd9573a4558",
+    ".stericx/coordination_electronics/xtb_single_v2/007_PdL2/wbo": "904371e76a90ace51006e68d72920bfc8d4b05105d6f82c65f4278c3b42a1838",
+    ".stericx/coordination_electronics/xtb_single_v2/008_PdL2/charges": "d4d0dea00fd889d0263d310e52ecc097cd4648152e61345627086a303314aee8",
+    ".stericx/coordination_electronics/xtb_single_v2/008_PdL2/wbo": "06c6d927c4224657ab4a4c48ed81b38b8e5d077a9a3d541782e3f73f058e5b22",
+    ".stericx/coordination_electronics/xtb_single_v2/009_PdL2/charges": "8339ad760513a31b2b9e57d2e85776518417b09eaa7774a57676ffd2b51d9816",
+    ".stericx/coordination_electronics/xtb_single_v2/009_PdL2/wbo": "30debae33558bf9819e071b871b9ac8f5280a0d81d8bf220c97ea3142aedfe18",
+    ".stericx/coordination_electronics/xtb_single_v2/010_PdL2/charges": "12d6ef7584a04b3cfa051346a249c3a4d9ea481ca136dba69600761fc17ac56d",
+    ".stericx/coordination_electronics/xtb_single_v2/010_PdL2/wbo": "d184480113cb9cb4b67f12db6629842a5079f350af406cbc66f06b416c18fc61",
+    ".stericx/coordination_electronics/xtb_single_v2/011_PdL2/charges": "72368d3bdcea40700a8b6fc2bcfd510840a78cc1bd49b428e88d70a11a8a249c",
+    ".stericx/coordination_electronics/xtb_single_v2/011_PdL2/wbo": "bcb573714db8f789cf983db5be15204e76eb82e92eab6f641d7935b61600d463",
+    ".stericx/coordination_electronics/xtb_single_v2/012_PdL2/charges": "5e4d06114984d623413c4b8825ade308b6f25967515517f35f1efef3a4d318f6",
+    ".stericx/coordination_electronics/xtb_single_v2/012_PdL2/wbo": "f8199d2755a1d1089bd05187fec81eb91bfbc94e5c54d327510562f16e5e90bd",
+    ".stericx/coordination_electronics/xtb_single_v2/013_PdL2/charges": "53fa66d07b4bf1a8c8644731f303a71b09554a462895d6262113dd440627e519",
+    ".stericx/coordination_electronics/xtb_single_v2/013_PdL2/wbo": "47663f605eacb24fe5e871d80aabf12269fd508dd828e85745d152f75ebabe80",
+    ".stericx/coordination_electronics/xtb_single_v2/014_PdL2/charges": "fecaf96e4ecbfe4257ff72c4c652ff34b7c1301a431abb0458c5ddd14f5025e8",
+    ".stericx/coordination_electronics/xtb_single_v2/014_PdL2/wbo": "935262b15ed2bbba53d0b84bee2f846c18a528c60525ca413b8075a2ff9be361",
+    ".stericx/coordination_electronics/xtb_single_v2/015_PdL2/charges": "3dd2759d2918deed9f861786d56735d1fd2cba11e256a2651793affa9d1fcd1d",
+    ".stericx/coordination_electronics/xtb_single_v2/015_PdL2/wbo": "6b4664d977d7c184ccbbc71b514b85708d64696d509561546e4b1f7973d4e04e",
+    ".stericx/coordination_electronics/xtb_single_v2/016_PdL2/charges": "5a693a1e1124539454283e3456465e647d1539cca55a3cc825107ad1ab6dd220",
+    ".stericx/coordination_electronics/xtb_single_v2/016_PdL2/wbo": "fd051be0f4788c3dcf9612e981bced7e8a1f032b19a3c010987af9d3b86dbe8e",
+    ".stericx/coordination_electronics/xtb_single_v2/017_PdL/charges": "b9bdc5f5528ba2072d52e043e3eb0231405018d45208ee8fd24467f40df09cde",
+    ".stericx/coordination_electronics/xtb_single_v2/017_PdL/wbo": "cf8ca76e3d51b3e3944d6c40aa20f27d5350e21cc5901c52a80f9565cb306151",
+    ".stericx/coordination_electronics/xtb_single_v2/018_PdL/charges": "bcec117e1d0c984bb64df5222582b662331aa15131a464c3fca29594a0fbd3dc",
+    ".stericx/coordination_electronics/xtb_single_v2/018_PdL/wbo": "6eee2763e05eb8e7647ae46e45ec337af847ac6633a748a82c933f4276cf4b87",
+    ".stericx/coordination_electronics/xtb_single_v2/019_PdL/charges": "5937557ca09823f459beb07a9103c99fb6aee3cb89ccf21a56083d6f505b0fe7",
+    ".stericx/coordination_electronics/xtb_single_v2/019_PdL/wbo": "2f9c0b78ae56c6b5fb5ef2754cc00356e14659524b051a3011197ff8ef07d617",
+    ".stericx/coordination_electronics/xtb_single_v2/020_PdL/charges": "8d1057aff0414be9def3b1f6171543a5d604ea791c2cc5b5dc59cb178e7bab64",
+    ".stericx/coordination_electronics/xtb_single_v2/020_PdL/wbo": "c610a16d6ee58ee1b216c217036ded25bf02b879f3b4e1d614ab2ad3fdebd89a",
+    ".stericx/coordination_electronics/xtb_single_v2/021_PdL/charges": "23d585c937d22ad45f2c1a9255656699fc6ccc4a92d59680f452bc8286dd02b6",
+    ".stericx/coordination_electronics/xtb_single_v2/021_PdL/wbo": "12faf30b5071f7192c486c5fc16453a442b54b6af92c70c28ffb5689faf064ca",
+    ".stericx/coordination_electronics/xtb_single_v2/022_PdL/charges": "19576b730819daa6980e34ad1b1aef1b56ba9565d51e9cc3d84f27b5815f7f4c",
+    ".stericx/coordination_electronics/xtb_single_v2/022_PdL/wbo": "4d727409bd57824b87e395cec4a5f93e037b447d48ba0ca8483921c3a6677a43",
+    ".stericx/coordination_electronics/xtb_single_v2/023_PdL/charges": "aca71d424d1f60c00adacc1f03e5944cfe1eca2bccf3b1b7d9cb7209198f909c",
+    ".stericx/coordination_electronics/xtb_single_v2/023_PdL/wbo": "c9ff0be882ac4ab77e11cdc7236d4064e89a9ab4b05c2bba127975b42ee8ab93",
+    ".stericx/coordination_electronics/xtb_single_v2/024_PdL/charges": "0404601745cbee316075292e2ef6481f3e24458c3023336b31b6a3ce4dd245f3",
+    ".stericx/coordination_electronics/xtb_single_v2/024_PdL/wbo": "45fcc8eb517ebc051228fde75c268a430cbdc27d454017a552206073e36771e4",
+    ".stericx/coordination_electronics/xtb_single_v2/025_PdL/charges": "6e49b9c4861d008ce78985ecc26dc2dc1b4dd1cb4cb2f9eef76209d19c43dac4",
+    ".stericx/coordination_electronics/xtb_single_v2/025_PdL/wbo": "a621064354fe205bc82b621d38025ca409d77568c0ba8db8a82e6c95610e412b",
+    ".stericx/coordination_electronics/xtb_single_v2/026_PdL/charges": "c28c346c60398836c23480fded10e365d2d6978aa3ad8e0ad1a447af8c1b45c0",
+    ".stericx/coordination_electronics/xtb_single_v2/026_PdL/wbo": "d45830d5b498078d02d55ec133b570e0852e6f707655d5cb09593d48b97f063c",
+    ".stericx/coordination_electronics/xtb_single_v2/027_PdL/charges": "de32aefee32eaf1a603d1cd99c90a87a8b55c44dbb0090b7fa651b92b5fa79fc",
+    ".stericx/coordination_electronics/xtb_single_v2/027_PdL/wbo": "6f02d4cbb11fa2f8467887ec104b0c78a56588ac2019b28d00c0e0a08204b582",
+    ".stericx/coordination_electronics/xtb_single_v2/028_PdL/charges": "3da4c9ae34909a4c64f5919a3f3c5d0414a02882fe107624a564276ad31c54e8",
+    ".stericx/coordination_electronics/xtb_single_v2/028_PdL/wbo": "d6e489cf6f05a72f0de054f28e6833c6280f64aaf09abdbb24522d932a8d71e0",
+    ".stericx/coordination_electronics/xtb_single_v2/029_PdL/charges": "f581562cfcd9a571d005187922061225fc76efa8627471730f2523496a3fc272",
+    ".stericx/coordination_electronics/xtb_single_v2/029_PdL/wbo": "28eae79c935a7450db152a9e6c1be4fb074ddd6ea3b1d345914632b24dac2ba4",
+    ".stericx/coordination_electronics/xtb_single_v2/030_PdL/charges": "5cf1b795d9c4f36cd99ad769e70df61749c08525ae91f8a7fa8ed1a7d9d21f12",
+    ".stericx/coordination_electronics/xtb_single_v2/030_PdL/wbo": "644cc928a376462bcf61778f19c8724bc945bfad5bd62264687ebad01faf040a",
+    ".stericx/coordination_electronics/xtb_single_v2/031_PdL/charges": "67011644aacc9f70096c4f65661894aab570c50cdb1be3ff2043f290a16214e8",
+    ".stericx/coordination_electronics/xtb_single_v2/031_PdL/wbo": "45d9899496030ebc6f4fb0e676d9fea5c470730115fa2a52e9e1638fe4601d9e",
+    ".stericx/coordination_electronics/xtb_single_v2/032_PdL/charges": "6c28e935351f7c3cbe1ef21a98205660b06e8df65b775328b745e60fb4cf5f12",
+    ".stericx/coordination_electronics/xtb_single_v2/032_PdL/wbo": "d40ae8a0d2ebfd68a8fd3f21dabf086081019036dc39add6ab769a8a69f43310",
+    ".stericx/coordination_electronics/xtb_single_v2/033_PdL/charges": "41bdbd3d062662296ac42c1c53378ec7d140797dfe7443338206361eebe7b423",
+    ".stericx/coordination_electronics/xtb_single_v2/033_PdL/wbo": "116bd47f0d1efb14b5ed16bb6ae30e97e52141097bde523a241c0f5f5c37767c",
+    ".stericx/coordination_electronics/xtb_single_v2/034_free/charges": "7a82e0b8a89e92eef14533c9f5e4246487ff8f0c9bdfc45eedda09c42733a5d5",
+    ".stericx/coordination_electronics/xtb_single_v2/034_free/wbo": "4bae77460d0940f7d707de906361b068f8ded57ccce8d4c689f977ed42426c64",
+    ".stericx/coordination_electronics/xtb_single_v2/035_free/charges": "c1536fb67738c31b6102b7360cc1d9a7fb31dd9875b332983a80f65dc414e7bd",
+    ".stericx/coordination_electronics/xtb_single_v2/035_free/wbo": "a14758f872d57c8f7f08cd444940fb3a019085ff63e959b8efdc1fad6ca5a67e",
+    ".stericx/coordination_electronics/xtb_single_v2/036_free/charges": "c5e52bfb7d85fd720758bdc99fed517b135ae3f60f42885fc585240d6374eaee",
+    ".stericx/coordination_electronics/xtb_single_v2/036_free/wbo": "367a5299d9adc89e4ee5274c053a484b0e41ce9d4f5adeed5d1435bba60887c5",
+    ".stericx/coordination_electronics/xtb_single_v2/037_free/charges": "849028b6c70a1648a87d191232ef45fd0273191a38f454930a68873b14648181",
+    ".stericx/coordination_electronics/xtb_single_v2/037_free/wbo": "66be8d9e871eb730b625a97515d3cc56348ad1ef9901f47c350ebf0ee4262a01",
+    ".stericx/coordination_electronics/xtb_single_v2/038_free/charges": "ac1c239935a64071715774dfce526df2d31b8addfff1621293a640f8ce7f3ba2",
+    ".stericx/coordination_electronics/xtb_single_v2/038_free/wbo": "29e85401f39018ed532746e78e2d05c29e95ccb0465d6ca21258ca8fdb410774",
+    ".stericx/coordination_electronics/xtb_single_v2/039_free/charges": "4e6c885d5b40c490b03d2c4a3fa4fa736f6cba1f0fccb4679db736c00f0ce410",
+    ".stericx/coordination_electronics/xtb_single_v2/039_free/wbo": "1e9b4b6ca9873311666b14cbddcad0b9b8cf0bdbecf334942fba7578b6d8c942",
+    ".stericx/coordination_electronics/xtb_single_v2/040_free/charges": "bdac79b7e03fbc5a19fe7f7114099a601109d281e5dee6df417900be39202658",
+    ".stericx/coordination_electronics/xtb_single_v2/040_free/wbo": "f1aff4452019ca2fbd0ff7011d91d995ba4dabf3a65474c4eb7277ae31f9f092",
+    ".stericx/coordination_electronics/xtb_single_v2/041_free/charges": "66af8972ad4b373a6693dfd3bc59964b3a6f46572630ca7f2c43e7b6877db6db",
+    ".stericx/coordination_electronics/xtb_single_v2/041_free/wbo": "fc4f66b3b0152907fbdd959289d5c61cbb1b03a7e27da1e92c07d581ad955622",
+    ".stericx/coordination_electronics/xtb_single_v2/042_free/charges": "8919bd278b25ea1a4cd646c26b7e9cc4b405c3dd44c9133912d09471f6bb4af8",
+    ".stericx/coordination_electronics/xtb_single_v2/042_free/wbo": "5f352127de692f3dd6480be28bea07c7228820022a4187ac801d273c03c773b9",
+    ".stericx/coordination_electronics/xtb_single_v2/043_free/charges": "c17f95e557ea22432bdf48dadd36268fa72aa4b19ea6a4388c4557b52de4a0de",
+    ".stericx/coordination_electronics/xtb_single_v2/043_free/wbo": "db58283edaf063e402f8a7d682fec37eff184fb7b5004c5b7315ca8dd47af49b",
+    ".stericx/coordination_electronics/xtb_single_v2/044_free/charges": "494f324d946d6b331aef911dcc806d2f705c7b58119bb52d028657536db498d6",
+    ".stericx/coordination_electronics/xtb_single_v2/044_free/wbo": "8743fec4340fd64d540731fac5810a6474a7136befd8b171961a9311cd85c4f6",
+    ".stericx/coordination_electronics/xtb_single_v2/045_free/charges": "87e6b7253f5d992d56b32b77051fa64480d2204f1609b800a1566724286d4adb",
+    ".stericx/coordination_electronics/xtb_single_v2/045_free/wbo": "d12f410e258f026c432bfac7917553d3550af3c842bb7284025d1c1661a7336d",
+    ".stericx/coordination_electronics/xtb_single_v2/046_free/charges": "7b279f957c910d9989979539870e8f98843519f2a3a6711cd38092d47535e789",
+    ".stericx/coordination_electronics/xtb_single_v2/046_free/wbo": "181de50b4704216a1a5baf959f6a560486d3a2b233c129fc00fffc77cccfc4c1",
+    ".stericx/coordination_electronics/xtb_single_v2/047_free/charges": "00060aee3bfc3385ad94bc89a5e3835e9183461ab0849f3af01a914c5bc84a9b",
+    ".stericx/coordination_electronics/xtb_single_v2/047_free/wbo": "b4b39d288bd17d38d25c76d8549d755ece9b15ab177cf664be393253968da0ab",
+    ".stericx/coordination_electronics/xtb_single_v2/048_free/charges": "afe6ba476a5784ca05b6acc7d2a1201682a6089486c9e632fb3c7b500b344cb6",
+    ".stericx/coordination_electronics/xtb_single_v2/048_free/wbo": "7348dc90917277da42c8f3de5b3036d8c935ec6d7639073352bbcac3dcb9f919",
+    ".stericx/coordination_electronics/xtb_single_v2/049_free/charges": "90f24153fc419cf677044197706b904f2131ea09efb52187630456b13b36adb3",
+    ".stericx/coordination_electronics/xtb_single_v2/049_free/wbo": "6940b3ec521b895c6c41d35e3d7842f5fa3f9e406411be37d083e2837ba1f493",
+    ".stericx/coordination_electronics/xtb_single_v2/050_free/charges": "e6c7810afed4742972ef23feab90a30f96bd7d3f1b577ad1aace33ea1db02759",
+    ".stericx/coordination_electronics/xtb_single_v2/050_free/wbo": "349331c46c99bb710572b38c3264fb36b64802d478179884405124f822228f0d",
+    "docs/commercial_readiness/recheck_electronic.py": "320e028fa4547d68b9f3759a967af6f77ee5165bce7595162de9b06f5caed0fe",
+    "target/release/examples/coordination_features": "623beeaba4afe6220ad5fb3820f8f94aad402c5f9e88f0ce0307ca285f810b7d"
+  },
+  "native_output_sha256": "3f9a2dc602e246537333d60cfe4330407aaf7913ef478a5b3d660f85527390b9",
+  "audit": [
+    {
+      "identity": "Lu2022:P(iPr)(tBu)2:PdL2",
+      "comparisons": 79,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "c963cc98bb4f859ece49c637d668e919a606e1f7cf8a6b03d8dab49779746f17"
+    },
+    {
+      "identity": "Lu2022:P(iPr)Cy2:PdL2",
+      "comparisons": 99,
+      "maximum_error": 2.7755575615628914e-17,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "9a5a0c6011a0925df97649cd6feefe78f5077bc2812612771e5a660ee89c792a"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:PdL2",
+      "comparisons": 85,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "29f91acc4eedd1d80efa74f0e1bc8bfa61e61662ca7e01b1afaf96c97fb87bc5"
+    },
+    {
+      "identity": "Lu2022:P(sBu)3:PdL2",
+      "comparisons": 85,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "9375fd8528ad5f4ba49672dc32453ac5197b65c9b4e8205167f24d0f7adf1098"
+    },
+    {
+      "identity": "Lu2022:P(tBu)(iPr)2:PdL2",
+      "comparisons": 73,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "9dabe22163b674dd00ce54c5ca0db28a60ef2da7cf7dbdf2d6fe286589a3e56e"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Ad2:PdL2",
+      "comparisons": 145,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "50f6116be8421892f716a2abeacc855cfd258f7c1fbc11580b57c218872ce2d1"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Cy2:PdL2",
+      "comparisons": 105,
+      "maximum_error": 5.551115123125783e-17,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "86fafe876080252145ec43e17def6b90ad04f49765f0899f2f915ff53256c105"
+    },
+    {
+      "identity": "Lu2022:PAdCy2:PdL2",
+      "comparisons": 135,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "e72b1e4864cc2ea85bd28e3fbcdc08267cd58f507da8ad667ae2346798decac9"
+    },
+    {
+      "identity": "Lu2022:PBn(Ad)2:PdL2",
+      "comparisons": 155,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "43bffbd6b9a8394d3dc11e6e7e15d640a2cbaeb3e1b38b89cd9046f04132d2c9"
+    },
+    {
+      "identity": "Lu2022:PBn(tBu)2:PdL2",
+      "comparisons": 95,
+      "maximum_error": 5.551115123125783e-17,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "80f8391345f99dc99de97e05a7a5a16ea9959dd71630261b5af0b5641bdada14"
+    },
+    {
+      "identity": "Lu2022:PBnCy2:PdL2",
+      "comparisons": 115,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "c6b6342c9905a41a113018b8c74bc8b077152a49839fb4b31cb660433f77a14b"
+    },
+    {
+      "identity": "Lu2022:PCy(iPr)2:PdL2",
+      "comparisons": 83,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0b73089781ad0baafbb2ffb41303bd97ade76e8ecb73a34d614162466fa14dc5"
+    },
+    {
+      "identity": "Lu2022:PCy(tBu)2:PdL2",
+      "comparisons": 95,
+      "maximum_error": 5.551115123125783e-17,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0a80e0d9193e2e0b8003d15d3e9fb142b14952949b39941644d176b291c67fb5"
+    },
+    {
+      "identity": "Lu2022:PCy3:PdL2",
+      "comparisons": 115,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "e91b78241c127eeb5cdca1e96807ed81005290dc247eeac6458d376e8bdca12e"
+    },
+    {
+      "identity": "Lu2022:PEt(Ad)2:PdL2",
+      "comparisons": 133,
+      "maximum_error": 1.3877787807814457e-17,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "543a4e947204c9a588b21d6e1f5c4b17f1dc06f98911fb2ae64d40c9675f5e87"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:PdL2",
+      "comparisons": 67,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "ce879b8809ac485ffe6f4b59f0d2fc4941ac60c48ba37f97dc617380e99f200c"
+    },
+    {
+      "identity": "Lu2022:P(tBu)3:PdL2",
+      "comparisons": 85,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0953dc6aa61152e23d5b1cf5e6ad128f55bdab4eecd88e7c348afe12fed954aa"
+    },
+    {
+      "identity": "Lu2022:P(iPr)(tBu)2:PdL",
+      "comparisons": 42,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "2124dc527704b3af5082c05cab18bd9ee0c38d97ef2f9b73800c28372292ebc7"
+    },
+    {
+      "identity": "Lu2022:P(iPr)Cy2:PdL",
+      "comparisons": 52,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "ff116523401f2bfd5ed41d677c51596233bbf1569d314cc5d9242f49956c44a3"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:PdL",
+      "comparisons": 45,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "58ccffed168c3638a276e4775e2563f8ca177c7ff52b4630eb9a5684e1ef4d17"
+    },
+    {
+      "identity": "Lu2022:P(sBu)3:PdL",
+      "comparisons": 45,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "20fae26d85bb74bfa790798865169787244fd7ee926338f4736d906cb102ef70"
+    },
+    {
+      "identity": "Lu2022:P(tBu)(iPr)2:PdL",
+      "comparisons": 39,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "24aaa25b29508d4c3d5753bdc72c2e05f01660ba1c871cf167db00dfe3f27778"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Ad2:PdL",
+      "comparisons": 75,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "e995282431c0df2bffde0aa2b9057eee4cc9635624404f1112c789c3d16dc429"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Cy2:PdL",
+      "comparisons": 55,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0c2526d3e3cdea87a06493d4762bca288adca266e1a076a1b5920084a9243eda"
+    },
+    {
+      "identity": "Lu2022:PAdCy2:PdL",
+      "comparisons": 70,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "05bbc2d8f99367101575ddbd6af53ceb26c28b55e4e437997bb1dc8ffca5c07f"
+    },
+    {
+      "identity": "Lu2022:PBn(Ad)2:PdL",
+      "comparisons": 81,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0c2629f5812bb8f32509fa9351a4863b124685638e02397055f96e83cc3c8cba"
+    },
+    {
+      "identity": "Lu2022:PBn(tBu)2:PdL",
+      "comparisons": 50,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "dfa497bc3fd2e726c4e65dbbd98ccceefee4f4ae7ade1952086cf9c16da7c086"
+    },
+    {
+      "identity": "Lu2022:PBnCy2:PdL",
+      "comparisons": 60,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0940b8e394a02d1b4a2d652f4a288aa496eccf0a705c7834027d650e7d05df4b"
+    },
+    {
+      "identity": "Lu2022:PCy(iPr)2:PdL",
+      "comparisons": 44,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "b99a7a88ce411af1bf81530f23631097e9d29b7718616ffb1e8a60831d0e67f0"
+    },
+    {
+      "identity": "Lu2022:PCy(tBu)2:PdL",
+      "comparisons": 50,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "27b7eff0c5ecfc5e73311283dced396a867bc994dd2d27c1c13900eeab055e4c"
+    },
+    {
+      "identity": "Lu2022:PCy3:PdL",
+      "comparisons": 60,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "a4f8b42b012a5a04e91401693290c75112918620189754bb24530246e3e0593c"
+    },
+    {
+      "identity": "Lu2022:PEt(Ad)2:PdL",
+      "comparisons": 69,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "e469a0ebfd028688a4972640a5252208eda023ccff8260d95238339fb44e8e9c"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:PdL",
+      "comparisons": 36,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "b51379318faee2e71780aa4491f3e277ac38e03b312cac4f352da40f54a72b4e"
+    },
+    {
+      "identity": "Lu2022:P(tBu)3:PdL",
+      "comparisons": 45,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "bbf190edc4e87405acd198a0d481f2a480c0f2524604e8f921cc2466dd8e88b4"
+    },
+    {
+      "identity": "Lu2022:PAdCy2:free",
+      "comparisons": 69,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "f9197adf1ae2ec36a82c83612a0b7e6b380921fc1804c0f73f37bc6ee9fee2b4"
+    },
+    {
+      "identity": "Lu2022:PBn(Ad)2:free",
+      "comparisons": 79,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "d5be430f75e44f2715f327237556194c1907bb70791ba0ca4720cc717fb9ebec"
+    },
+    {
+      "identity": "Lu2022:PBnCy2:free",
+      "comparisons": 59,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "58f490dec6d7ca7676c0d94aafb4a578003fea6788d5937e53f1e53f4fa7e09a"
+    },
+    {
+      "identity": "Lu2022:PBn(tBu)2:free",
+      "comparisons": 49,
+      "maximum_error": 1.1102230246251565e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "1d63fde6cf4cad34a22f58bdf11472e7d0180307352c0cf1cea0d8a87b788eb0"
+    },
+    {
+      "identity": "Lu2022:PCy(tBu)2:free",
+      "comparisons": 49,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "67e59bd040c1b21908d9d59a611a6e445f3a5b7ec9cb96da73015a45850f5a06"
+    },
+    {
+      "identity": "Lu2022:PEt(Ad)2:free",
+      "comparisons": 68,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "65525780552d8486c013b26fd5ae1fc9f05c06273b5ca9bfd0703adae7837a2e"
+    },
+    {
+      "identity": "Lu2022:P(iPr)Cy2:free",
+      "comparisons": 51,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "d5bbfcb6fafc6b5a1cf6e7bb0412d04cd934467d29608262f7bc98fd41a4215a"
+    },
+    {
+      "identity": "Lu2022:P(iPr)(tBu)2:free",
+      "comparisons": 41,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "2dd6818960b1a45d408c6cd633ade99a43a03bee9d86b9d4df03f5a3bb328ae4"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:free",
+      "comparisons": 35,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "7a6c4f82445ce074f4d7fb0dfae85ac011b6fec196e119de58ec8439e2e9f03b"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:free",
+      "comparisons": 44,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "298eba54f5cb0db0280bf33f08697bed33d9c993ea62a237866dd92305ceb412"
+    },
+    {
+      "identity": "Lu2022:PCy(iPr)2:free",
+      "comparisons": 43,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "f9e5096c6fd6ab3c00840a6721b4785dbc3feebee7fecead4082550cbb91bf2e"
+    },
+    {
+      "identity": "Lu2022:PCy3:free",
+      "comparisons": 59,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "9d34e3f76b997bb4b855c14dee9704d54004adffa8f4b0bfd72f41b78c8a7380"
+    },
+    {
+      "identity": "Lu2022:P(sBu)3:free",
+      "comparisons": 44,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0d9d8841aae47e77d0bf313088122fb23c7cdc063195b4afd5f61b84f7c2ecd1"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Ad2:free",
+      "comparisons": 74,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "75c6afd65c2bd1d946fc8622e8b8be93fc4cc49f27bef14ee0c400fd4d7f5e59"
+    },
+    {
+      "identity": "Lu2022:P(tBu)Cy2:free",
+      "comparisons": 54,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "b7414fd4c8c6218115a22dea8d069acd32bbe1d72d6702e7466cd1a293fbfd6b"
+    },
+    {
+      "identity": "Lu2022:P(tBu)(iPr)2:free",
+      "comparisons": 38,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "605ee0f769e78cc09f379f78f58d91d3d16872ccfe0e94929c7d4488987244ac"
+    },
+    {
+      "identity": "Lu2022:P(tBu)3:free",
+      "comparisons": 44,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "91b892bfa70f70206c0463510b4b0af8c78080feb7ec4cb5579a82d714fe277d"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:PdL2",
+      "comparisons": 89,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "f6642f760782c02cdc3118e30b22128c306fefb6f70052c458a05c1282de7409"
+    },
+    {
+      "identity": "Lu2022:PCy3:PdL2",
+      "comparisons": 115,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "e7bc53ed449ca1aa4e0a069e1c3c5570b89ae2c4eb3d324ffc40e8263b621993"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:PdL2",
+      "comparisons": 67,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "0a5f2ff9fbf28ac604a27fcea3dbfb81dcb6e1e35eb52efa5e998db162006e6d"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:PdL",
+      "comparisons": 49,
+      "maximum_error": 4.440892098500626e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "7ffad14be50b1ecf374d28d5845c97449383c605c6dd17840f7bfc3fae858f39"
+    },
+    {
+      "identity": "Lu2022:PCy3:PdL",
+      "comparisons": 63,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "79e70a46b618168fbe1b505ec58d75e8222d4f2cb8671d8422864c7cc1e0661e"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:PdL",
+      "comparisons": 38,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "89884d0db5094e04d99ec75391a1d965d8e9487988bbd0774664d0989b13c177"
+    },
+    {
+      "identity": "Lu2022:P(iPr)3:free",
+      "comparisons": 35,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "6d2bd3599f3b0656dfa895086bca687ba3b6a7ed7fcb01eedcfdceb0bd1242d1"
+    },
+    {
+      "identity": "Lu2022:P(nBu)3:free",
+      "comparisons": 44,
+      "maximum_error": 0.0,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "183733c210f486f15a9327269ee5526ab286bc00b373c6cc3b6a7d472e7f18db"
+    },
+    {
+      "identity": "Lu2022:PCy3:free",
+      "comparisons": 59,
+      "maximum_error": 2.220446049250313e-16,
+      "separate_charge_file_maximum_error": 0.0,
+      "geometry_sha256": "7f4fbe376708d96ada782603c348d1d178e166f27ddcea1ba31f1084d7a57551"
+    }
+  ]
+}

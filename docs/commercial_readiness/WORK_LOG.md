@@ -1,5 +1,38 @@
 # Campaign work log
 
+## 2026-12-07 — Executed API contract and local evaluation workflow
+
+- Documented Rust/Python/CLI conventions, actual result schemas, legacy error
+  limits, batch schema failure behavior, GIL/JSON transport and compatibility in
+  API_CONTRACT. No invented zero-copy NumPy input or uniform typed error claim.
+- Added a standard-library evaluation adapter with bounded chunks/line reads,
+  native batch fallback for schema failures, ordered errors, explicit unmet
+  certificates, per-radius failure handling, incremental JSONL and local resource
+  reports. Core algorithms and public APIs are unchanged.
+- Eight real-wheel validation workflows pass, covering mixed valid/malformed
+  schemas/geometries, duplicate identities, thread/chunk ordering, empty input,
+  oversized/invalid-UTF-8 lines, nonfinite values, duplicate radii and numerical
+  failures. The outer run-summary filename collided with the controller's result
+  filename after successful execution; its intact local receipt was retained as
+  evaluation_validation_check.json. No failed calculation was hidden or rerun
+  merely to replace that runner error.
+- Six executed examples cover single molecules, file batches, explicit metal
+  geometry, supplied-weight ensembles, external electronic extraction and feature
+  matrices. Original synthetic inputs avoid imported molecular-dataset rights.
+  A fresh PBE/STO-3G PH3 calculation supplies a real minimal parser fixture, with
+  fixed original coordinates and complete provenance, not a chemical-accuracy
+  claim. The old /tmp QC environment was absent; its failed attempt is retained
+  and a new local PySCF 2.15.1 environment performed the calculation.
+- Rebuilt production electronic observers. All 4,126 raw-file comparisons across
+  60 original xTB results pass against fresh extraction. Seven canonical exports
+  again yield six accepted/one intentionally rejected response. The portable
+  archive verifies 3,153 members and all 85 integrated requests exactly, excluding
+  explicitly diagnostic *_seconds fields only.
+- Check receipts now snapshot executable Python/shell controllers in addition to
+  hashing them, preserving uncommitted experiments across later corrections.
+- Native/instrumented benchmark executables are built for the next industrial
+  measurement phase. No new throughput claim is inferred from smoke timings.
+
 ## 2026-12-07 — Dependency remediation and security/licensing audit
 
 - Dated RustSec scan found two serde_json and two PyO3 advisories. Updated only

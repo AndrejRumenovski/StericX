@@ -90,6 +90,14 @@ def main():
         for value in argv
         if (p := (args.cwd / value)).is_file() and p.suffix in {".py", ".sh"}
     }
+    # Preserve executable controllers even when an uncommitted experiment is
+    # subsequently corrected. A hash alone cannot recover those original bytes.
+    result["controller_snapshots"] = {}
+    for index, source in enumerate(result["controller_files"]):
+        path = Path(source)
+        name = f"controller_{index:03d}_{path.name}"
+        (output / name).write_bytes(path.read_bytes())
+        result["controller_snapshots"][source] = name
     # Keep provenance even if execution is interrupted or a controller claims
     # the same final summary filename as the outer check.
     (output / "started.json").write_text(json.dumps(result, indent=2) + "\n")

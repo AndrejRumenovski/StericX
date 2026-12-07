@@ -1,0 +1,1963 @@
+{
+  "all_examples_passed": true,
+  "scientific_scope": "Synthetic integration demonstrations; no chemical validation",
+  "single": {
+    "index": 0,
+    "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+    "source": "memory.xyz",
+    "source_format": "xyz",
+    "source_geometry": "4\nOriginal synthetic geometric assembly; not a chemically validated structure\nP 0.00000000 0.00000000 0.00000000\nC 1.50000000 0.00000000 -0.60000000\nC -0.75000000 1.29903811 -0.60000000\nC -0.75000000 -1.29903811 -0.60000000\n",
+    "properties": [],
+    "geometry": {
+      "value": {
+        "elements": [
+          "P",
+          "C",
+          "C",
+          "C"
+        ],
+        "coordinates_angstrom": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.5,
+            0.0,
+            -0.6000000238418579
+          ],
+          [
+            -0.75,
+            1.299038052558899,
+            -0.6000000238418579
+          ],
+          [
+            -0.75,
+            -1.299038052558899,
+            -0.6000000238418579
+          ]
+        ],
+        "radii_angstrom": [
+          1.7999999523162842,
+          1.7000000476837158,
+          1.7000000476837158,
+          1.7000000476837158
+        ],
+        "bonds": null
+      },
+      "error": null
+    },
+    "energy": null,
+    "energy_error": null,
+    "sterimol": {
+      "value": {
+        "l": 3.315549373626709,
+        "b1": 1.7000000476837158,
+        "b5": 3.244595766067505,
+        "unit": "angstrom"
+      },
+      "error": null
+    },
+    "buried_volume": {
+      "value": {
+        "summary": {
+          "buried_volume": 43.24345397949219,
+          "percent_buried_volume": 24.078399658203125,
+          "qvbur_min": 10.373766899108887,
+          "qvbur_max": 11.247960090637207,
+          "max_delta_qvbur": 0.8741931915283203,
+          "ovbur_min": 0.0,
+          "ovbur_max": 11.247960090637207,
+          "near_vbur": 43.24345397949219,
+          "far_vbur": 0.0
+        },
+        "center": [
+          0.0,
+          0.0,
+          2.2799999713897705
+        ],
+        "orientations": [
+          {
+            "plane_atom_index": 1,
+            "axes": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                -0.0,
+                1.0,
+                0.0
+              ],
+              [
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "buried_volume": 43.24345397949219,
+            "quadrants": [
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "octants": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "near_vbur": 43.24345397949219,
+            "far_vbur": 0.0
+          },
+          {
+            "plane_atom_index": 2,
+            "axes": [
+              [
+                -0.5,
+                0.8660253882408142,
+                0.0
+              ],
+              [
+                -0.8660253882408142,
+                -0.5,
+                -0.0
+              ],
+              [
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "buried_volume": 43.24345397949219,
+            "quadrants": [
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "octants": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "near_vbur": 43.24345397949219,
+            "far_vbur": 0.0
+          },
+          {
+            "plane_atom_index": 3,
+            "axes": [
+              [
+                -0.5,
+                -0.8660253882408142,
+                0.0
+              ],
+              [
+                0.8660253882408142,
+                -0.5,
+                0.0
+              ],
+              [
+                -0.0,
+                -0.0,
+                1.0
+              ]
+            ],
+            "buried_volume": 43.24345397949219,
+            "quadrants": [
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "octants": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              10.373766899108887,
+              11.247960090637207,
+              11.247960090637207,
+              10.373766899108887
+            ],
+            "near_vbur": 43.24345397949219,
+            "far_vbur": 0.0
+          }
+        ],
+        "volume_unit": "angstrom^3",
+        "percent_unit": "percent"
+      },
+      "error": null
+    },
+    "pyramidalization": {
+      "value": {
+        "pyr_p": 0.8318114876747131,
+        "pyr_alpha": 29.538780212402344
+      },
+      "error": null
+    }
+  },
+  "batch": [
+    {
+      "path": ".stericx/commercial_readiness/executed_examples_final/synthetic_a.xyz",
+      "error": null
+    },
+    {
+      "path": ".stericx/commercial_readiness/executed_examples_final/missing.xyz",
+      "error": "No such file or directory (os error 2)"
+    },
+    {
+      "path": ".stericx/commercial_readiness/executed_examples_final/synthetic_b.xyz",
+      "error": null
+    }
+  ],
+  "metal": {
+    "axes": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    ],
+    "certified": null,
+    "config": {
+      "center_distance": 2.2799999713897705,
+      "density": 0.009999999776482582,
+      "include_hydrogens": false,
+      "radii_scale": 1.1699999570846558,
+      "sphere_radius": 3.5
+    },
+    "definition": {
+      "definition": {
+        "coordination_geometry": "hypothetical square planar",
+        "electronic_state_provenance": "synthetic declaration, no electronic calculation",
+        "formal_charge": 0,
+        "identity": "synthetic_square_planar_mapping",
+        "ligands": [
+          {
+            "atom_indices": [
+              1
+            ],
+            "donor_indices": [
+              1
+            ],
+            "identity": "synthetic_site_1",
+            "instance": "L1",
+            "role": "investigated"
+          },
+          {
+            "atom_indices": [
+              2
+            ],
+            "donor_indices": [
+              2
+            ],
+            "identity": "synthetic_site_2",
+            "instance": "L2",
+            "role": "investigated"
+          },
+          {
+            "atom_indices": [
+              3
+            ],
+            "donor_indices": [
+              3
+            ],
+            "identity": "synthetic_site_3",
+            "instance": "L3",
+            "role": "ancillary"
+          },
+          {
+            "atom_indices": [
+              4
+            ],
+            "donor_indices": [
+              4
+            ],
+            "identity": "synthetic_site_4",
+            "instance": "L4",
+            "role": "ancillary"
+          }
+        ],
+        "metal_element": "Pd",
+        "metal_index": 0,
+        "multiplicity": 1,
+        "origin": "hypothetical",
+        "oxidation_state": 2,
+        "provenance": "Original synthetic geometric assembly; not a chemically validated structure"
+      },
+      "frame": {
+        "donor_index": 1,
+        "plane_index": 3
+      },
+      "kind": "metal_complex",
+      "selection": {
+        "kind": "all_non_metal"
+      }
+    },
+    "electronic_provenance": null,
+    "electronic_result": null,
+    "features": {
+      "coordination.angle.1-2": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 180.0
+      },
+      "coordination.angle.1-3": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 90.0
+      },
+      "coordination.angle.1-4": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 90.0
+      },
+      "coordination.angle.2-3": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 90.0
+      },
+      "coordination.angle.2-4": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 90.0
+      },
+      "coordination.angle.3-4": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "degree",
+        "value": 180.0
+      },
+      "coordination.distance.atom1": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "angstrom",
+        "value": 2.0
+      },
+      "coordination.distance.atom2": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "angstrom",
+        "value": 2.0
+      },
+      "coordination.distance.atom3": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "angstrom",
+        "value": 2.0
+      },
+      "coordination.distance.atom4": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "angstrom",
+        "value": 2.0
+      },
+      "coordination.linear_deviation": {
+        "numerical_error_bound": null,
+        "source": "sorted angle template residual; not a structure classifier",
+        "unit": "degree",
+        "value": null
+      },
+      "coordination.number": {
+        "numerical_error_bound": null,
+        "source": "explicit donor mapping",
+        "unit": "count",
+        "value": 4.0
+      },
+      "coordination.square_planar_rms": {
+        "numerical_error_bound": null,
+        "source": "sorted angle template residual; not a structure classifier",
+        "unit": "degree",
+        "value": 0.0
+      },
+      "coordination.tetrahedral_rms": {
+        "numerical_error_bound": null,
+        "source": "sorted angle template residual; not a structure classifier",
+        "unit": "degree",
+        "value": 43.71332971677603
+      },
+      "steric.B1": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 1.7999999523162842
+      },
+      "steric.B5": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 3.75
+      },
+      "steric.L": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 3.799999952316284
+      },
+      "steric.grid_vbur": {
+        "numerical_error_bound": null,
+        "source": "one explicit frame; finite grid without certified uncertainty",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant0.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant0.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant1.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant1.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant2.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant2.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant3.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant3.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant4.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant4.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant5.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant5.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant6.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant6.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.octant7.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.octant7.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.quadrant0.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.quadrant0.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.quadrant1.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.quadrant1.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.quadrant2.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.quadrant2.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      },
+      "steric.quadrant3.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 35.41017977549886
+      },
+      "steric.quadrant3.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 64.58982022450114
+      }
+    },
+    "geometry_provenance": "Original synthetic geometric assembly; not a chemically validated structure",
+    "geometry_sha256": "15a4437b733e78c2a69a62193e3f0370790318fda18d153040ad4c2814e0ad1b",
+    "identity": "synthetic_square_planar_mapping",
+    "radius_profile": null,
+    "schema_version": 1,
+    "selected_atom_indices": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "warnings": [
+      "electronic calculation absent: no electronic values imputed"
+    ]
+  },
+  "ensemble": {
+    "descriptors": {
+      "conformers": [
+        {
+          "buried_volume": {
+            "status": "success",
+            "value": {
+              "center": [
+                0.0,
+                0.0,
+                2.2799999713897705
+              ],
+              "orientations": [
+                {
+                  "axes": [
+                    [
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      -0.0,
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      -0.0,
+                      -0.0,
+                      1.0
+                    ]
+                  ],
+                  "buried_volume": 43.24345397949219,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.24345397949219,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ],
+                  "plane_atom_index": 1,
+                  "quadrants": [
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ]
+                },
+                {
+                  "axes": [
+                    [
+                      -0.5,
+                      0.8660253882408142,
+                      0.0
+                    ],
+                    [
+                      -0.8660253882408142,
+                      -0.5,
+                      -0.0
+                    ],
+                    [
+                      -0.0,
+                      -0.0,
+                      1.0
+                    ]
+                  ],
+                  "buried_volume": 43.24345397949219,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.24345397949219,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ],
+                  "plane_atom_index": 2,
+                  "quadrants": [
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ]
+                },
+                {
+                  "axes": [
+                    [
+                      -0.5,
+                      -0.8660253882408142,
+                      0.0
+                    ],
+                    [
+                      0.8660253882408142,
+                      -0.5,
+                      0.0
+                    ],
+                    [
+                      -0.0,
+                      -0.0,
+                      1.0
+                    ]
+                  ],
+                  "buried_volume": 43.24345397949219,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.24345397949219,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ],
+                  "plane_atom_index": 3,
+                  "quadrants": [
+                    10.373766899108887,
+                    11.247960090637207,
+                    11.247960090637207,
+                    10.373766899108887
+                  ]
+                }
+              ],
+              "summary": {
+                "buried_volume": 43.24345397949219,
+                "far_vbur": 0.0,
+                "max_delta_qvbur": 0.8741931915283203,
+                "near_vbur": 43.24345397949219,
+                "ovbur_max": 11.247960090637207,
+                "ovbur_min": 0.0,
+                "percent_buried_volume": 24.078399658203125,
+                "qvbur_max": 11.247960090637207,
+                "qvbur_min": 10.373766899108887
+              }
+            }
+          },
+          "energy": null,
+          "energy_error": null,
+          "geometry": {
+            "status": "success",
+            "value": {
+              "bonds": null,
+              "coordinates_angstrom": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.5,
+                  0.0,
+                  -0.6000000238418579
+                ],
+                [
+                  -0.75,
+                  1.299038052558899,
+                  -0.6000000238418579
+                ],
+                [
+                  -0.75,
+                  -1.299038052558899,
+                  -0.6000000238418579
+                ]
+              ],
+              "elements": [
+                "P",
+                "C",
+                "C",
+                "C"
+              ],
+              "radii_angstrom": [
+                1.7999999523162842,
+                1.7000000476837158,
+                1.7000000476837158,
+                1.7000000476837158
+              ]
+            }
+          },
+          "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+          "index": 0,
+          "properties": [],
+          "pyramidalization": {
+            "status": "success",
+            "value": {
+              "pyr_alpha": 29.538780212402344,
+              "pyr_p": 0.8318114876747131
+            }
+          },
+          "source": "memory.xyz",
+          "source_format": "xyz",
+          "source_geometry": "4\nOriginal synthetic geometric assembly; not a chemically validated structure\nP 0.00000000 0.00000000 0.00000000\nC 1.50000000 0.00000000 -0.60000000\nC -0.75000000 1.29903811 -0.60000000\nC -0.75000000 -1.29903811 -0.60000000\n",
+          "sterimol": {
+            "status": "success",
+            "value": {
+              "b1": 1.7000000476837158,
+              "b5": 3.244595766067505,
+              "l": 3.315549373626709
+            }
+          }
+        },
+        {
+          "buried_volume": {
+            "status": "success",
+            "value": {
+              "center": [
+                -0.016366347670555115,
+                0.0,
+                2.2799413204193115
+              ],
+              "orientations": [
+                {
+                  "axes": [
+                    [
+                      -0.5021262764930725,
+                      0.8647867441177368,
+                      -0.003604653524234891
+                    ],
+                    [
+                      -0.8647645711898804,
+                      -0.5021392703056335,
+                      -0.00620763236656785
+                    ],
+                    [
+                      -0.007178222294896841,
+                      -0.0,
+                      0.9999741911888123
+                    ]
+                  ],
+                  "buried_volume": 43.44160461425781,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.44160079956055,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.408734321594238,
+                    11.25961685180664,
+                    11.364519119262695,
+                    10.408734321594238
+                  ],
+                  "plane_atom_index": 2,
+                  "quadrants": [
+                    10.408734321594238,
+                    11.25961685180664,
+                    11.364519119262695,
+                    10.408734321594238
+                  ]
+                },
+                {
+                  "axes": [
+                    [
+                      -0.5021262764930725,
+                      -0.8647867441177368,
+                      -0.003604653524234891
+                    ],
+                    [
+                      0.8647645711898804,
+                      -0.5021392703056335,
+                      0.00620763236656785
+                    ],
+                    [
+                      -0.007178222294896841,
+                      -0.0,
+                      0.9999741911888123
+                    ]
+                  ],
+                  "buried_volume": 43.44160461425781,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.44160461425781,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.408734321594238,
+                    11.364519119262695,
+                    11.25961685180664,
+                    10.408734321594238
+                  ],
+                  "plane_atom_index": 3,
+                  "quadrants": [
+                    10.408734321594238,
+                    11.364519119262695,
+                    11.25961685180664,
+                    10.408734321594238
+                  ]
+                },
+                {
+                  "axes": [
+                    [
+                      0.999974250793457,
+                      0.0,
+                      0.007178024854511023
+                    ],
+                    [
+                      -0.0,
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      -0.007178222294896841,
+                      -0.0,
+                      0.9999741911888123
+                    ]
+                  ],
+                  "buried_volume": 43.42995071411133,
+                  "far_vbur": 0.0,
+                  "near_vbur": 43.42994689941406,
+                  "octants": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    10.44370174407959,
+                    11.271272659301758,
+                    11.271272659301758,
+                    10.44370174407959
+                  ],
+                  "plane_atom_index": 1,
+                  "quadrants": [
+                    10.44370174407959,
+                    11.271272659301758,
+                    11.271272659301758,
+                    10.44370174407959
+                  ]
+                }
+              ],
+              "summary": {
+                "buried_volume": 43.43771743774414,
+                "far_vbur": 0.0,
+                "max_delta_qvbur": 0.955784797668457,
+                "near_vbur": 43.43771743774414,
+                "ovbur_max": 11.364519119262695,
+                "ovbur_min": 0.0,
+                "percent_buried_volume": 24.186569213867188,
+                "qvbur_max": 11.364519119262695,
+                "qvbur_min": 10.408734321594238
+              }
+            }
+          },
+          "energy": null,
+          "energy_error": null,
+          "geometry": {
+            "status": "success",
+            "value": {
+              "bonds": null,
+              "coordinates_angstrom": [
+                [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.600000023841858,
+                  0.0,
+                  -0.6000000238418579
+                ],
+                [
+                  -0.75,
+                  1.299038052558899,
+                  -0.6000000238418579
+                ],
+                [
+                  -0.75,
+                  -1.299038052558899,
+                  -0.6000000238418579
+                ]
+              ],
+              "elements": [
+                "P",
+                "C",
+                "C",
+                "C"
+              ],
+              "radii_angstrom": [
+                1.7999999523162842,
+                1.7000000476837158,
+                1.7000000476837158,
+                1.7000000476837158
+              ]
+            }
+          },
+          "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+          "index": 1,
+          "properties": [],
+          "pyramidalization": {
+            "status": "success",
+            "value": {
+              "pyr_alpha": 30.547550201416016,
+              "pyr_p": 0.8213704824447632
+            }
+          },
+          "source": "memory.xyz",
+          "source_format": "xyz",
+          "source_geometry": "4\nOriginal synthetic geometric assembly; not a chemically validated structure\nP 0.00000000 0.00000000 0.00000000\nC 1.60000000 0.00000000 -0.60000000\nC -0.75000000 1.29903811 -0.60000000\nC -0.75000000 -1.29903811 -0.60000000\n",
+          "sterimol": {
+            "status": "success",
+            "value": {
+              "b1": 1.7000000476837158,
+              "b5": 3.2389464378356934,
+              "l": 3.4088008403778076
+            }
+          }
+        }
+      ],
+      "options": {
+        "angular_samples": null,
+        "axis": "bond",
+        "center": null,
+        "donor_element": "P",
+        "donor_index": 0,
+        "l_correction": null,
+        "reference_index": 1,
+        "volume": {
+          "center_distance": 2.2799999713897705,
+          "density": 0.009999999776482582,
+          "include_hydrogens": false,
+          "radii_scale": 1.1699999570846558,
+          "sphere_radius": 3.5
+        }
+      }
+    },
+    "sensitivity": null,
+    "sensitivity_csv": null,
+    "statistics": {
+      "status": "success",
+      "value": {
+        "descriptor_options": {
+          "angular_samples": null,
+          "axis": "bond",
+          "center": null,
+          "donor_element": "P",
+          "donor_index": 0,
+          "l_correction": null,
+          "reference_index": 1,
+          "volume": {
+            "center_distance": 2.2799999713897705,
+            "density": 0.009999999776482582,
+            "include_hydrogens": false,
+            "radii_scale": 1.1699999570846558,
+            "sphere_radius": 3.5
+          }
+        },
+        "descriptors": {
+          "buried_volume": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 43.43771743774414,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 43.340585708618164,
+            "median": 43.340585708618164,
+            "minimum": 43.24345397949219,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.09713172912597656,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 43.38915157318115
+          },
+          "far_vbur": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 0.0,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.0,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 0.0
+          },
+          "max_delta_qvbur": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 0.955784797668457,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 0.9149889945983887,
+            "median": 0.9149889945983887,
+            "minimum": 0.8741931915283203,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.04079580307006836,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 0.9353868961334229
+          },
+          "near_vbur": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 43.43771743774414,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 43.340585708618164,
+            "median": 43.340585708618164,
+            "minimum": 43.24345397949219,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.09713172912597656,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 43.38915157318115
+          },
+          "ovbur_max": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 11.364519119262695,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 11.306239604949951,
+            "median": 11.306239604949951,
+            "minimum": 11.247960090637207,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.05827951431274414,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 11.335379362106323
+          },
+          "ovbur_min": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 0.0,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 0.0,
+            "median": 0.0,
+            "minimum": 0.0,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.0,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 0.0
+          },
+          "percent_buried_volume": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 24.186569213867188,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 24.132484436035156,
+            "median": 24.132484436035156,
+            "minimum": 24.078399658203125,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.05408477783203125,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "percent",
+            "weighted_mean": 24.159526824951172
+          },
+          "pyr_alpha": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 30.547550201416016,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 30.04316520690918,
+            "median": 30.04316520690918,
+            "minimum": 29.538780212402344,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.5043849945068359,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "degree",
+            "weighted_mean": 30.295357704162598
+          },
+          "pyr_p": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 0.8318114876747131,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 0.8265909850597382,
+            "median": 0.8265909850597382,
+            "minimum": 0.8213704824447632,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.005220502614974976,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "dimensionless",
+            "weighted_mean": 0.8239807337522507
+          },
+          "qvbur_max": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 11.364519119262695,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 11.306239604949951,
+            "median": 11.306239604949951,
+            "minimum": 11.247960090637207,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.05827951431274414,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 11.335379362106323
+          },
+          "qvbur_min": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 10.408734321594238,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 10.391250610351562,
+            "median": 10.391250610351562,
+            "minimum": 10.373766899108887,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.01748371124267578,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom^3",
+            "weighted_mean": 10.3999924659729
+          },
+          "sterimol_b1": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 1.7000000476837158,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 1.7000000476837158,
+            "median": 1.7000000476837158,
+            "minimum": 1.7000000476837158,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              },
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.0,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom",
+            "weighted_mean": 1.7000000476837158
+          },
+          "sterimol_b5": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 3.244595766067505,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 3.241771101951599,
+            "median": 3.241771101951599,
+            "minimum": 3.2389464378356934,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.0028246641159057617,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom",
+            "weighted_mean": 3.2403587698936462
+          },
+          "sterimol_l": {
+            "boltzmann_mean": null,
+            "complete": true,
+            "maximum": 3.4088008403778076,
+            "maximum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 1,
+                "source": "memory.xyz"
+              }
+            ],
+            "mean": 3.3621751070022583,
+            "median": 3.3621751070022583,
+            "minimum": 3.315549373626709,
+            "minimum_conformers": [
+              {
+                "identifier": "Original synthetic geometric assembly; not a chemically validated structure",
+                "index": 0,
+                "source": "memory.xyz"
+              }
+            ],
+            "missing_conformers": [],
+            "retained_population_mass": 1.0,
+            "standard_deviation": 0.046625733375549316,
+            "successful_count": 2,
+            "total_count": 2,
+            "unavailable_reason": null,
+            "unit": "angstrom",
+            "weighted_mean": 3.385487973690033
+          }
+        },
+        "options": {
+          "missing": "require_complete"
+        },
+        "population": {
+          "origin": {
+            "kind": "supplied",
+            "provenance": "demonstration weights, not physical conformer populations"
+          },
+          "weights": [
+            0.25,
+            0.75
+          ]
+        },
+        "regional_unavailable_reason": "regional statistics require complete matching element order and explicit adjacency; raw per-conformer regions remain available",
+        "regions": {},
+        "structural_correspondence": "element_order_checked_where_available_topology_unverified"
+      }
+    }
+  },
+  "electronic": {
+    "axes": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      [
+        -5.534644031968128e-08,
+        -0.0,
+        1.0
+      ]
+    ],
+    "certified": null,
+    "config": {
+      "center_distance": 2.2799999713897705,
+      "density": 0.009999999776482582,
+      "include_hydrogens": false,
+      "radii_scale": 1.1699999570846558,
+      "sphere_radius": 3.5
+    },
+    "definition": {
+      "donor_index": 0,
+      "kind": "free_ligand",
+      "neighbors": [
+        1,
+        2,
+        3
+      ],
+      "plane_index": 1
+    },
+    "electronic_provenance": {
+      "basis": "sto-3g",
+      "dispersion": "none",
+      "ecp": "none",
+      "formal_charge": 0,
+      "geometry_sha256": "04755747ca71b986b745e651df030ed870d6beb1d1a7f3fb49338f13f4660c63",
+      "method": "PBE",
+      "molecular_identity": "synthetic_ph3_demonstration",
+      "multiplicity": 1,
+      "program": "PySCF",
+      "solvent": "gas",
+      "source": ".stericx/commercial_readiness/electronic_example/pyscf/pyscf.log",
+      "version": "2.15.1"
+    },
+    "electronic_result": {
+      "atom_labels": [
+        "a0",
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "atomic_numbers": [
+        15,
+        1,
+        1,
+        1
+      ],
+      "bond_orders": null,
+      "charges": [
+        {
+          "scheme": "mulliken",
+          "values_e": [
+            0.1743827147936141,
+            -0.05812759333207618,
+            -0.05812756073078451,
+            -0.05812756073076031
+          ]
+        }
+      ],
+      "converged": true,
+      "dipole": {
+        "convention": "total nuclear-minus-electronic in source Cartesian axes",
+        "origin_angstrom": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "unit": "atomic_unit",
+        "vector": [
+          -5.580084385670148e-07,
+          -7.283063041541027e-14,
+          -0.5194549646795714
+        ]
+      },
+      "electrostatic_potential": null,
+      "energy_unit": "hartree",
+      "orbital_energy_unit": "hartree",
+      "orbital_representation": "restricted_closed_shell",
+      "orbitals": [
+        {
+          "channel": "spatial",
+          "energies": [
+            -75.31420843854049,
+            -6.003040624230267,
+            -4.191963363899277,
+            -4.191963348099128,
+            -4.1724261285047,
+            -0.5253921740563152,
+            -0.300886876397749,
+            -0.3008868326112498,
+            -0.06389198827658044,
+            0.2485473803812993,
+            0.28978088669703406,
+            0.2897809302146551
+          ],
+          "occupations": [
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "polarizability": null,
+      "provenance": {
+        "basis": "sto-3g",
+        "dispersion": "none",
+        "ecp": "none",
+        "formal_charge": 0,
+        "geometry_sha256": "04755747ca71b986b745e651df030ed870d6beb1d1a7f3fb49338f13f4660c63",
+        "method": "PBE",
+        "molecular_identity": "synthetic_ph3_demonstration",
+        "multiplicity": 1,
+        "program": "PySCF",
+        "solvent": "gas",
+        "source": ".stericx/commercial_readiness/electronic_example/pyscf/pyscf.log",
+        "version": "2.15.1"
+      },
+      "reported_gap_ev": null,
+      "represented_electrons": 18,
+      "schema_version": 1,
+      "spin_squared": null,
+      "total_energy": -339.05156870806815
+    },
+    "features": {
+      "electronic.charge.mulliken.atom0": {
+        "numerical_error_bound": null,
+        "source": "source atom order; not a fixed-size predictive panel",
+        "unit": "e",
+        "value": 0.1743827147936141
+      },
+      "electronic.charge.mulliken.atom1": {
+        "numerical_error_bound": null,
+        "source": "source atom order; not a fixed-size predictive panel",
+        "unit": "e",
+        "value": -0.05812759333207618
+      },
+      "electronic.charge.mulliken.atom2": {
+        "numerical_error_bound": null,
+        "source": "source atom order; not a fixed-size predictive panel",
+        "unit": "e",
+        "value": -0.05812756073078451
+      },
+      "electronic.charge.mulliken.atom3": {
+        "numerical_error_bound": null,
+        "source": "source atom order; not a fixed-size predictive panel",
+        "unit": "e",
+        "value": -0.05812756073076031
+      },
+      "electronic.dipole": {
+        "numerical_error_bound": null,
+        "source": "total external dipole in declared coordinate origin",
+        "unit": "debye",
+        "value": 1.320322823564215
+      },
+      "electronic.donor_charge.mulliken": {
+        "numerical_error_bound": null,
+        "source": "mapped donor; scheme-specific external population analysis",
+        "unit": "e",
+        "value": 0.1743827147936141
+      },
+      "electronic.esp.max": {
+        "numerical_error_bound": null,
+        "source": "external ESP; sampling definition retained in electronic input",
+        "unit": "hartree/e",
+        "value": null
+      },
+      "electronic.esp.mean": {
+        "numerical_error_bound": null,
+        "source": "external ESP; sampling definition retained in electronic input",
+        "unit": "hartree/e",
+        "value": null
+      },
+      "electronic.esp.min": {
+        "numerical_error_bound": null,
+        "source": "external ESP; sampling definition retained in electronic input",
+        "unit": "hartree/e",
+        "value": null
+      },
+      "electronic.polarizability_anisotropy": {
+        "numerical_error_bound": null,
+        "source": "external response tensor",
+        "unit": "angstrom^3",
+        "value": null
+      },
+      "electronic.polarizability_isotropic": {
+        "numerical_error_bound": null,
+        "source": "external response tensor",
+        "unit": "angstrom^3",
+        "value": null
+      },
+      "electronic.spatial.HOMO": {
+        "numerical_error_bound": null,
+        "source": "occupation-resolved external orbitals; gap is not an excitation energy",
+        "unit": "eV",
+        "value": -1.7385895710177202
+      },
+      "electronic.spatial.LUMO": {
+        "numerical_error_bound": null,
+        "source": "occupation-resolved external orbitals; gap is not an excitation energy",
+        "unit": "eV",
+        "value": 6.7633187679822955
+      },
+      "electronic.spatial.SOMO": {
+        "numerical_error_bound": null,
+        "source": "occupation-resolved external orbitals; gap is not an excitation energy",
+        "unit": "eV",
+        "value": null
+      },
+      "electronic.spatial.gap": {
+        "numerical_error_bound": null,
+        "source": "occupation-resolved external orbitals; gap is not an excitation energy",
+        "unit": "eV",
+        "value": 8.501908339000016
+      },
+      "steric.B1": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 1.850000023841858
+      },
+      "steric.B5": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 2.5
+      },
+      "steric.L": {
+        "numerical_error_bound": null,
+        "source": "raw Sterimol; no +0.40 offset; unscaled radii; H included",
+        "unit": "angstrom",
+        "value": 4.079999923706055
+      },
+      "steric.grid_vbur": {
+        "numerical_error_bound": null,
+        "source": "one explicit frame; finite grid without certified uncertainty",
+        "unit": "percent",
+        "value": 17.782969540768306
+      },
+      "steric.octant0.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 100.0
+      },
+      "steric.octant0.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 0.0
+      },
+      "steric.octant1.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 100.0
+      },
+      "steric.octant1.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 0.0
+      },
+      "steric.octant2.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 100.0
+      },
+      "steric.octant2.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 0.0
+      },
+      "steric.octant3.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 100.0
+      },
+      "steric.octant3.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 0.0
+      },
+      "steric.octant4.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 64.43406091846339
+      },
+      "steric.octant4.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 35.56593908153661
+      },
+      "steric.octant5.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 64.43406091846339
+      },
+      "steric.octant5.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 35.56593908153661
+      },
+      "steric.octant6.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 64.43406091846339
+      },
+      "steric.octant6.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 35.56593908153661
+      },
+      "steric.octant7.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 64.43406091846339
+      },
+      "steric.octant7.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 35.56593908153661
+      },
+      "steric.quadrant0.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 82.2170304592317
+      },
+      "steric.quadrant0.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 17.782969540768306
+      },
+      "steric.quadrant1.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 82.2170304592317
+      },
+      "steric.quadrant1.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 17.782969540768306
+      },
+      "steric.quadrant2.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 82.2170304592317
+      },
+      "steric.quadrant2.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 17.782969540768306
+      },
+      "steric.quadrant3.accessibility": {
+        "numerical_error_bound": null,
+        "source": "100 minus occupied regional percentage",
+        "unit": "percent",
+        "value": 82.2170304592317
+      },
+      "steric.quadrant3.vbur": {
+        "numerical_error_bound": null,
+        "source": "own-region normalization; explicit axes",
+        "unit": "percent",
+        "value": 17.782969540768306
+      }
+    },
+    "geometry_provenance": "original idealized PH3 fixture; see data/PROVENANCE.json",
+    "geometry_sha256": "04755747ca71b986b745e651df030ed870d6beb1d1a7f3fb49338f13f4660c63",
+    "identity": "synthetic_ph3_demonstration",
+    "radius_profile": null,
+    "schema_version": 1,
+    "selected_atom_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "warnings": []
+  },
+  "feature_matrix": {
+    "columns": [
+      "steric.L",
+      "steric.B1",
+      "steric.B5",
+      "steric.grid_vbur"
+    ],
+    "units": [
+      "angstrom",
+      "angstrom",
+      "angstrom",
+      "percent"
+    ],
+    "values": [
+      [
+        4.579999923706055,
+        2.450000047683716,
+        3.200000047683716,
+        24.078400433363523
+      ],
+      [
+        4.591469764709473,
+        2.454287528991699,
+        3.295651912689209,
+        24.182243735468948
+      ]
+    ]
+  }
+}

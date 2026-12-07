@@ -23,12 +23,35 @@ def run(argv, **kwargs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("variant", choices=["production", "research"])
+    parser.add_argument(
+        "--run-name", help="Fresh wheel/environment/report directory name"
+    )
     args = parser.parse_args()
-    wheels = list((LOCAL / "wheels" / args.variant).glob("*.whl"))
+    name = args.run_name or args.variant
+    if Path(name).name != name or name in {"", ".", ".."}:
+        parser.error("run-name must be a simple directory name")
+    wheels = list((LOCAL / "wheels" / name).glob("*.whl"))
     if len(wheels) != 1:
         raise ValueError("Expected exactly one freshly built wheel for this variant")
     wheel = wheels[0]
-    env = LOCAL / "envs" / args.variant
+    with zipfile.ZipFile(wheel) as archive:
+        members = archive.namelist()
+        assert not any(
+            "__pycache__" in p or p.endswith((".pyc", ".pyo")) for p in members
+        )
+        assert not any(p.startswith(("tests/", "docs/", "studies/")) for p in members)
+        for filename in ["LICENSE-MIT", "LICENSE-APACHE", "THIRD_PARTY_NOTICES.txt"]:
+            selected = [p for p in members if p.endswith("/licenses/" + filename)]
+            assert len(selected) == 1, (filename, selected)
+            assert (
+                archive.read(selected[0]) == (ROOT / "python" / filename).read_bytes()
+            )
+        for filename in ["LICENSE-MIT", "LICENSE-APACHE"]:
+            assert (ROOT / "python" / filename).read_bytes() == (
+                ROOT / filename
+            ).read_bytes()
+        assert any(p.endswith(".cyclonedx.json") for p in members)
+    env = LOCAL / "envs" / name
     if env.exists():
         raise FileExistsError(env)
     run(["uv", "venv", "--offline", "--python", sys.executable, str(env)])
@@ -102,11 +125,7 @@ assert hasattr(stericx._native, "assess_feature_domain") == RESEARCH
         no_optional_dependency_smoke=True,
         python_tests_passed=True,
     )
-    path = (
-        ROOT
-        / "docs/commercial_readiness/results"
-        / f"{args.variant}_wheel_validation.json"
-    )
+    path = ROOT / "docs/commercial_readiness/results" / f"{name}_wheel_validation.json"
     with path.open("x") as stream:
         json.dump(report, stream, indent=2)
         stream.write("\n")

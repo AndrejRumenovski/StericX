@@ -64,5 +64,26 @@
   security/licensing, clean packaging, specification and final report remain
   required campaign work; this is not a readiness declaration.
 
+## 2026-12-07 — Historical replay and wheel contents
+
+- Fresh `historical_build_v2` and `historical_observations_v2` reproduce all
+  128,021 responses across thirteen lanes exactly; `results/historical_exact.json`
+  retains every lane hash and zero differences. Oracle helpers/fixtures unchanged.
+- Actual Rust 1.85 production CLI passes 172 tests (`consolidation_msrv.json`).
+- Removed bytecode caches from wheel packaging and included unchanged StericX
+  license texts, cached dependency notices and the generated CycloneDX SBOM.
+  `collect_licenses.py` inventories 51 unique external packages without changing
+  license terms or inferring redistribution clearance. Root crate includes notices.
+- Clean wheel validation checks contents and fresh offline installs. Earlier
+  diagnostic wheels are retained, not overwritten or distributed.
+- Next implementation audit: `src/output.rs` still writes through predictable
+  `.tmp` siblings, which can follow an existing symlink or collide across writers.
+  Reproduce with synthetic local files before correcting; preserve output bytes.
+- Remaining major phases: authoritative science/API specifications, discrepancy
+  register, independent numerical/property validation, electronic-panel ablation,
+  industrial evaluation/benchmarks, practical security/supply-chain and licensing
+  audits, clean source/distribution reproduction, claims/value/use-case reports,
+  final broad regression and candid final readiness assessment.
+
 Completion is assessed in `FINAL_REPORT.md` after implementation and verification;
 this log is not a declaration of readiness.

@@ -84,6 +84,11 @@ before exporting its summary so a collision cannot lose provenance.
 
 CI configuration now exercises production library/CLI selections alongside the
 complete legacy suite. These are local validation results; the changed CI has
-not been pushed or remotely executed. Full historical-output replay, final MSRV,
-platform, security, licensing and production-package checks belong to the
-remaining campaign and are not implied by this consolidation result.
+not been pushed or remotely executed. Subsequent fresh replay preserves all
+128,021 historical outputs across thirteen lanes with zero differences
+([receipt](results/historical_exact.json)); the production CLI also passes all
+172 tests on actual Rust 1.85 (`consolidation_msrv.json`). The first minimal-source
+replay build required explicit Cargo target paths; its failed receipt is retained.
+Final platform, security, ownership/licensing and evaluation-package checks remain
+campaign work. Initial wheel-content issues were corrected and verified in the
+separate [packaging change](PACKAGING.md).

@@ -125,3 +125,21 @@ this log is not a declaration of readiness.
   C–N dataset: 50,688 unique IDs, source LFS hash matches. This is a file/identity
   feasibility audit, not a chemical mapping or external prediction validation.
   Source terms retained; dataset excluded from candidate distributions.
+
+## 2026-12-07 — Scientific specification and numerical assurance
+
+- Added authoritative production definitions, radius/unit/center/frame/selection
+  conventions and certificate assumptions in SCIENTIFIC_SPECIFICATION. Registered
+  nineteen reference discrepancy families with evidence, classifications and
+  migration/scope restrictions; no scientifically unjustified kernel change.
+- Added a reproducible rational-cap/Machin-pi oracle: 256 cases across three
+  certified methods (768 enclosures), seven extreme scales and seeded cases.
+  Added deterministic rigid-motion/permutation/duplicate/sampling/regional tests.
+  All pass; regeneration is byte-identical, strict targeted Clippy passes.
+- Freshly built source observers rerun 1,248 regional and 936 profile analytical
+  integrals with no invalid enclosure; all 72 selected scientific integration
+  tests pass. Fresh eighteen-original-target replay succeeds without changes.
+- Investigated the four 1e-8 regional failures up to 1,048,576 cells. All remain
+  valid but budget-limited; separate 0.05/0.01 requests succeed, 0.001 at 262,144
+  cells does not. Preserved all bounds, work, timing and false status. No target
+  relaxation or convenience special case was used to claim original success.

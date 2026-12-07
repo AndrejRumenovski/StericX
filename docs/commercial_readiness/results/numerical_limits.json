@@ -1,0 +1,138 @@
+{
+  "source_commit": "65a6453aeb40b49dd9d67e048b37b4b8811b406b",
+  "historical_geometric_requests": 18,
+  "historical_geometric_targets_met": 18,
+  "original_regional_ids": [
+    "budget_4",
+    "budget_32",
+    "budget_1024",
+    "budget_16384"
+  ],
+  "regional": [
+    {
+      "id": "budget_4",
+      "tolerance": 1e-08,
+      "budget": 4,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 4,
+      "total_error": 16.755160819145583,
+      "largest_octant_error": 2.0943951023931984,
+      "elapsed_seconds": 7.735e-06
+    },
+    {
+      "id": "budget_32",
+      "tolerance": 1e-08,
+      "budget": 32,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 32,
+      "total_error": 5.017750548504059,
+      "largest_octant_error": 0.7165065095778012,
+      "elapsed_seconds": 3.718e-05
+    },
+    {
+      "id": "budget_1024",
+      "tolerance": 1e-08,
+      "budget": 1024,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 1024,
+      "total_error": 0.5087867270120396,
+      "largest_octant_error": 0.06545311553965616,
+      "elapsed_seconds": 0.000694987
+    },
+    {
+      "id": "budget_16384",
+      "tolerance": 1e-08,
+      "budget": 16384,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 16384,
+      "total_error": 0.04074909496969159,
+      "largest_octant_error": 0.005514136101117506,
+      "elapsed_seconds": 0.013306814
+    },
+    {
+      "id": "expanded_65536",
+      "tolerance": 1e-08,
+      "budget": 65536,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 65536,
+      "total_error": 0.008211368775203454,
+      "largest_octant_error": 0.0011689942419413901,
+      "elapsed_seconds": 0.057538695
+    },
+    {
+      "id": "expanded_262144",
+      "tolerance": 1e-08,
+      "budget": 262144,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 262144,
+      "total_error": 0.0014320274318064818,
+      "largest_octant_error": 0.00020101575483233436,
+      "elapsed_seconds": 0.258544138
+    },
+    {
+      "id": "expanded_1048576",
+      "tolerance": 1e-08,
+      "budget": 1048576,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 1048576,
+      "total_error": 0.0002734826088071074,
+      "largest_octant_error": 3.8176418725499595e-05,
+      "elapsed_seconds": 1.197417886
+    },
+    {
+      "id": "practical_0.05",
+      "tolerance": 0.05,
+      "budget": 262144,
+      "target_met": true,
+      "status": "tolerance_achieved",
+      "cells": 13864,
+      "total_error": 0.049995658735237036,
+      "largest_octant_error": 0.006513662479676108,
+      "elapsed_seconds": 0.010354011
+    },
+    {
+      "id": "practical_0.01",
+      "tolerance": 0.01,
+      "budget": 262144,
+      "target_met": true,
+      "status": "tolerance_achieved",
+      "cells": 54974,
+      "total_error": 0.00999983933036841,
+      "largest_octant_error": 0.0013988346683115882,
+      "elapsed_seconds": 0.04641708
+    },
+    {
+      "id": "practical_0.001",
+      "tolerance": 0.001,
+      "budget": 262144,
+      "target_met": false,
+      "status": "cell_budget_exhausted",
+      "cells": 262144,
+      "total_error": 0.0014320274318064818,
+      "largest_octant_error": 0.00020101575483233436,
+      "elapsed_seconds": 0.24883584
+    }
+  ],
+  "failures": [],
+  "hashes": {
+    "docs/commercial_readiness/recheck_numerical_limits.py": "afe9ed312b9b72dd24ad67a7c64707d800c502cb788e8734cb69c5d97d96c94c",
+    "docs/experimental_validation/geometric_subnormal_validation.json": "e9b45295218ecffd0313115cab58201e61398a17c3c5a5447f6a9cf397f1244b",
+    ".stericx/experimental_validation/regional_independent_v1/requests.json": "fed01f209f7d13e45ec3b0c6186a816a9d236ff2fefd4ea9f17fa991049e56ce",
+    ".stericx/commercial_readiness/numerical_observer/release/regions": "79572fe1bab7b12fffe11b42eeda35ee49dc5901bb845df83539e411b33b89d8",
+    ".stericx/commercial_readiness/numerical_observer/release/geometric": "4c821fbc7e3463d5dd9d5cd432eda5713bd93ee7d18ddb27e505958290776042",
+    "tests/numerical_assurance.rs": "9de65a49e575fcec3bfad7ab62c4e5ce475055ccb8c9eb95f347da445815641f",
+    "tests/fixtures/commercial_sphere_oracle.json": "2e904d2cb11f738171ac656ecd12a72513346c56feaa2817e770f7f083f53141",
+    ".stericx/commercial_readiness/numerical_limits/historical_geometric_observed.jsonl": "94edd8e82beeef90d75881cc485bdaf100fd72a25ccd16fe69b585f2dddc54ed",
+    ".stericx/commercial_readiness/numerical_limits/historical_geometric_requests.json": "a5da9ec213d5ee82069c8dc306a863b5f397dca684119c8359952f45d043c29c",
+    ".stericx/commercial_readiness/numerical_limits/regional_limits_observed.jsonl": "2e5469e60b4acd76a3aeda4d3e8e6ef9d978c87d7987e61dfc3c12ca5d008006",
+    ".stericx/commercial_readiness/numerical_limits/regional_limits_requests.json": "4ee6e6d2d31013ef14763e4ac16375387c052335ad6d63cd286eade9008640cb"
+  },
+  "scope": "Unchanged historical requests plus separately labeled work/tolerance sensitivities; ordinary-host timing, no performance claim."
+}

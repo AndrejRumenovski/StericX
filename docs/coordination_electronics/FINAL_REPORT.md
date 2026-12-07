@@ -1,10 +1,12 @@
 # StericX coordination, electronics and predictive chemistry
 
-Campaign date: 30 November 2026. Original engine: `16066f69999bbafdf56ec53f7de2f134b4bdfb4b`.
+Scientific campaign: 30 November 2026; controlled timing and final closure: 7 December 2026.
+Original engine: `16066f69999bbafdf56ec53f7de2f134b4bdfb4b`.
 
-**Status:** Implementation, scientific evaluation, regression and ordinary-load
-diagnostics are complete. Fresh controlled timing remains pending the requested
-quiet-window confirmation and a passing host gate.
+**Status:** Complete within the documented feasible scope, including implementation,
+scientific evaluation, regression and fresh controlled timing. Independent external
+predictive transfer remains unestablished; completion does not imply every
+hypothesis was supported. [Requirement audit](COMPLETION_AUDIT.md).
 
 StericX now supports explicit metal-centered geometry, validated external
 electronic results, integrated features, compatible conformer ensembles and
@@ -256,18 +258,40 @@ descriptor throughput measure different work. Python transport is material for
 small batches; increasing threads does not always improve performance. No
 validated geometric kernel was rewritten to chase a benchmark number.
 
-Fresh paired ordinary-load diagnostics include 504 executions. The six-thread
+The preserved November ordinary-load diagnostics include 504 executions. The six-thread
 legacy workload measures 32,908.6 files/s; original/final timing intervals include
 no change. Electronic parsing measures 59,975/18,624 requests/s for free/metal
 fixtures, with no clear timing gain from the allocation optimization. Quiet
-pre/post gates fail, so these are not new controlled speed claims. **Controlled
-timing remains pending the explicitly requested quiet-window confirmation.**
+pre/post gates fail, so those measurements are not controlled speed claims.
 
 A completion-audit addendum adds 108 fresh common-grid comparisons against
 Morfeus and the DBSTEP occupancy-kernel workflow. All outputs match their
 admitted references; warmed diagnostic time ratios are about 99–108× on this
 specific twelve-conformer, three-radius task. Both quiet endpoints fail, so no
-controlled or default-workflow speed claim is made. [Full requirement audit](COMPLETION_AUDIT.md).
+controlled or default-workflow speed claim follows from those diagnostics.
+
+On 7 December, explicit user authorization enabled **612 additional controlled
+executions**: 504 native/original comparisons and 108 external comparisons. Both
+suites pass the unchanged pre/post host gates and all scientific output checks.
+The 10,000-calculation legacy workload measures **34,106.1 files/s on six threads**,
+versus 33,835.0 for the frozen original in the same run. Their original/final time
+ratio is 1.0080 with descriptive paired 95% interval [0.9803,1.0283]; no clear
+speed change is established. Historical 34,296.4 files/s remains a separate result.
+
+Warmed native electronic extraction reaches 62,196.7/19,175.3 requests/s and
+combined extraction 6,548.8/3,045.7 for free/metal fixtures. Parser intervals still
+include no change; the optimization's demonstrated benefit is reduced allocations.
+In the fixed twelve-conformer, three-radius comparison, warmed Morfeus/Rust
+time ratios are 101.77×/110.67× at one/six workers, and DBSTEP-kernel/Rust ratios
+are 95.30×/99.99×. These are matched workflow ratios, not a DBSTEP default-API,
+DFT-runtime or universal speed comparison. Full timings, dispersion, resource
+scopes and unfavorable control shifts are retained in the profiling report.
+
+The user authorized temporarily pausing Warp and unnecessary processes. A
+bounded watchdog paused only the Warp GUI and two Discord GUI processes;
+terminal command runners and system services continued. All three exact process
+identities were resumed and independently checked after timing. The initial
+I/O-readiness failure is retained; no gate or trial was removed to improve results.
 
 ## 7. Hypothesis assessment
 
@@ -286,10 +310,13 @@ controlled or default-workflow speed claim is made. [Full requirement audit](COM
 environments, commands, raw archives, restoration checks and the distinction
 between exact replay and numerical portability. Molecular XYZ/CIF sources,
 quantum inputs/outputs, model folds, raw predictions and failed experiments are
-retained. The portable bundle has 3,153 verified files; 85 archived feature
+retained. The original portable bundle has 3,153 verified files; 85 archived feature
 requests replay exactly, including the rejected response. Separate commits
-isolate accepted implementation and performance work.
-No release, package publication, GUI or unrelated user-file change is included.
+isolate accepted implementation and performance work. Additional immutable
+bundles preserve the external comparison and final controlled trials; all earlier
+archives were verified unchanged. The final source seal and archive manifests
+identify the exact contents. No release, package publication, GUI development
+or unrelated user-file change is included.
 
 The largest remaining limitations are chemical representation and independent
 data, not merely grid precision: unresolved source methods/stereochemistry,

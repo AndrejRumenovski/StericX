@@ -3,11 +3,13 @@
 This audit concerns the complete requested campaign. “Complete within feasible
 scope” means the requested investigation or implementation was performed and
 its limits are recorded; it does not mean a hypothesis was supported or a
-quantum method was proved accurate. **The goal is not complete while controlled
-timing remains pending.** Automatic continuation supplies no quiet-window approval.
+quantum method was proved accurate. **All feasible requirements are complete as
+of 7 December 2026.** The user explicitly authorized the final quiet window and
+temporary application pauses; no approval was inferred from automatic continuation.
 
 The audit starts from committed evidence at `bb4de44c`, the current production
-source hashes and actual process/test receipts. The original production baseline
+source hashes and actual process/test receipts, extended by the
+[final controlled audit](results/completion_audit_final_20261207.json). The original production baseline
 is `16066f69`. No release, publication, GUI or paid computation is part of this work.
 
 | Phase | Disposition | Authoritative evidence and scope |
@@ -31,21 +33,28 @@ is `16066f69`. No release, publication, GUI or paid computation is part of this 
 | 16 Hypotheses | Classified without favorable-result selection | [Final report](FINAL_REPORT.md): H1/H3 inconclusive, H2 supported only in the tested series, H4 unsupported, H5 retrospective flagging useful at stated coverage, H6 not evaluable; no predictive association relabeled mechanism |
 | 17 Profiling | Complete within available instrumentation | [Profiling](PROFILING_REPORT.md), allocation/Callgrind/preparation/Python/model/QC receipts: stages and timing scopes separated; hardware counters unavailable, modeled instructions explicitly distinguished |
 | 18 Optimization | One isolated change accepted | Commit `49dedd72`, exact eighty-row before/after comparison, allocation records and reprofile: WBO token vectors removed, 30/110 allocations saved per free/metal parse; no clear latency improvement claimed and no numerical kernel rewritten |
-| 19 Controlled/competitive timing | **Incomplete: quiet-window confirmation and host gate required** | [504-run diagnostic](results/benchmark_analysis.json) preserves every trial but fails quiet endpoints. The [fresh common-grid comparison](results/external_radius_comparison.json) adds twelve passing preflight and 108 passing diagnostic executions; both endpoints fail quiet gates. Neither diagnostics nor functional preflight establishes controlled timing |
+| 19 Controlled/competitive timing | Complete within measured scope | [504 controlled native executions](results/benchmark_controlled_20261207.json) and [108 controlled external executions](results/external_radius_controlled_20261207.json) pass all scientific checks and both unchanged quiet endpoints. All 612 earlier ordinary-load executions and twelve external preflights remain preserved. DBSTEP common-point occupancy workflow, startup scope, eight-pair uncertainty and unavailable hardware counters are explicit |
 | 20 Full engineering/scientific replay | Complete for applicable available checks | [128,021 exact records](results/historical_exact.json), [engineering receipts](results/engineering_validation.json): stable/MSRV 399 default and 403 all-feature tests, 74 Python tests, strict Clippy/rustfmt, cross-compiles, analytical/certified tests and zero Memcheck errors; external-reference discrepancies, possible TLS loss, unavailable Miri/ARM runtime remain explicit |
-| 21 Report/reproducibility | Delivered; timing section awaits phase 19 | [Final report](FINAL_REPORT.md), [reproduction](REPRODUCIBILITY.md), [archive inventory](results/archive_manifest.json): source/data hashes, 3,153 portable and 5,517 local diagnostic files, raw outcomes/predictions/calculations/failures, figures, commands and meaningful separate commits |
+| 21 Report/reproducibility | Complete | [Final report](FINAL_REPORT.md), [reproduction](REPRODUCIBILITY.md), [original archive inventory](results/archive_manifest.json) and [controlled supplement](results/controlled_archive_manifest_20261207.json): source/data hashes, raw outcomes/predictions/calculations/failures, every timing trial, restoration evidence, figures, commands and meaningful separate commits |
 
 ## Final success criteria
 
-Criteria 1–8 and 10–11 have direct evidence of the requested investigation,
-implementation, validation attempts and preservation. Criterion 9 has completed
-profiling and a validated allocation optimization; its controlled timing component
-is still incomplete. The ultimate scientific question has a bounded answer:
+All eleven criteria have direct evidence of the requested investigation,
+implementation, validation attempts, profiling, controlled timing and preservation.
+A fresh [7 December preservation check](results/preservation_final_20261207.json)
+re-hashed all 7,464 molecular inputs, thirteen historical lanes and 494 original
+protected files: inputs/history remain unchanged, and only the five documented
+additive production/binding edits differ from the original baseline.
+The ultimate scientific question has a bounded answer:
 electronic features carry useful predictive information in this selected series,
 but general superiority and independent external transfer were not demonstrated.
 
-The only pending user input is the quiet-window choice already requested after
-the scientific calculations finished. A response authorizing ordinary-load-only
-completion would explicitly change that remaining timing requirement; silence
-does not do so. The gate is at most 0.15 busy-core equivalents and 0.05 I/O-wait
-cores. No unrelated application will be stopped to manufacture a passing gate.
+The 7 December user instruction explicitly authorized proceeding and pausing
+Warp/unnecessary processes. Only three individually identified GUI processes
+were paused with a 900-second restoration watchdog; all were restored and verified
+after timing. The unchanged gate is at most 0.15 busy-core equivalents and 0.05
+I/O-wait cores. Both suites pass at both endpoints; the initial failed readiness
+sample is preserved. No remaining routine permission or timing requirement is open.
+Untouched external transfer, complete spin/conformer searches, vibrational minima
+and unsupported platform/instrumentation checks remain scientific limitations,
+not fabricated successes.

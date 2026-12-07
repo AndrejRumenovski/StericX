@@ -141,8 +141,8 @@ one warmup plus eight measured pairs). All legacy scientific fingerprints agree.
 No user-confirmed quiet window was available at measurement time. Pre/post host
 activity is 0.3476/0.3186 busy-core equivalents, both above the fixed 0.15 gate.
 These are **ordinary-load diagnostics**, not controlled speed records or a
-replacement for the historical Morfeus ratios. The requested controlled timing
-remains pending quiet-window confirmation and a passing host gate.
+replacement for the historical Morfeus ratios. Controlled timing was pending at that point; the 7 December completion below
+reports the separately authorized controlled run.
 
 Frozen-original versus final CLI, 10,000-calculation workload, whole-process scope:
 
@@ -245,6 +245,116 @@ ratios. They do not establish universal speed, default-API equivalence, or quiet
 performance. The full external comparison record is
 [external_radius_comparison.json](results/external_radius_comparison.json).
 `external_radius_benchmark.py --phase timing --quiet-window-confirmed --output
-<fresh-directory>` prepares the same fixed comparison for the pending quiet run;
+<fresh-directory>` reproduces the same fixed comparison for a new quiet run;
 it refuses a failed host gate. The combined native/external sequence takes about
 five to seven minutes based on these diagnostics.
+
+
+## Final controlled measurements: 7 December 2026
+
+Explicit user confirmation authorized proceeding and pausing Warp/unnecessary
+processes. The exact Warp GUI and two Discord GUI process identities were paused
+from 19:47:04 to 19:54:31 UTC under a detached 900-second watchdog; all were
+restored and independently verified at 19:54:36 UTC. The command runner, shells,
+Codex and system services continued. No process was killed. Source, binary and
+input bindings remained unchanged from the frozen controls.
+
+An initial readiness sample failed on 0.1828 I/O-wait cores and is preserved.
+After that activity settled, the native suite's pre/post busy-core equivalents
+were 0.00899/0.01199 with I/O wait 0.00300/0.00200. The external suite measured
+0.00899/0.00899 busy cores and 0.00300/0.00300 I/O wait. All four endpoints pass
+the original 0.15/0.05 thresholds. These are endpoint samples, not continuous
+proof that every instant was interruption-free. CPU affinities select distinct
+physical cores; the recorded governor was `powersave`, with no governor change.
+
+The native suite contains 504 executions: 448 measured trials and 56 warmups.
+The external suite contains 108: 96 measured trials and twelve warmups. Every
+trial passed its scientific checks, and none was removed. Previous diagnostic
+runs remain unchanged. The native control compares the original engine for the
+legacy workload and the isolated old WBO parser for new modes; it is not a
+comparison of the original engine with electronic capabilities it did not have.
+
+Frozen-original versus final CLI, 10,000 calculations, whole-process timing:
+
+| Threads | Original files/s | Final files/s | Original/final time ratio | Paired descriptive 95% interval | Final median ± MAD, ms |
+|---:|---:|---:|---:|---|---|
+| 1 | 6,644.0 | 6,652.7 | 1.0013 | [0.9966, 1.0055] | 1503.15 ± 3.28 |
+| 2 | 12,682.6 | 12,667.2 | 0.9988 | [0.9768, 1.0092] | 789.44 ± 7.22 |
+| 4 | 24,136.5 | 24,070.7 | 0.9973 | [0.9811, 1.0122] | 415.44 ± 4.62 |
+| 6 | 33,835.0 | 34,106.1 | 1.0080 | [0.9803, 1.0283] | 293.20 ± 1.40 |
+
+All four legacy intervals include 1.0; this fixed workload detects no clear
+speed change, and does not prove equality. The six-thread final median is
+34,106.1 files/s; historical 34,296.4 files/s is a separate contextual measurement.
+The 56-conformer final rates at 1/2/4/6 threads are 5,633.9/9,095.9/13,361.7/13,066.2
+files/s. Startup and small-workload variability limit scaling, and the six-thread
+56-conformer ratio interval is wide, [0.9104,1.2914].
+
+Final native workloads, one thread, inner timing per request:
+
+| Workload | Free requests/s | Metal requests/s | Free latency, µs | Metal latency, µs |
+|---|---:|---:|---:|---:|
+| XYZ parsing | 173,100.5 | 51,591.8 | 5.78 | 19.38 |
+| Electronic parsing/validation | 62,196.7 | 19,175.3 | 16.08 | 52.15 |
+| Geometry features | 8,618.6 | 5,041.5 | 116.03 | 198.35 |
+| Combined features | 6,548.8 | 3,045.7 | 152.70 | 328.33 |
+| Features with budget-limited certificates | 117.8 | 117.4 | 8490.08 | 8517.82 |
+| Two-row ensemble aggregation | 25,005.2 | 7,979.7 | 39.99 | 125.32 |
+
+Request decoding, process startup and final JSON serialization are outside these
+inner timers. Geometry includes XYZ parsing and validation. The certificate mode
+adds total/regional certificates at a fixed 12,000-cell budget; not every target
+is met at that budget, and radius certification is not timed here. This differs
+from the 200,000-cell scientific refinement that met all 44 geometry targets.
+
+Electronic old/new time ratios are 0.9985 [0.9942,1.0012] for free and 1.0035
+[0.9966,1.0082] for metal: **no clear isolated parser latency gain**. Combined
+ratios also include 1.0. Unchanged XYZ modes shift favorably by about 5.5–5.7%,
+while unchanged aggregation shifts unfavorably by about 1.6–1.8%; all are retained.
+Such shifts can reflect code layout/compiler/host effects and are not evidence
+that removing WBO token allocations speeds those untouched operations. Several
+batch intervals narrowly favor the candidate; they do not establish a general
+pipeline speedup. The accepted benefit remains 30/110 fewer allocations and
+exactly preserved scientific values.
+
+Batch size 32, final molecular rows per second and median process peak RSS:
+
+| Threads | Free rows/s | Metal rows/s | Free RSS, MiB | Metal RSS, MiB |
+|---:|---:|---:|---:|---:|
+| 1 | 6,672.2 | 3,101.0 | 12.01 | 15.62 |
+| 2 | 12,510.3 | 5,799.2 | 14.74 | 18.40 |
+| 4 | 22,802.6 | 10,525.7 | 20.42 | 23.98 |
+| 6 | 28,174.8 | 13,054.5 | 26.18 | 30.11 |
+
+The combined single-request process peaks are 10.69/12.38 MiB for free/metal.
+CPU time, peak RSS, median/MAD/range and all eight paired observations appear in
+[controlled native analysis](results/benchmark_controlled_20261207.json).
+Process resource measurements include startup/transport even when inner timers
+exclude them; RSS is not the allocation volume inside the descriptor loop.
+
+The external comparison uses the same pinned packages and admitted common-point
+radius workflow defined above, with eight alternating trials and one warmup:
+
+| Scope | Workers/threads | Rust median ± MAD, ms | Morfeus median ± MAD, ms | DBSTEP-kernel workflow median ± MAD, ms | Morfeus/Rust | DBSTEP-kernel/Rust |
+|---|---:|---:|---:|---:|---:|---:|
+| fresh_process | 1 | 6.886 ± 0.057 | 753.890 ± 4.955 | 722.735 ± 4.696 | 109.48× | 104.95× |
+| warm_workflow | 1 | 4.695 ± 0.006 | 477.801 ± 5.644 | 447.425 ± 1.523 | 101.77× | 95.30× |
+| fresh_process | 6 | 3.501 ± 0.086 | 767.750 ± 5.984 | 763.243 ± 4.752 | 219.28× | 217.99× |
+| warm_workflow | 6 | 0.956 ± 0.015 | 105.762 ± 3.231 | 95.552 ± 1.005 | 110.67× | 99.99× |
+
+Each warmed observation is a median of three twelve-profile loops after an
+untimed pass. Python multiprocessing and Rust thread pools have different startup
+costs; fresh-process ratios include that cost. Warm timings exclude imports and
+pool startup, but CPU/RSS records cover the entire process. No aggregate Python
+pool memory ratio is inferred from wait4 peak RSS. DBSTEP's occupancy kernel uses
+the shared points, not its default grid/public workflow. The historical
+1,664,064-point admission is not relabeled a fresh validation count. New outputs
+match the admitted tool-specific references; f32/f64 reduction differences remain.
+
+The [controlled external journal](results/external_radius_controlled_20261207.json)
+contains all timings, MADs, CPU/RSS, commands, environment, source hashes, outputs
+and host gates. These results establish speed for this specified workload on this
+host, not general chemical accuracy or universal performance. They remain separate
+from the historical 107.49×/117.47× workflows. Hardware cycles, IPC and memory
+bandwidth remain unmeasured; quantum chemistry and Python-interface stage costs
+retain their earlier ordinary-load scope. No new production change followed timing.

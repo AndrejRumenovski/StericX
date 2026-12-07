@@ -36,12 +36,17 @@ raise `FileExistsError` instead of silently replacing records.
 | `f03a0e6b` | Source-isolated performance controls and tensor reference checks |
 | `5dee47de` | Explicit nine-scaffold holdout and unchanged inner tuning |
 | `b40d5b7a` | Bounded DFT failures, rescheduling receipts and final electronic integration |
+| `bb4de44c` | Complete scientific reports, regression receipts and immutable evidence archives |
+| `fe831955` | Pinned external performance comparison and requirement audit |
+| `58aac1e1` | Bounded process-restoration guard for the explicitly authorized quiet window |
 
 The final documentation/evidence commits are discoverable with
 `git log --oneline -- docs/coordination_electronics`. Their own IDs are not
 embedded recursively into files they hash. `results/source_manifest.json`
 seals the original report/evidence commit. `results/source_manifest_addendum_v1.json`
-seals the current completion audit and external-comparison additions; commit labels alone are not treated as input validation.
+seals the November completion audit and external-comparison additions.
+`results/source_manifest_final_20261207.json` seals the final controlled-timing
+controllers and reports. Commit labels alone are not treated as input validation.
 
 ## Environment
 
@@ -171,8 +176,8 @@ python3 docs/coordination_electronics/controlled_benchmarks.py \
 The host gate can refuse a busy computer. Use `--diagnostic` only when explicitly
 reporting ordinary-load measurements. Never relabel diagnostic results as quiet
 benchmarks. The completed `benchmark_diagnostic_v1` contains 504 executions and
-fails both quiet endpoints; its complete records are preserved. Controlled timing
-remains pending the requested user confirmation. `summarize_performance.py`
+fails both quiet endpoints; its complete records are preserved. The separately
+authorized controlled runs completed on 7 December, as recorded below. `summarize_performance.py`
 produces the fixed paired descriptive intervals and process-resource tables. Raw trials and failed gates are retained, with no outlier deletion.
 
 Hash reproduction is stricter than numerical portability. Different BLAS,
@@ -194,5 +199,60 @@ its recovered exact source is also preserved beside each new run.
 
 This addendum does not alter production descriptors, predictions, original
 molecular files or earlier raw evidence. The new source manifest documents the
-additional controllers and current reports. Controlled timing still requires the
-pending user confirmation and the unchanged host gate.
+additional controllers and November reports. The subsequent controlled run uses
+explicit user confirmation and the unchanged host gate.
+
+## Final controlled evidence and restoration
+
+On 7 December the user explicitly authorized proceeding and pausing Warp and
+unnecessary processes. `quiet_window_guard.py` uses exact PID, executable, owner
+and process start-time identities, individually signals only the authorized GUI
+targets, and restores them on release, handled interruption or a bounded deadline.
+The saved plan, source snapshot, events, environment and independent restoration
+receipt are archived. All three paused identities resumed at 19:54:31 UTC and
+were checked at 19:54:36 UTC. No process was killed. Do not replay stale process
+IDs from this campaign on another session; create and inspect a new identity plan.
+
+The exact completed benchmark commands were:
+
+```bash
+python3 docs/coordination_electronics/controlled_benchmarks.py \
+  --output .stericx/coordination_electronics/benchmark_controlled_20261207_v1 \
+  --quiet-window-confirmed
+python3 docs/coordination_electronics/external_radius_benchmark.py \
+  --phase timing --quiet-window-confirmed \
+  --output .stericx/coordination_electronics/external_radius_controlled_20261207_v1
+python3 docs/coordination_electronics/summarize_performance.py \
+  --benchmark .stericx/coordination_electronics/benchmark_controlled_20261207_v1
+python3 docs/coordination_electronics/archive_controlled_evidence.py
+```
+
+Use fresh output names for a new experiment; the archived controllers reject
+overwriting evidence. The archive script is intentionally tied to the completed
+run names and verifies rather than regenerates the scientific calculations.
+It checks 612 successful executions, unchanged input/binary/source bindings,
+raw stream/resource hashes, all four host endpoints and process restoration.
+Its first audit rejected an incorrect count of protected files: 168 source/test/
+example files plus two root Cargo files are 170, not 168. The rejected controller
+and error are preserved; the correction changes neither data nor acceptance gates.
+
+`results/controlled_archive_manifest_20261207.json` identifies a compact bundle
+of **1,469 verified files** (2,754,214 compressed bytes) and a local complete
+timing bundle of **2,473 files** (38,021,617 compressed bytes). Both contain
+per-file SHA-256 inventories and were fully re-read after creation. The compact
+bundle retains every journal, timing/resource/host record, fingerprints and
+external raw output; repeated native non-JSON streams are in the local bundle.
+All three earlier archives were separately hash-verified unchanged. The initial
+failed I/O-readiness sample is included. All 612 ordinary-load executions remain
+distinct from the 612 new controlled executions.
+
+[The final audit](results/completion_audit_final_20261207.json) extends the prior
+audit without overwriting it. The final source seal is generated after report
+edits; its pre-evidence-commit HEAD avoids recursive commit/hash claims. Production
+code has not changed since its full Rust/MSRV/Python/scientific replay, so those
+receipts remain applicable; benchmark and archival checks add new evidence rather
+than pretending to rerun unrelated unavailable platform or quantum-method tests.
+The fresh `results/preservation_final_20261207.json` re-hashes all original
+protected files, 7,464 molecular inputs and thirteen historical lanes and matches
+the earlier preservation receipt exactly. It is a new hash check, not a claim
+that all 128,021 descriptor calculations were redundantly rerun during timing.

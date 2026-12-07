@@ -1,0 +1,243 @@
+{
+  "all_feasible_requirements_complete": true,
+  "applications_restored": true,
+  "controlled_executions": 612,
+  "controller_sha256": "db48913e001b2534c35679a4e5a532bb1ad00413dee1124f992640b2569b3e33",
+  "counts": {
+    "benchmark_controlled_20261207_v1": {
+      "measured": 448,
+      "total": 504
+    },
+    "external_radius_controlled_20261207_v1": {
+      "measured": 96,
+      "total": 108
+    }
+  },
+  "interpretation": "Closes phase 19 with explicit approval, unchanged gates and all trials. Earlier scientific limitations, unavailable external transfer and platform/method limitations remain unchanged.",
+  "journals": {
+    "benchmark_controlled_20261207_v1": {
+      "gates": {
+        "host_postflight": {
+          "artifact_flush": {
+            "directories": 537,
+            "directory": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/benchmark_controlled_20261207_v1",
+            "elapsed_seconds": 9.774516737000113,
+            "file_bytes_observed": 617092293,
+            "files": 2022,
+            "nonregular_files_skipped": 0,
+            "scope": "Benchmark artifacts only; fsync outside every measured interval; no cache eviction."
+          },
+          "busy_core_equivalents": 0.011986267044977513,
+          "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+          "interval_seconds": 10.011457241000016,
+          "io_wait_core_equivalents": 0.001997711174162919,
+          "pressure_cpu": "some avg10=0.43 avg60=1.62 avg300=0.61 total=4688124\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+          "pressure_io": "some avg10=20.07 avg60=11.05 avg300=9.96 total=226316299\nfull avg10=20.02 avg60=11.00 avg300=9.76 total=220165686\n",
+          "processes": [
+            {
+              "core_equivalents": 0.005993133522488757,
+              "name": "codex",
+              "pid": 12487
+            },
+            {
+              "core_equivalents": 0.004994277935407298,
+              "name": "nvidia-modeset/kthread_q",
+              "pid": 866
+            },
+            {
+              "core_equivalents": 0.003995422348325838,
+              "name": "nautilus",
+              "pid": 8781
+            },
+            {
+              "core_equivalents": 0.0009988555870814595,
+              "name": "migration/3",
+              "pid": 36
+            },
+            {
+              "core_equivalents": 0.0009988555870814595,
+              "name": "kworker/u48:1-ipv6_addrconf",
+              "pid": 95
+            },
+            {
+              "core_equivalents": 0.0009988555870814595,
+              "name": "kworker/u48:12-thermal_events",
+              "pid": 731
+            },
+            {
+              "core_equivalents": 0.0009988555870814595,
+              "name": "tailscaled",
+              "pid": 2048
+            },
+            {
+              "core_equivalents": 0.0009988555870814595,
+              "name": "gnome-shell",
+              "pid": 2737
+            }
+          ],
+          "quiet": true
+        },
+        "host_preflight": {
+          "busy_core_equivalents": 0.008989549228311154,
+          "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+          "interval_seconds": 10.011625468000034,
+          "io_wait_core_equivalents": 0.0029965164094370514,
+          "pressure_cpu": "some avg10=0.00 avg60=0.00 avg300=0.00 total=2048669\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+          "pressure_io": "some avg10=14.27 avg60=11.07 avg300=12.08 total=217368412\nfull avg10=14.27 avg60=11.02 avg300=11.78 total=211283326\n",
+          "processes": [
+            {
+              "core_equivalents": 0.005993032818874103,
+              "name": "nvidia-modeset/kthread_q",
+              "pid": 866
+            },
+            {
+              "core_equivalents": 0.003995355212582735,
+              "name": "nautilus",
+              "pid": 8781
+            },
+            {
+              "core_equivalents": 0.0029965164094370514,
+              "name": "codex",
+              "pid": 12487
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "kworker/u48:1-thermal_events",
+              "pid": 95
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "kworker/8:2-events",
+              "pid": 153
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "kworker/u48:12-thermal_events",
+              "pid": 731
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "avahi-daemon",
+              "pid": 1673
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "tailscaled",
+              "pid": 2048
+            },
+            {
+              "core_equivalents": 0.0009988388031456838,
+              "name": "python3",
+              "pid": 12924
+            }
+          ],
+          "quiet": true
+        }
+      },
+      "sha256": "af842a0c1b2fd2798904a90cfced4b86835e4ddea71fc4fc3c01b015aaf7b55a"
+    },
+    "external_radius_controlled_20261207_v1": {
+      "gates": {
+        "host_postflight": {
+          "artifact_flush": {
+            "directories": 110,
+            "directory": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/coordination_electronics/external_radius_controlled_20261207_v1",
+            "elapsed_seconds": 4.716121053000052,
+            "file_bytes_observed": 2103451,
+            "files": 438,
+            "nonregular_files_skipped": 0,
+            "scope": "Benchmark artifacts only; fsync outside every measured interval; no cache eviction."
+          },
+          "busy_core_equivalents": 0.008989562845153025,
+          "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+          "interval_seconds": 10.011610302999998,
+          "io_wait_core_equivalents": 0.0029965209483843415,
+          "pressure_cpu": "some avg10=0.50 avg60=0.83 avg300=0.58 total=5705330\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+          "pressure_io": "some avg10=11.01 avg60=6.29 avg300=7.70 total=230353606\nfull avg10=10.94 avg60=6.25 avg300=7.57 total=224194121\n",
+          "processes": [
+            {
+              "core_equivalents": 0.00499420158064057,
+              "name": "nautilus",
+              "pid": 8781
+            },
+            {
+              "core_equivalents": 0.003995361264512456,
+              "name": "nvidia-modeset/kthread_q",
+              "pid": 866
+            },
+            {
+              "core_equivalents": 0.000998840316128114,
+              "name": "gnome-shell",
+              "pid": 2737
+            },
+            {
+              "core_equivalents": 0.000998840316128114,
+              "name": "Discord",
+              "pid": 11052
+            },
+            {
+              "core_equivalents": 0.000998840316128114,
+              "name": "python3",
+              "pid": 15111
+            }
+          ],
+          "quiet": true
+        },
+        "host_preflight": {
+          "busy_core_equivalents": 0.008989296055949631,
+          "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+          "interval_seconds": 10.011907433000033,
+          "io_wait_core_equivalents": 0.002996432018649877,
+          "pressure_cpu": "some avg10=0.12 avg60=1.11 avg300=0.57 total=4743272\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+          "pressure_io": "some avg10=2.83 avg60=7.78 avg300=9.26 total=226609519\nfull avg10=2.83 avg60=7.75 avg300=9.07 total=220458426\n",
+          "processes": [
+            {
+              "core_equivalents": 0.004994053364416462,
+              "name": "nvidia-modeset/kthread_q",
+              "pid": 866
+            },
+            {
+              "core_equivalents": 0.00399524269153317,
+              "name": "nautilus",
+              "pid": 8781
+            },
+            {
+              "core_equivalents": 0.0009988106728832924,
+              "name": "rcu_preempt",
+              "pid": 15
+            },
+            {
+              "core_equivalents": 0.0009988106728832924,
+              "name": "kworker/11:1-events",
+              "pid": 131
+            },
+            {
+              "core_equivalents": 0.0009988106728832924,
+              "name": "dbus-daemon",
+              "pid": 1677
+            },
+            {
+              "core_equivalents": 0.0009988106728832924,
+              "name": "kworker/9:2-events",
+              "pid": 6295
+            },
+            {
+              "core_equivalents": 0.0009988106728832924,
+              "name": "python3",
+              "pid": 15111
+            }
+          ],
+          "quiet": true
+        }
+      },
+      "sha256": "3b8cb9fdd99cd77e5d8d32728b83aec7f540b3a82244ce687505db02216267ec"
+    }
+  },
+  "preceding_audit_sha256": "e68596af3bc9de17082ac47731246d57faa274a05527af956144bf62587bcd42",
+  "prior_evidence_and_archives_unchanged": true,
+  "production_and_test_files_unchanged_since_seal": 168,
+  "restoration_receipt_sha256": "54fb6289e4514a71ba96823176e37faacf9508ea4eab11aaff4a0e411fd3cdae",
+  "root_cargo_files_unchanged_since_seal": 2,
+  "source_head": "58aac1e12579861efa0da27384478241406b0f79",
+  "utc": "2026-12-07T19:55:55.769099+00:00"
+}

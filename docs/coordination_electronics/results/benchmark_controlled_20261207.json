@@ -1,0 +1,1787 @@
+{
+  "controller_sha256": "3edf6d83e5e70492bf4ed867c2e0bf4529919d25bf10377d6ac03579f953ef33",
+  "inference_limit": "Eight alternating pairs; fixed-workload paired bootstrap is descriptive, not a guarantee against temporal drift or independent campaign-level uncertainty. No outliers removed. Native inner timing excludes startup/transport; process resources include them.",
+  "journal_sha256": "af842a0c1b2fd2798904a90cfced4b86835e4ddea71fc4fc3c01b015aaf7b55a",
+  "quiet_endpoints": true,
+  "resamples": 10000,
+  "rows": [
+    {
+      "baseline_over_final": 1.0026337553388276,
+      "final_calculations_per_second": 5633.916458777665,
+      "paired_bootstrap95_ratio": [
+        0.9593081095139094,
+        1.020327272405368
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 5668864,
+          "median_process_cpu_s": 0.009708,
+          "median_process_peak_rss_bytes": 5644288.0,
+          "median_process_wall_s": 0.0099659785
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 5632000,
+          "median_process_cpu_s": 0.00969,
+          "median_process_peak_rss_bytes": 5566464.0,
+          "median_process_wall_s": 0.009939799499999999
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 3.5597499999999796e-05,
+          "max_s": 0.024285638,
+          "median_s": 0.0099659785,
+          "min_s": 0.009907608,
+          "seconds": [
+            0.024285638,
+            0.010492219,
+            0.009957422,
+            0.009907608,
+            0.009953154,
+            0.009954727,
+            0.010142902,
+            0.009974535
+          ]
+        },
+        "final": {
+          "mad_s": 3.917399999999859e-05,
+          "max_s": 0.021796595,
+          "median_s": 0.009939799499999999,
+          "min_s": 0.009886038,
+          "seconds": [
+            0.021796595,
+            0.0113491,
+            0.009967973,
+            0.009894484,
+            0.009906767,
+            0.009886038,
+            0.009940832,
+            0.009938767
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0013068528319173,
+      "final_calculations_per_second": 6652.700523838096,
+      "paired_bootstrap95_ratio": [
+        0.9966372882710927,
+        1.005482725258262
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 22540288,
+          "median_process_cpu_s": 1.495025,
+          "median_process_peak_rss_bytes": 22446080.0,
+          "median_process_wall_s": 1.5051133735
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 22491136,
+          "median_process_cpu_s": 1.4952195,
+          "median_process_peak_rss_bytes": 22429696.0,
+          "median_process_wall_s": 1.503148979
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0025676389999998994,
+          "max_s": 1.513727727,
+          "median_s": 1.5051133735,
+          "min_s": 1.49609362,
+          "seconds": [
+            1.513727727,
+            1.502346895,
+            1.511147912,
+            1.49609362,
+            1.504238022,
+            1.506524293,
+            1.502744574,
+            1.505988725
+          ]
+        },
+        "final": {
+          "mad_s": 0.003279269500000126,
+          "max_s": 1.510157579,
+          "median_s": 1.503148979,
+          "min_s": 1.499448683,
+          "seconds": [
+            1.499448683,
+            1.510157579,
+            1.502907881,
+            1.503390077,
+            1.501185891,
+            1.500290736,
+            1.507016419,
+            1.509242959
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0008665472558593,
+      "final_calculations_per_second": 9095.903716610623,
+      "paired_bootstrap95_ratio": [
+        0.9867384757980191,
+        1.0204184333625537
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 6299648,
+          "median_process_cpu_s": 0.010356,
+          "median_process_peak_rss_bytes": 6166528.0,
+          "median_process_wall_s": 0.0061619525
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 6213632,
+          "median_process_cpu_s": 0.010345,
+          "median_process_peak_rss_bytes": 6148096.0,
+          "median_process_wall_s": 0.006156617499999999
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 1.6586999999999765e-05,
+          "max_s": 0.007097042,
+          "median_s": 0.0061619525,
+          "min_s": 0.006129442,
+          "seconds": [
+            0.007097042,
+            0.006352842,
+            0.006152475,
+            0.00614527,
+            0.00617143,
+            0.006129442,
+            0.006178444,
+            0.006152064
+          ]
+        },
+        "final": {
+          "mad_s": 2.3032999999999994e-05,
+          "max_s": 0.006512672,
+          "median_s": 0.006156617499999999,
+          "min_s": 0.006114833,
+          "seconds": [
+            0.006157093,
+            0.006294352,
+            0.006512672,
+            0.006175557,
+            0.006156142,
+            0.00614994,
+            0.006129491,
+            0.006114833
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 0.998787172973368,
+      "final_calculations_per_second": 12667.249045975004,
+      "paired_bootstrap95_ratio": [
+        0.976829232856191,
+        1.009160365722623
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 26054656,
+          "median_process_cpu_s": 1.5235319999999999,
+          "median_process_peak_rss_bytes": 25849856.0,
+          "median_process_wall_s": 0.788479937
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 26017792,
+          "median_process_cpu_s": 1.523667,
+          "median_process_peak_rss_bytes": 25939968.0,
+          "median_process_wall_s": 0.7894373880000001
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0021202830000000006,
+          "max_s": 0.797528826,
+          "median_s": 0.788479937,
+          "min_s": 0.775477872,
+          "seconds": [
+            0.786043424,
+            0.789796964,
+            0.79028399,
+            0.789579185,
+            0.797528826,
+            0.775477872,
+            0.777471091,
+            0.787380689
+          ]
+        },
+        "final": {
+          "mad_s": 0.007221638500000072,
+          "max_s": 0.826367879,
+          "median_s": 0.7894373880000001,
+          "min_s": 0.778223125,
+          "seconds": [
+            0.826367879,
+            0.808419781,
+            0.789772629,
+            0.781322735,
+            0.794156363,
+            0.778223125,
+            0.783108764,
+            0.789102147
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0268096895357233,
+      "final_calculations_per_second": 13361.717438806912,
+      "paired_bootstrap95_ratio": [
+        0.9970575413210402,
+        1.04900938739913
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 6610944,
+          "median_process_cpu_s": 0.012259,
+          "median_process_peak_rss_bytes": 6574080.0,
+          "median_process_wall_s": 0.0043034395
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 6819840,
+          "median_process_cpu_s": 0.011897500000000002,
+          "median_process_peak_rss_bytes": 6596608.0,
+          "median_process_wall_s": 0.004191078
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 7.479000000000036e-05,
+          "max_s": 0.00520557,
+          "median_s": 0.0043034395,
+          "min_s": 0.004154584,
+          "seconds": [
+            0.004163642,
+            0.004305478,
+            0.00520557,
+            0.004283507,
+            0.004416316,
+            0.004340143,
+            0.004154584,
+            0.004301401
+          ]
+        },
+        "final": {
+          "mad_s": 4.765450000000001e-05,
+          "max_s": 0.004374147,
+          "median_s": 0.004191078,
+          "min_s": 0.004117505,
+          "seconds": [
+            0.004117505,
+            0.004169342,
+            0.00417368,
+            0.004293085,
+            0.004374147,
+            0.00433816,
+            0.004199639,
+            0.004182517
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 0.9972739693792789,
+      "final_calculations_per_second": 24070.68738630677,
+      "paired_bootstrap95_ratio": [
+        0.981140429829058,
+        1.0121701874619247
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 26619904,
+          "median_process_cpu_s": 1.5580319999999999,
+          "median_process_peak_rss_bytes": 26388480.0,
+          "median_process_wall_s": 0.4143105485
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 26656768,
+          "median_process_cpu_s": 1.5589535,
+          "median_process_peak_rss_bytes": 26322944.0,
+          "median_process_wall_s": 0.415443059
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0016070625000000338,
+          "max_s": 0.416785428,
+          "median_s": 0.4143105485,
+          "min_s": 0.409785222,
+          "seconds": [
+            0.415743749,
+            0.411958079,
+            0.416785428,
+            0.415909501,
+            0.415925721,
+            0.409785222,
+            0.412736143,
+            0.412877348
+          ]
+        },
+        "final": {
+          "mad_s": 0.004616273000000004,
+          "max_s": 0.423078876,
+          "median_s": 0.415443059,
+          "min_s": 0.410156901,
+          "seconds": [
+            0.410942679,
+            0.42254386,
+            0.418002709,
+            0.423078876,
+            0.410710893,
+            0.412883409,
+            0.410156901,
+            0.418628474
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 1.0222180690504472,
+      "final_calculations_per_second": 13066.158393105175,
+      "paired_bootstrap95_ratio": [
+        0.9103520127507309,
+        1.2913545418998456
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 7159808,
+          "median_process_cpu_s": 0.0145895,
+          "median_process_peak_rss_bytes": 6991872.0,
+          "median_process_wall_s": 0.004381105
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 7262208,
+          "median_process_cpu_s": 0.015497499999999999,
+          "median_process_peak_rss_bytes": 7038976.0,
+          "median_process_wall_s": 0.004285881
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00034214849999999975,
+          "max_s": 0.027054997,
+          "median_s": 0.004381105,
+          "min_s": 0.003915014,
+          "seconds": [
+            0.004460459,
+            0.027054997,
+            0.004129887,
+            0.006030463,
+            0.003948026,
+            0.004359049,
+            0.004403161,
+            0.003915014
+          ]
+        },
+        "final": {
+          "mad_s": 0.000330337,
+          "max_s": 0.004721881,
+          "median_s": 0.004285881,
+          "min_s": 0.003452163,
+          "seconds": [
+            0.004217172,
+            0.004721881,
+            0.004035511,
+            0.004669874,
+            0.003452163,
+            0.003723664,
+            0.00435459,
+            0.004562562
+          ]
+        }
+      },
+      "task": {
+        "calculations": 56,
+        "kind": "legacy",
+        "name": "conformers_56",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.0080123293854057,
+      "final_calculations_per_second": 34106.07047945795,
+      "paired_bootstrap95_ratio": [
+        0.9802977948150837,
+        1.028258802117125
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 27111424,
+          "median_process_cpu_s": 1.589896,
+          "median_process_peak_rss_bytes": 26970112.0,
+          "median_process_wall_s": 0.29555217450000004
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 27209728,
+          "median_process_cpu_s": 1.5891735000000002,
+          "median_process_peak_rss_bytes": 26990592.0,
+          "median_process_wall_s": 0.293202936
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0037720750000000136,
+          "max_s": 0.308787439,
+          "median_s": 0.29555217450000004,
+          "min_s": 0.290622803,
+          "seconds": [
+            0.308787439,
+            0.292490205,
+            0.291529879,
+            0.30022278,
+            0.295732584,
+            0.299074029,
+            0.290622803,
+            0.295371765
+          ]
+        },
+        "final": {
+          "mad_s": 0.0014003790000000071,
+          "max_s": 0.363579815,
+          "median_s": 0.293202936,
+          "min_s": 0.288030047,
+          "seconds": [
+            0.291972001,
+            0.293128958,
+            0.293241218,
+            0.288030047,
+            0.293164654,
+            0.294772759,
+            0.363579815,
+            0.301308201
+          ]
+        }
+      },
+      "task": {
+        "calculations": 10000,
+        "kind": "legacy",
+        "name": "descriptors_10000",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.0574012810846767,
+      "final_calculations_per_second": 173100.48646386436,
+      "paired_bootstrap95_ratio": [
+        1.0483118638048294,
+        1.0736766193221456
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 8232960,
+          "median_process_cpu_s": 0.1259525,
+          "median_process_peak_rss_bytes": 8128512.0,
+          "median_process_wall_s": 0.126068729
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 8241152,
+          "median_process_cpu_s": 0.1193515,
+          "median_process_peak_rss_bytes": 8140800.0,
+          "median_process_wall_s": 0.119468204
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003680969999999978,
+          "max_s": 0.124836231,
+          "median_s": 0.1221719595,
+          "min_s": 0.121142673,
+          "seconds": [
+            0.122096368,
+            0.124836231,
+            0.121640299,
+            0.121825839,
+            0.122562033,
+            0.122247551,
+            0.121142673,
+            0.122344434
+          ]
+        },
+        "final": {
+          "mad_s": 0.0007180499999999979,
+          "max_s": 0.117093357,
+          "median_s": 0.1155398255,
+          "min_s": 0.113704864,
+          "seconds": [
+            0.115986285,
+            0.114976486,
+            0.116412586,
+            0.115580623,
+            0.113704864,
+            0.117093357,
+            0.115499028,
+            0.113949053
+          ]
+        }
+      },
+      "task": {
+        "count": 20000,
+        "kind": "integrated",
+        "mode": "xyz",
+        "molecule": "free",
+        "name": "free_xyz",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9984598354008949,
+      "final_calculations_per_second": 62196.70631370832,
+      "paired_bootstrap95_ratio": [
+        0.9941628045485719,
+        1.0012106321072638
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 8245248,
+          "median_process_cpu_s": 0.0840965,
+          "median_process_peak_rss_bytes": 8155136.0,
+          "median_process_wall_s": 0.0842133145
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 8232960,
+          "median_process_cpu_s": 0.084226,
+          "median_process_peak_rss_bytes": 8140800.0,
+          "median_process_wall_s": 0.084342287
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00014750300000000022,
+          "max_s": 0.081034896,
+          "median_s": 0.080266295,
+          "min_s": 0.079898038,
+          "seconds": [
+            0.080207349,
+            0.079898038,
+            0.080325241,
+            0.080202009,
+            0.080041988,
+            0.081034896,
+            0.080414469,
+            0.080413127
+          ]
+        },
+        "final": {
+          "mad_s": 0.00013289399999999452,
+          "max_s": 0.080734782,
+          "median_s": 0.080390109,
+          "min_s": 0.080150633,
+          "seconds": [
+            0.080150633,
+            0.080511952,
+            0.080232577,
+            0.080434688,
+            0.080734782,
+            0.080534054,
+            0.080315894,
+            0.08034553
+          ]
+        }
+      },
+      "task": {
+        "count": 5000,
+        "kind": "integrated",
+        "mode": "electronic",
+        "molecule": "free",
+        "name": "free_electronic",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0048024709439083,
+      "final_calculations_per_second": 8618.641761871702,
+      "paired_bootstrap95_ratio": [
+        0.997713936466995,
+        1.013135432460327
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 10067968,
+          "median_process_cpu_s": 0.063613,
+          "median_process_peak_rss_bytes": 9994240.0,
+          "median_process_wall_s": 0.0637443405
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 10051584,
+          "median_process_cpu_s": 0.06340799999999999,
+          "median_process_peak_rss_bytes": 9973760.0,
+          "median_process_wall_s": 0.06353022650000001
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00025802549999999827,
+          "max_s": 0.059003338,
+          "median_s": 0.058292391,
+          "min_s": 0.057388881,
+          "seconds": [
+            0.058306728,
+            0.059003338,
+            0.058878182,
+            0.058278054,
+            0.05819618,
+            0.057872551,
+            0.058320644,
+            0.057388881
+          ]
+        },
+        "final": {
+          "mad_s": 0.0002814589999999978,
+          "max_s": 0.059294356,
+          "median_s": 0.0580137815,
+          "min_s": 0.05770729,
+          "seconds": [
+            0.058067257,
+            0.058300355,
+            0.057737437,
+            0.059294356,
+            0.058358695,
+            0.057960306,
+            0.057941891,
+            0.05770729
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "geometry",
+        "molecule": "free",
+        "name": "free_geometry",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0047326493215303,
+      "final_calculations_per_second": 6548.838780536278,
+      "paired_bootstrap95_ratio": [
+        0.9997864986723444,
+        1.0131425711068667
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 11157504,
+          "median_process_cpu_s": 0.08280299999999999,
+          "median_process_peak_rss_bytes": 11139072.0,
+          "median_process_wall_s": 0.0829267895
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 11259904,
+          "median_process_cpu_s": 0.08247149999999999,
+          "median_process_peak_rss_bytes": 11212800.0,
+          "median_process_wall_s": 0.0825989375
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0002153900000000028,
+          "max_s": 0.078597201,
+          "median_s": 0.07671074850000001,
+          "min_s": 0.076062754,
+          "seconds": [
+            0.076644639,
+            0.076965592,
+            0.077302135,
+            0.078597201,
+            0.076534812,
+            0.076062754,
+            0.076593462,
+            0.076776858
+          ]
+        },
+        "final": {
+          "mad_s": 0.00023651499999999964,
+          "max_s": 0.076953239,
+          "median_s": 0.07634941349999999,
+          "min_s": 0.076088503,
+          "seconds": [
+            0.076567233,
+            0.076644929,
+            0.076088503,
+            0.076519413,
+            0.076953239,
+            0.076179414,
+            0.07617235,
+            0.076094203
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "combined",
+        "molecule": "free",
+        "name": "free_combined",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9960083426751153,
+      "final_calculations_per_second": 117.78448560423293,
+      "paired_bootstrap95_ratio": [
+        0.9924179399004082,
+        1.0023178547199656
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 12492800,
+          "median_process_cpu_s": 0.201374,
+          "median_process_peak_rss_bytes": 12349440.0,
+          "median_process_wall_s": 0.2015185345
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 12488704,
+          "median_process_cpu_s": 0.202294,
+          "median_process_peak_rss_bytes": 12396544.0,
+          "median_process_wall_s": 0.20243494299999998
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003329820000000233,
+          "max_s": 0.170337262,
+          "median_s": 0.16912386000000001,
+          "min_s": 0.168724047,
+          "seconds": [
+            0.168857709,
+            0.168988836,
+            0.170337262,
+            0.169258884,
+            0.168939683,
+            0.168724047,
+            0.169945966,
+            0.170218769
+          ]
+        },
+        "final": {
+          "mad_s": 0.00027241199999999965,
+          "max_s": 0.172755921,
+          "median_s": 0.16980165000000003,
+          "min_s": 0.169325308,
+          "seconds": [
+            0.169778161,
+            0.172755921,
+            0.16971415,
+            0.169668925,
+            0.170213749,
+            0.169825139,
+            0.169325308,
+            0.170346068
+          ]
+        }
+      },
+      "task": {
+        "count": 20,
+        "kind": "integrated",
+        "mode": "certified",
+        "molecule": "free",
+        "name": "free_certified",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9822306418562908,
+      "final_calculations_per_second": 25005.182949295817,
+      "paired_bootstrap95_ratio": [
+        0.9786878210046069,
+        0.989052245548842
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 8257536,
+          "median_process_cpu_s": 0.0235655,
+          "median_process_peak_rss_bytes": 8110080.0,
+          "median_process_wall_s": 0.023684002
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 8232960,
+          "median_process_cpu_s": 0.023936,
+          "median_process_peak_rss_bytes": 8140800.0,
+          "median_process_wall_s": 0.0240508515
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 2.3374000000001352e-05,
+          "max_s": 0.021060091,
+          "median_s": 0.019640541,
+          "min_s": 0.019591158,
+          "seconds": [
+            0.019658475,
+            0.021060091,
+            0.019591158,
+            0.01965598,
+            0.019646171,
+            0.019611727,
+            0.019634911,
+            0.019605425
+          ]
+        },
+        "final": {
+          "mad_s": 7.813699999999896e-05,
+          "max_s": 0.020176058,
+          "median_s": 0.0199958545,
+          "min_s": 0.019831521,
+          "seconds": [
+            0.01994858,
+            0.020176058,
+            0.019843323,
+            0.020058357,
+            0.020089626,
+            0.019987113,
+            0.019831521,
+            0.020004596
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "aggregation",
+        "molecule": "free",
+        "name": "free_aggregation",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0040903895033502,
+      "final_calculations_per_second": 6672.229596391222,
+      "paired_bootstrap95_ratio": [
+        1.0020396391764186,
+        1.0056013236355745
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 12644352,
+          "median_process_cpu_s": 0.25318549999999995,
+          "median_process_peak_rss_bytes": 12560384.0,
+          "median_process_wall_s": 0.253326574
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 12718080,
+          "median_process_cpu_s": 0.252141,
+          "median_process_peak_rss_bytes": 12589056.0,
+          "median_process_wall_s": 0.2522813275
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00047679200000001754,
+          "max_s": 0.242897408,
+          "median_s": 0.24078077650000002,
+          "min_s": 0.240097382,
+          "seconds": [
+            0.240926971,
+            0.240097382,
+            0.240634582,
+            0.240204863,
+            0.240403106,
+            0.241087915,
+            0.241914058,
+            0.242897408
+          ]
+        },
+        "final": {
+          "mad_s": 0.00041456850000003154,
+          "max_s": 0.241927884,
+          "median_s": 0.23979990150000002,
+          "min_s": 0.239381466,
+          "seconds": [
+            0.239584978,
+            0.2393892,
+            0.239752923,
+            0.23984688,
+            0.239381466,
+            0.240345639,
+            0.240634272,
+            0.241927884
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0064344977008546,
+      "final_calculations_per_second": 12510.301598077262,
+      "paired_bootstrap95_ratio": [
+        1.000694844137752,
+        1.0230922271052199
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 15708160,
+          "median_process_cpu_s": 0.26370899999999997,
+          "median_process_peak_rss_bytes": 15470592.0,
+          "median_process_wall_s": 0.138690519
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 15499264,
+          "median_process_cpu_s": 0.262673,
+          "median_process_peak_rss_bytes": 15458304.0,
+          "median_process_wall_s": 0.13783456900000002
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0006162990000000007,
+          "max_s": 0.135918285,
+          "median_s": 0.128717536,
+          "min_s": 0.127858755,
+          "seconds": [
+            0.128306598,
+            0.135918285,
+            0.127858755,
+            0.129157287,
+            0.128580373,
+            0.131148372,
+            0.128854699,
+            0.127924689
+          ]
+        },
+        "final": {
+          "mad_s": 0.0003285590000000199,
+          "max_s": 0.128691612,
+          "median_s": 0.1278945985,
+          "min_s": 0.127331895,
+          "seconds": [
+            0.127331895,
+            0.127953334,
+            0.127984262,
+            0.128691612,
+            0.127703934,
+            0.128423107,
+            0.127428145,
+            0.127835863
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0049775999061332,
+      "final_calculations_per_second": 22802.595303037335,
+      "paired_bootstrap95_ratio": [
+        1.0017057317678588,
+        1.0071935079015424
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 21360640,
+          "median_process_cpu_s": 0.280068,
+          "median_process_peak_rss_bytes": 21272576.0,
+          "median_process_wall_s": 0.0798529385
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 21495808,
+          "median_process_cpu_s": 0.279196,
+          "median_process_peak_rss_bytes": 21415936.0,
+          "median_process_wall_s": 0.0796235965
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 5.7802500000002366e-05,
+          "max_s": 0.070656355,
+          "median_s": 0.070516717,
+          "min_s": 0.070346933,
+          "seconds": [
+            0.070555536,
+            0.070656355,
+            0.070591844,
+            0.070453815,
+            0.070464014,
+            0.070346933,
+            0.070482808,
+            0.070550626
+          ]
+        },
+        "final": {
+          "mad_s": 0.00011597299999999838,
+          "max_s": 0.070582647,
+          "median_s": 0.0701674515,
+          "min_s": 0.070033754,
+          "seconds": [
+            0.070295767,
+            0.070264579,
+            0.070067206,
+            0.070362624,
+            0.070063821,
+            0.070033754,
+            0.070582647,
+            0.070070324
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 1.0037376343534263,
+      "final_calculations_per_second": 28174.804552481397,
+      "paired_bootstrap95_ratio": [
+        1.0001761908610058,
+        1.0123975571475916
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 27492352,
+          "median_process_cpu_s": 0.3031615,
+          "median_process_peak_rss_bytes": 27361280.0,
+          "median_process_wall_s": 0.06683407599999999
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 27979776,
+          "median_process_cpu_s": 0.3023345,
+          "median_process_peak_rss_bytes": 27447296.0,
+          "median_process_wall_s": 0.066667909
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 8.830099999999896e-05,
+          "max_s": 0.057860608,
+          "median_s": 0.057000580499999995,
+          "min_s": 0.056677612,
+          "seconds": [
+            0.056677612,
+            0.057860608,
+            0.056964493,
+            0.057370727,
+            0.056937963,
+            0.056928024,
+            0.057104626,
+            0.057036668
+          ]
+        },
+        "final": {
+          "mad_s": 0.00015692100000000084,
+          "max_s": 0.057033071,
+          "median_s": 0.0567883265,
+          "min_s": 0.05637849,
+          "seconds": [
+            0.056385494,
+            0.05637849,
+            0.056658466,
+            0.056677894,
+            0.056898759,
+            0.056972308,
+            0.057033071,
+            0.056898869
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "free",
+        "name": "free_batch",
+        "threads": 6
+      }
+    },
+    {
+      "baseline_over_final": 1.0553455893632004,
+      "final_calculations_per_second": 51591.77323259128,
+      "paired_bootstrap95_ratio": [
+        1.0394295518429417,
+        1.0610281611662862
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 9871360,
+          "median_process_cpu_s": 0.4141655,
+          "median_process_peak_rss_bytes": 9861120.0,
+          "median_process_wall_s": 0.4143057295
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 9916416,
+          "median_process_cpu_s": 0.3927235,
+          "median_process_peak_rss_bytes": 9846784.0,
+          "median_process_wall_s": 0.3928630635
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.001838703499999983,
+          "max_s": 0.411026517,
+          "median_s": 0.4091139045,
+          "min_s": 0.403391266,
+          "seconds": [
+            0.408956123,
+            0.403391266,
+            0.409271686,
+            0.409516336,
+            0.410878699,
+            0.404328799,
+            0.404881599,
+            0.411026517
+          ]
+        },
+        "final": {
+          "mad_s": 0.0018211804999999914,
+          "max_s": 0.393357013,
+          "median_s": 0.387658705,
+          "min_s": 0.38333884,
+          "seconds": [
+            0.387971634,
+            0.38333884,
+            0.38594383,
+            0.385731219,
+            0.391482867,
+            0.387615133,
+            0.393357013,
+            0.387702277
+          ]
+        }
+      },
+      "task": {
+        "count": 20000,
+        "kind": "integrated",
+        "mode": "xyz",
+        "molecule": "metal",
+        "name": "metal_xyz",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0034599855898443,
+      "final_calculations_per_second": 19175.343674267642,
+      "paired_bootstrap95_ratio": [
+        0.9965848728126823,
+        1.0082273924640832
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 9854976,
+          "median_process_cpu_s": 0.26678100000000005,
+          "median_process_peak_rss_bytes": 9832448.0,
+          "median_process_wall_s": 0.266912638
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 9879552,
+          "median_process_cpu_s": 0.26597950000000004,
+          "median_process_peak_rss_bytes": 9838592.0,
+          "median_process_wall_s": 0.26611311849999997
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00034167250000000093,
+          "max_s": 0.262085959,
+          "median_s": 0.261653716,
+          "min_s": 0.26085844,
+          "seconds": [
+            0.261561472,
+            0.261627326,
+            0.26085844,
+            0.26203863,
+            0.26129978,
+            0.261680106,
+            0.261983125,
+            0.262085959
+          ]
+        },
+        "final": {
+          "mad_s": 0.0006460204999999553,
+          "max_s": 0.263959103,
+          "median_s": 0.2607515195,
+          "min_s": 0.259893124,
+          "seconds": [
+            0.26031067,
+            0.262728868,
+            0.260589284,
+            0.259893124,
+            0.260913755,
+            0.261186477,
+            0.263959103,
+            0.259900328
+          ]
+        }
+      },
+      "task": {
+        "count": 5000,
+        "kind": "integrated",
+        "mode": "electronic",
+        "molecule": "metal",
+        "name": "metal_electronic",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0021539749055988,
+      "final_calculations_per_second": 5041.545028259448,
+      "paired_bootstrap95_ratio": [
+        0.9975729073379656,
+        1.006808454049913
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 10420224,
+          "median_process_cpu_s": 0.1052035,
+          "median_process_peak_rss_bytes": 10356736.0,
+          "median_process_wall_s": 0.105331655
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 10395648,
+          "median_process_cpu_s": 0.1050655,
+          "median_process_peak_rss_bytes": 10334208.0,
+          "median_process_wall_s": 0.1051982285
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0001608025000000013,
+          "max_s": 0.099781506,
+          "median_s": 0.09938956900000001,
+          "min_s": 0.099187199,
+          "seconds": [
+            0.099187199,
+            0.099781506,
+            0.099287185,
+            0.099590476,
+            0.099268871,
+            0.099403024,
+            0.099376114,
+            0.099739997
+          ]
+        },
+        "final": {
+          "mad_s": 0.00023642450000000564,
+          "max_s": 0.099655037,
+          "median_s": 0.0991759465,
+          "min_s": 0.098644557,
+          "seconds": [
+            0.09945958,
+            0.098986731,
+            0.099655037,
+            0.098644557,
+            0.099052785,
+            0.099207596,
+            0.099597921,
+            0.099144297
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "geometry",
+        "molecule": "metal",
+        "name": "metal_geometry",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.003929646332896,
+      "final_calculations_per_second": 3045.6802731407493,
+      "paired_bootstrap95_ratio": [
+        0.9975778784045644,
+        1.0077537510335495
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 13066240,
+          "median_process_cpu_s": 0.17234100000000002,
+          "median_process_peak_rss_bytes": 12963840.0,
+          "median_process_wall_s": 0.17246581100000002
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 13008896,
+          "median_process_cpu_s": 0.1717885,
+          "median_process_peak_rss_bytes": 12982272.0,
+          "median_process_wall_s": 0.1719357635
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0002275880000000008,
+          "max_s": 0.16581212,
+          "median_s": 0.1648120545,
+          "min_s": 0.164278456,
+          "seconds": [
+            0.164278456,
+            0.16581212,
+            0.164779087,
+            0.164576487,
+            0.164845022,
+            0.165031663,
+            0.164773597,
+            0.165534268
+          ]
+        },
+        "final": {
+          "mad_s": 0.00035174150000000237,
+          "max_s": 0.167017628,
+          "median_s": 0.1641669365,
+          "min_s": 0.163680151,
+          "seconds": [
+            0.164837949,
+            0.164011263,
+            0.16419003,
+            0.164143843,
+            0.163680151,
+            0.163950239,
+            0.167017628,
+            0.165303014
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "combined",
+        "molecule": "metal",
+        "name": "metal_combined",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9979345546225721,
+      "final_calculations_per_second": 117.40087747059434,
+      "paired_bootstrap95_ratio": [
+        0.9945860110692701,
+        1.0008452382683317
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 12652544,
+          "median_process_cpu_s": 0.202195,
+          "median_process_peak_rss_bytes": 12496896.0,
+          "median_process_wall_s": 0.202327431
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 12574720,
+          "median_process_cpu_s": 0.2026735,
+          "median_process_peak_rss_bytes": 12511232.0,
+          "median_process_wall_s": 0.20282614399999999
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0003101384999999873,
+          "max_s": 0.170825209,
+          "median_s": 0.170004616,
+          "min_s": 0.169540653,
+          "seconds": [
+            0.169540653,
+            0.170825209,
+            0.169978177,
+            0.170045213,
+            0.169716995,
+            0.16967196,
+            0.170031055,
+            0.170823547
+          ]
+        },
+        "final": {
+          "mad_s": 0.00013003500000000057,
+          "max_s": 0.171730222,
+          "median_s": 0.170356478,
+          "min_s": 0.170170128,
+          "seconds": [
+            0.170223748,
+            0.171730222,
+            0.171320541,
+            0.170422512,
+            0.170170128,
+            0.170287098,
+            0.170483818,
+            0.170290444
+          ]
+        }
+      },
+      "task": {
+        "count": 20,
+        "kind": "integrated",
+        "mode": "certified",
+        "molecule": "metal",
+        "name": "metal_certified",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 0.9838454344917622,
+      "final_calculations_per_second": 7979.663540199914,
+      "paired_bootstrap95_ratio": [
+        0.9783649909378338,
+        0.9891893440760985
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 10047488,
+          "median_process_cpu_s": 0.06695000000000001,
+          "median_process_peak_rss_bytes": 9975808.0,
+          "median_process_wall_s": 0.06708689649999999
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 10051584,
+          "median_process_cpu_s": 0.067995,
+          "median_process_peak_rss_bytes": 9967616.0,
+          "median_process_wall_s": 0.068109004
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00018430650000000187,
+          "max_s": 0.062075225,
+          "median_s": 0.06164705,
+          "min_s": 0.061373516,
+          "seconds": [
+            0.062075225,
+            0.061373516,
+            0.061536422,
+            0.061634186,
+            0.061659914,
+            0.062035611,
+            0.06170565,
+            0.061389065
+          ]
+        },
+        "final": {
+          "mad_s": 9.768900000000497e-05,
+          "max_s": 0.063144476,
+          "median_s": 0.0626592835,
+          "min_s": 0.062480227,
+          "seconds": [
+            0.062621573,
+            0.063144476,
+            0.062480227,
+            0.062696994,
+            0.06255121,
+            0.062713586,
+            0.062531253,
+            0.062746588
+          ]
+        }
+      },
+      "task": {
+        "count": 500,
+        "kind": "integrated",
+        "mode": "aggregation",
+        "molecule": "metal",
+        "name": "metal_aggregation",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.004060918209448,
+      "final_calculations_per_second": 3100.9569152823306,
+      "paired_bootstrap95_ratio": [
+        1.0020786528442944,
+        1.0066016203936012
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 16449536,
+          "median_process_cpu_s": 0.5395335,
+          "median_process_peak_rss_bytes": 16390144.0,
+          "median_process_wall_s": 0.5397090365
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 16453632,
+          "median_process_cpu_s": 0.537383,
+          "median_process_peak_rss_bytes": 16377856.0,
+          "median_process_wall_s": 0.5375544290000001
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0006073675000000112,
+          "max_s": 0.519400094,
+          "median_s": 0.5180650725,
+          "min_s": 0.517436971,
+          "seconds": [
+            0.517811696,
+            0.517436971,
+            0.517478439,
+            0.519400094,
+            0.519223461,
+            0.517548841,
+            0.518318449,
+            0.519375998
+          ]
+        },
+        "final": {
+          "mad_s": 0.000838276500000068,
+          "max_s": 0.518405492,
+          "median_s": 0.5159697615000001,
+          "min_s": 0.514899698,
+          "seconds": [
+            0.51515546,
+            0.514899698,
+            0.51510751,
+            0.516333645,
+            0.516081071,
+            0.516859274,
+            0.518405492,
+            0.515858452
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 1
+      }
+    },
+    {
+      "baseline_over_final": 1.0030734245603563,
+      "final_calculations_per_second": 5799.2254260935115,
+      "paired_bootstrap95_ratio": [
+        0.9973428268646648,
+        1.0066066515232275
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 19550208,
+          "median_process_cpu_s": 0.554498,
+          "median_process_peak_rss_bytes": 19271680.0,
+          "median_process_wall_s": 0.291835509
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 19869696,
+          "median_process_cpu_s": 0.552333,
+          "median_process_peak_rss_bytes": 19292160.0,
+          "median_process_wall_s": 0.2911386085
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.0005870590000000009,
+          "max_s": 0.283921889,
+          "median_s": 0.276746869,
+          "min_s": 0.275751432,
+          "seconds": [
+            0.275823417,
+            0.275751432,
+            0.275879443,
+            0.276924518,
+            0.27656922,
+            0.277053561,
+            0.277007324,
+            0.283921889
+          ]
+        },
+        "final": {
+          "mad_s": 0.0006801840000000281,
+          "max_s": 0.510665605,
+          "median_s": 0.27589891450000004,
+          "min_s": 0.27384646,
+          "seconds": [
+            0.510665605,
+            0.27384646,
+            0.275729661,
+            0.276078407,
+            0.275506962,
+            0.274930499,
+            0.277160743,
+            0.276068168
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 2
+      }
+    },
+    {
+      "baseline_over_final": 1.0054034165676735,
+      "final_calculations_per_second": 10525.679089760586,
+      "paired_bootstrap95_ratio": [
+        1.0019122741005901,
+        1.0092454916220424
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 25219072,
+          "median_process_cpu_s": 0.5787599999999999,
+          "median_process_peak_rss_bytes": 25141248.0,
+          "median_process_wall_s": 0.1655967815
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 25939968,
+          "median_process_cpu_s": 0.5752485,
+          "median_process_peak_rss_bytes": 25141248.0,
+          "median_process_wall_s": 0.16501318799999998
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00034007499999998136,
+          "max_s": 0.153178979,
+          "median_s": 0.15283056350000002,
+          "min_s": 0.1522065,
+          "seconds": [
+            0.152823941,
+            0.153178979,
+            0.152837186,
+            0.152963054,
+            0.1522065,
+            0.153162298,
+            0.152384055,
+            0.152451852
+          ]
+        },
+        "final": {
+          "mad_s": 0.00041988499999999485,
+          "max_s": 0.153758379,
+          "median_s": 0.1520091945,
+          "min_s": 0.151161935,
+          "seconds": [
+            0.152047712,
+            0.153758379,
+            0.152187054,
+            0.152671105,
+            0.151970677,
+            0.151331365,
+            0.151161935,
+            0.151968533
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 4
+      }
+    },
+    {
+      "baseline_over_final": 1.0016926336892704,
+      "final_calculations_per_second": 13054.464355317456,
+      "paired_bootstrap95_ratio": [
+        0.9968302518320858,
+        1.0108331014232208
+      ],
+      "process_resources": {
+        "baseline": {
+          "max_process_peak_rss_bytes": 31637504,
+          "median_process_cpu_s": 0.609383,
+          "median_process_peak_rss_bytes": 31473664.0,
+          "median_process_wall_s": 0.1356588665
+        },
+        "final": {
+          "max_process_peak_rss_bytes": 31887360,
+          "median_process_cpu_s": 0.6061435,
+          "median_process_peak_rss_bytes": 31574016.0,
+          "median_process_wall_s": 0.135323681
+        }
+      },
+      "stats": {
+        "baseline": {
+          "mad_s": 0.00027792200000000683,
+          "max_s": 0.130139986,
+          "median_s": 0.12277089050000001,
+          "min_s": 0.122355314,
+          "seconds": [
+            0.123380773,
+            0.122488024,
+            0.130139986,
+            0.122993555,
+            0.122355314,
+            0.122497913,
+            0.122737964,
+            0.122803817
+          ]
+        },
+        "final": {
+          "mad_s": 0.0006073725000000016,
+          "max_s": 0.128374285,
+          "median_s": 0.1225634355,
+          "min_s": 0.121738554,
+          "seconds": [
+            0.121738554,
+            0.122882475,
+            0.12269888,
+            0.122427991,
+            0.121807675,
+            0.12190658,
+            0.123121325,
+            0.128374285
+          ]
+        }
+      },
+      "task": {
+        "count": 50,
+        "kind": "integrated",
+        "mode": "batch",
+        "molecule": "metal",
+        "name": "metal_batch",
+        "threads": 6
+      }
+    }
+  ],
+  "scope": "user-confirmed controlled timing with measured quiet endpoints",
+  "seed": 20261130
+}

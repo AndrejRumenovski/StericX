@@ -180,3 +180,47 @@ other gate bindings; a lock-preserving build changes no production dependencies.
 Twelve preflight and 108 diagnostic executions reproduce all per-tool admitted
 outputs. Both quiet endpoints fail; no controlled/default-workflow claim follows.
 The full requirement audit keeps phase 19 pending and preserves all other limits.
+
+
+2026-12-07 — Explicit quiet-window authorization and campaign closure.
+The user authorized proceeding, closing unnecessary processes if needed and
+pausing Warp. Used reversible individual SIGSTOP/SIGCONT with a detached
+900-second watchdog for the Warp GUI and two Discord GUI processes. Kept the
+terminal command runner, shells, agent and system services running. No kills.
+Initial readiness failed on 0.1828 I/O-wait cores; preserved it and waited for
+activity to settle. The original host thresholds remained unchanged.
+
+The 504-execution native suite and 108-execution external suite both completed,
+with all four pre/post gates passing and every scientific output check passing.
+No trials were removed. Native six-thread legacy throughput was 34,106.1 files/s;
+original/final paired time ratio 1.0080 [0.9803,1.0283]. No clear parser latency
+improvement: the allocation savings remain the justified optimization. Warmed
+Morfeus/Rust ratios were 101.77×/110.67× for one/six workers; corresponding
+common-point DBSTEP-kernel workflow ratios were 95.30×/99.99×. These are the
+specified twelve-conformer, three-radius workflows, not default-API or DFT ratios.
+
+Released the guard after the external postflight. All three exact identities
+resumed at 19:54:31 UTC and were independently verified running at 19:54:36 UTC.
+Guard implementation committed separately as 58aac1e1. Recorded environment,
+affinities, governors, plan, source snapshot, failed readiness and restoration.
+
+The closing audit checked all 168 production/test/example files plus two root
+Cargo files against the preceding seal, all earlier evidence receipts and three
+archives, every benchmark binding and raw stream/resource hash. An initial audit
+assertion incorrectly expected 168 including the two Cargo files; corrected the
+count to 170, preserving the rejected controller and error. No data or acceptance
+criterion changed. New immutable timing bundles contain 1,469 compact and 2,473
+full local diagnostic files, with complete reread/hash verification. The earlier
+ordinary-load timing and scientific failures remain intact.
+
+Final reports now close phase 19 and all feasible success criteria. General
+predictive superiority, complete conformer/spin searches, minima/solution free
+energies and genuinely untouched external transfer remain unestablished. The
+final source seal follows all report edits; final documentation/evidence commits
+are discoverable in Git history without recursive embedded commit IDs.
+
+Fresh final preservation re-hashed 494 original protected files, 7,464 molecular
+inputs and all thirteen historical lanes containing 128,021 rows. Inputs/history
+remain unchanged; only the five already documented additive source/binding edits
+differ from the original baseline. The complete new receipt equals the prior
+preservation receipt exactly. Report links and Git whitespace checks pass.

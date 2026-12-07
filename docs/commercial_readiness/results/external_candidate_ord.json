@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "source": "https://github.com/open-reaction-database/ord-data/tree/main/data/80",
+  "download": "https://media.githubusercontent.com/media/open-reaction-database/ord-data/main/data/80/ord_dataset-805ad863feef48579d95d86a728035f4.parquet",
+  "bytes": 5160876,
+  "sha256": "bef283c5a5cd746d62b86fe97c0924686d9fc3580d05453015fe935bc3c2a531",
+  "expected_lfs_sha256": "bef283c5a5cd746d62b86fe97c0924686d9fc3580d05453015fe935bc3c2a531",
+  "rows": 50688,
+  "unique_reaction_ids": 50688,
+  "null_reaction_ids": 0,
+  "schema": "reaction_id: string not null\nreaction: binary not null\n-- schema metadata --\nord.schema_version: '1'\nord.name: 'High-throughput exploration of 50,688 Pd-, Ni- and Cu-catalyse' + 26\nord.description: '50,688 C\u2013N coupling reactions between 2 amines and 4 ' + 470\nord.dataset_id: 'ord_dataset-805ad863feef48579d95d86a728035f4'",
+  "metadata": {
+    "ord.schema_version": "1",
+    "ord.name": "High-throughput exploration of 50,688 Pd-, Ni- and Cu-catalysed C\u2013N coupling reactions",
+    "ord.description": "50,688 C\u2013N coupling reactions between 2 amines and 4 aryl halides were studied in a series of ultra-HTE screens using a 1536-well plate format. Catalyst (33 unique), ligand (164 unique), base (17 unique) and temperature were varied across Pd, Ni and Cu catalytic systems in diglyme, DMSO, and binary solvent mixtures. Assay yields were determined by UPLC-MS. Reactions were performed by the Cernak group at the University of Michigan, Ann Arbor, MI, and the publication is available at https://doi.org/10.1021/jacs.6c05959.",
+    "ord.dataset_id": "ord_dataset-805ad863feef48579d95d86a728035f4"
+  },
+  "pyarrow_version": "26.0.1",
+  "scope": "Read-only file and identity audit; binary ORD reaction messages not decoded here; no chemical structure/quantum provenance validation and no model fitting. Separate reaction domain, not a Sonogashira rate replication. Dataset stays outside distribution candidates.",
+  "access_failures": [
+    "PMC browser challenge",
+    "4TU browser extraction unavailable",
+    "Zenodo browser extraction unavailable"
+  ]
+}

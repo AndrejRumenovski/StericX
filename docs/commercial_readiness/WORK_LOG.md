@@ -110,3 +110,18 @@
 
 Completion is assessed in `FINAL_REPORT.md` after implementation and verification;
 this log is not a declaration of readiness.
+
+## 2026-12-07 — Locked electronic ablation and external-data feasibility
+
+- Committed protocol `a818928a` before fitting. Reproduced all 1,170 predictions
+  across full electronic, three-feature steric and covariate-only controls with
+  zero difference. Ran all seven subsets, covariate removal, fixed-alpha and
+  sixteen whole-ligand deletion sensitivities; all results retained.
+- HOMO is the dominant ligand signal; removing the substrate covariate harms
+  performance. Two benzyl-ligand deletions raise RMSE to about 1.4. No reaction
+  prediction capability or significance claim is promoted into production.
+- Added `EXPERIMENTAL_EVIDENCE.md` with original negative outcomes and mapping/
+  stereochemistry limitations. Located and locally verified a new public ORD
+  C–N dataset: 50,688 unique IDs, source LFS hash matches. This is a file/identity
+  feasibility audit, not a chemical mapping or external prediction validation.
+  Source terms retained; dataset excluded from candidate distributions.

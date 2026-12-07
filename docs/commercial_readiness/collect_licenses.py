@@ -77,10 +77,11 @@ def main():
                 sections.append("\n")
             packages[identity] = row
         destination = ROOT / (
-            "python/THIRD_PARTY_NOTICES.txt"
+            "python/licenses/THIRD_PARTY_NOTICES.txt"
             if name == "python"
             else "THIRD_PARTY_NOTICES.txt"
         )
+        destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text("".join(sections))
         graphs[name]["notices"] = dict(
             path=str(destination.relative_to(ROOT)),
@@ -88,7 +89,7 @@ def main():
         )
     # Exact copies permit Python's metadata to use project-relative paths.
     for name in ["LICENSE-MIT", "LICENSE-APACHE"]:
-        (ROOT / "python" / name).write_bytes((ROOT / name).read_bytes())
+        (ROOT / "python/licenses" / name).write_bytes((ROOT / name).read_bytes())
     report = dict(
         scope=(
             "Declared cached-package licenses/texts; "

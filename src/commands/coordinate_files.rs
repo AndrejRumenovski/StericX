@@ -87,10 +87,11 @@ mod tests {
     fn special_coordinate_files_fail_instead_of_blocking_on_read() {
         let root = crate::test_support::temporary_directory("coordinate_special");
         std::fs::create_dir_all(&root).unwrap();
-        let socket = std::os::unix::net::UnixListener::bind(root.join("special.xyz")).unwrap();
+        // A device is nonregular without Unix sockets' short pathname limit,
+        // which can be exceeded by macOS's normal temporary-directory prefix.
+        std::os::unix::fs::symlink("/dev/null", root.join("special.xyz")).unwrap();
         let error = collect(&root, &["xyz".into()], &mut Vec::new()).unwrap_err();
         assert!(error.to_string().contains("not a regular file"));
-        drop(socket);
         std::fs::remove_dir_all(root).unwrap();
     }
 }

@@ -44,10 +44,11 @@ def main():
             selected = [p for p in members if p.endswith("/licenses/" + filename)]
             assert len(selected) == 1, (filename, selected)
             assert (
-                archive.read(selected[0]) == (ROOT / "python" / filename).read_bytes()
+                archive.read(selected[0])
+                == (ROOT / "python/licenses" / filename).read_bytes()
             )
         for filename in ["LICENSE-MIT", "LICENSE-APACHE"]:
-            assert (ROOT / "python" / filename).read_bytes() == (
+            assert (ROOT / "python/licenses" / filename).read_bytes() == (
                 ROOT / filename
             ).read_bytes()
         assert any(p.endswith(".cyclonedx.json") for p in members)

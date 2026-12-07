@@ -1,0 +1,191 @@
+{
+  "assumptions": {
+    "baseline_hours": 1.0,
+    "allocated_cores": 1,
+    "cost_per_core_hour": 0.05,
+    "integration_hours": 8.0,
+    "engineering_hourly_cost": 100.0
+  },
+  "currency": "Arbitrary consistent currency units; no market-rate lookup",
+  "formula": "T_new = T_old * (1 - f + f/s)",
+  "historical_speed_scope": "110.67 is the retained matched Morfeus finite-grid workflow ratio, not a portable customer speed assumption",
+  "limitations": "Same scientific work, unchanged other stages and allocated cores; no overlap, scaling penalty, licensing/support or migration risk priced",
+  "scenarios": [
+    {
+      "label": "descriptor_dominated",
+      "accelerated_fraction": 0.9,
+      "subtask_speed_ratio": 1.0,
+      "new_wall_hours": 1.0,
+      "workflow_speed_ratio": 1.0,
+      "saved_allocated_core_hours": 0.0,
+      "hypothetical_compute_saving": 0.0,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": null
+    },
+    {
+      "label": "descriptor_dominated",
+      "accelerated_fraction": 0.9,
+      "subtask_speed_ratio": 2.0,
+      "new_wall_hours": 0.55,
+      "workflow_speed_ratio": 1.8181818181818181,
+      "saved_allocated_core_hours": 0.44999999999999996,
+      "hypothetical_compute_saving": 0.0225,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 35555.555555555555
+    },
+    {
+      "label": "descriptor_dominated",
+      "accelerated_fraction": 0.9,
+      "subtask_speed_ratio": 10.0,
+      "new_wall_hours": 0.18999999999999997,
+      "workflow_speed_ratio": 5.2631578947368425,
+      "saved_allocated_core_hours": 0.81,
+      "hypothetical_compute_saving": 0.04050000000000001,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 19753.086419753083
+    },
+    {
+      "label": "descriptor_dominated",
+      "accelerated_fraction": 0.9,
+      "subtask_speed_ratio": 110.67,
+      "new_wall_hours": 0.10813228517213334,
+      "workflow_speed_ratio": 9.247931812484333,
+      "saved_allocated_core_hours": 0.8918677148278666,
+      "hypothetical_compute_saving": 0.044593385741393335,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 17939.880246801007
+    },
+    {
+      "label": "quantum_chemistry_dominated",
+      "accelerated_fraction": 0.01,
+      "subtask_speed_ratio": 1.0,
+      "new_wall_hours": 1.0,
+      "workflow_speed_ratio": 1.0,
+      "saved_allocated_core_hours": 0.0,
+      "hypothetical_compute_saving": 0.0,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": null
+    },
+    {
+      "label": "quantum_chemistry_dominated",
+      "accelerated_fraction": 0.01,
+      "subtask_speed_ratio": 2.0,
+      "new_wall_hours": 0.995,
+      "workflow_speed_ratio": 1.0050251256281406,
+      "saved_allocated_core_hours": 0.0050000000000000044,
+      "hypothetical_compute_saving": 0.0002500000000000002,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 3199999.999999997
+    },
+    {
+      "label": "quantum_chemistry_dominated",
+      "accelerated_fraction": 0.01,
+      "subtask_speed_ratio": 10.0,
+      "new_wall_hours": 0.991,
+      "workflow_speed_ratio": 1.0090817356205852,
+      "saved_allocated_core_hours": 0.009000000000000008,
+      "hypothetical_compute_saving": 0.0004500000000000004,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 1777777.7777777761
+    },
+    {
+      "label": "quantum_chemistry_dominated",
+      "accelerated_fraction": 0.01,
+      "subtask_speed_ratio": 110.67,
+      "new_wall_hours": 0.9900903587241348,
+      "workflow_speed_ratio": 1.0100088251426216,
+      "saved_allocated_core_hours": 0.009909641275865244,
+      "hypothetical_compute_saving": 0.0004954820637932622,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 1614589.222212081
+    },
+    {
+      "label": "disk_io_dominated",
+      "accelerated_fraction": 0.1,
+      "subtask_speed_ratio": 1.0,
+      "new_wall_hours": 1.0,
+      "workflow_speed_ratio": 1.0,
+      "saved_allocated_core_hours": 0.0,
+      "hypothetical_compute_saving": 0.0,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": null
+    },
+    {
+      "label": "disk_io_dominated",
+      "accelerated_fraction": 0.1,
+      "subtask_speed_ratio": 2.0,
+      "new_wall_hours": 0.9500000000000001,
+      "workflow_speed_ratio": 1.0526315789473684,
+      "saved_allocated_core_hours": 0.04999999999999993,
+      "hypothetical_compute_saving": 0.002499999999999997,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 320000.0000000004
+    },
+    {
+      "label": "disk_io_dominated",
+      "accelerated_fraction": 0.1,
+      "subtask_speed_ratio": 10.0,
+      "new_wall_hours": 0.91,
+      "workflow_speed_ratio": 1.0989010989010988,
+      "saved_allocated_core_hours": 0.08999999999999997,
+      "hypothetical_compute_saving": 0.004499999999999999,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 177777.77777777784
+    },
+    {
+      "label": "disk_io_dominated",
+      "accelerated_fraction": 0.1,
+      "subtask_speed_ratio": 110.67,
+      "new_wall_hours": 0.9009035872413482,
+      "workflow_speed_ratio": 1.1099966901698042,
+      "saved_allocated_core_hours": 0.09909641275865178,
+      "hypothetical_compute_saving": 0.004954820637932589,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 161458.92222120918
+    },
+    {
+      "label": "python_transport_dominated",
+      "accelerated_fraction": 0.3,
+      "subtask_speed_ratio": 1.0,
+      "new_wall_hours": 1.0,
+      "workflow_speed_ratio": 1.0,
+      "saved_allocated_core_hours": 0.0,
+      "hypothetical_compute_saving": 0.0,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": null
+    },
+    {
+      "label": "python_transport_dominated",
+      "accelerated_fraction": 0.3,
+      "subtask_speed_ratio": 2.0,
+      "new_wall_hours": 0.85,
+      "workflow_speed_ratio": 1.1764705882352942,
+      "saved_allocated_core_hours": 0.15000000000000002,
+      "hypothetical_compute_saving": 0.0075000000000000015,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 106666.66666666664
+    },
+    {
+      "label": "python_transport_dominated",
+      "accelerated_fraction": 0.3,
+      "subtask_speed_ratio": 10.0,
+      "new_wall_hours": 0.73,
+      "workflow_speed_ratio": 1.36986301369863,
+      "saved_allocated_core_hours": 0.27,
+      "hypothetical_compute_saving": 0.013500000000000002,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 59259.259259259255
+    },
+    {
+      "label": "python_transport_dominated",
+      "accelerated_fraction": 0.3,
+      "subtask_speed_ratio": 110.67,
+      "new_wall_hours": 0.7027107617240445,
+      "workflow_speed_ratio": 1.4230606025537167,
+      "saved_allocated_core_hours": 0.29728923827595555,
+      "hypothetical_compute_saving": 0.014864461913797778,
+      "hypothetical_integration_cost": 800.0,
+      "compute_only_break_even_batches": 53819.640740403025
+    }
+  ]
+}

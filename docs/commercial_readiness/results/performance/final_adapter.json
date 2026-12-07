@@ -1,0 +1,628 @@
+{
+  "complete": true,
+  "scope": "Ordinary-host diagnostics; accepted bounded buffer",
+  "runs": [
+    {
+      "name": "evaluation_0",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/commercial_readiness/evaluation/evaluate.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/evaluation_0",
+        "--threads",
+        "1",
+        "--chunk-size",
+        "128"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "report_schema_version": 1,
+        "complete": true,
+        "started_utc": "2026-12-07T22:36:56.858098+00:00",
+        "input_path": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "stericx_version": "0.4.0rc1",
+        "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+        "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "logical_cpus": 12,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "settings": {
+          "threads": 1,
+          "chunk_size": 128,
+          "max_record_bytes": 16777216,
+          "scientific_settings": "explicit in each input request and successful result"
+        },
+        "records_written": 100000,
+        "ok_records": 100000,
+        "failed_records": 0,
+        "unmet_tolerance_records": 0,
+        "unique_molecules": null,
+        "uniqueness_note": "record counts are calculations; no molecular deduplication",
+        "chunk_count": 782,
+        "memory_samples": [
+          {
+            "records_written": 128,
+            "current_rss_bytes": 34643968,
+            "peak_rss_bytes": 34435072
+          },
+          {
+            "records_written": 256,
+            "current_rss_bytes": 35016704,
+            "peak_rss_bytes": 34697216
+          },
+          {
+            "records_written": 512,
+            "current_rss_bytes": 35049472,
+            "peak_rss_bytes": 34697216
+          },
+          {
+            "records_written": 1024,
+            "current_rss_bytes": 35094528,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 2048,
+            "current_rss_bytes": 35164160,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 4096,
+            "current_rss_bytes": 35213312,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 8192,
+            "current_rss_bytes": 35250176,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 16384,
+            "current_rss_bytes": 35270656,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 32768,
+            "current_rss_bytes": 35278848,
+            "peak_rss_bytes": 34828288
+          },
+          {
+            "records_written": 65536,
+            "current_rss_bytes": 35295232,
+            "peak_rss_bytes": 34828288
+          }
+        ],
+        "engine_and_transport_wall_seconds": 14.935882029983986,
+        "serialization_and_write_wall_seconds": 14.859617918960794,
+        "chunk_engine_latency_min_seconds": 0.005100461999973049,
+        "chunk_engine_latency_max_seconds": 0.02293652800108248,
+        "controller_sha256": "42c562340998b98220205b4924c6dedc275d5d0fcae12b7d65ea509e73122ff2",
+        "native_sha256": "4e16f9987609da5ddeda4171459778872bebfe3a147e1cf85d89c4fb71a0ff22",
+        "wall_seconds": 31.379637816000468,
+        "process_cpu_seconds": 20.198116213000002,
+        "peak_rss_bytes": 34828288,
+        "final_current_rss_bytes": 35311616,
+        "records_per_second": 3186.7799299139783,
+        "consumed_input_sha256": "b9889c7d3e82a0e2a3ab775233ca70a1d866f017391007af6d32a13ab16f1d17",
+        "written_output_sha256": "cf8e585b471fd9ee2c3aa50c93c6eca587b945cb15d319e8637f52274711124c",
+        "chunk_engine_latency_mean_seconds": 0.019099593388726323,
+        "timing_scope": "warm import; includes local input/output and API transport; no fsync"
+      }
+    },
+    {
+      "name": "evaluation_1",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/commercial_readiness/evaluation/evaluate.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/evaluation_1",
+        "--threads",
+        "1",
+        "--chunk-size",
+        "128"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "report_schema_version": 1,
+        "complete": true,
+        "started_utc": "2026-12-07T22:37:28.288565+00:00",
+        "input_path": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "stericx_version": "0.4.0rc1",
+        "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+        "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "logical_cpus": 12,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "settings": {
+          "threads": 1,
+          "chunk_size": 128,
+          "max_record_bytes": 16777216,
+          "scientific_settings": "explicit in each input request and successful result"
+        },
+        "records_written": 100000,
+        "ok_records": 100000,
+        "failed_records": 0,
+        "unmet_tolerance_records": 0,
+        "unique_molecules": null,
+        "uniqueness_note": "record counts are calculations; no molecular deduplication",
+        "chunk_count": 782,
+        "memory_samples": [
+          {
+            "records_written": 128,
+            "current_rss_bytes": 34566144,
+            "peak_rss_bytes": 34316288
+          },
+          {
+            "records_written": 256,
+            "current_rss_bytes": 34938880,
+            "peak_rss_bytes": 34578432
+          },
+          {
+            "records_written": 512,
+            "current_rss_bytes": 34967552,
+            "peak_rss_bytes": 34578432
+          },
+          {
+            "records_written": 1024,
+            "current_rss_bytes": 35012608,
+            "peak_rss_bytes": 34578432
+          },
+          {
+            "records_written": 2048,
+            "current_rss_bytes": 35082240,
+            "peak_rss_bytes": 34709504
+          },
+          {
+            "records_written": 4096,
+            "current_rss_bytes": 35143680,
+            "peak_rss_bytes": 34709504
+          },
+          {
+            "records_written": 8192,
+            "current_rss_bytes": 35188736,
+            "peak_rss_bytes": 34709504
+          },
+          {
+            "records_written": 16384,
+            "current_rss_bytes": 35205120,
+            "peak_rss_bytes": 34709504
+          },
+          {
+            "records_written": 32768,
+            "current_rss_bytes": 35213312,
+            "peak_rss_bytes": 34709504
+          },
+          {
+            "records_written": 65536,
+            "current_rss_bytes": 35229696,
+            "peak_rss_bytes": 34709504
+          }
+        ],
+        "engine_and_transport_wall_seconds": 14.879544943989458,
+        "serialization_and_write_wall_seconds": 7.680558705018484,
+        "chunk_engine_latency_min_seconds": 0.0048944249992928235,
+        "chunk_engine_latency_max_seconds": 0.02527713999916159,
+        "controller_sha256": "42c562340998b98220205b4924c6dedc275d5d0fcae12b7d65ea509e73122ff2",
+        "native_sha256": "4e16f9987609da5ddeda4171459778872bebfe3a147e1cf85d89c4fb71a0ff22",
+        "wall_seconds": 24.088270906000616,
+        "process_cpu_seconds": 20.121842427,
+        "peak_rss_bytes": 34709504,
+        "final_current_rss_bytes": 35237888,
+        "records_per_second": 4151.3980140056065,
+        "consumed_input_sha256": "b9889c7d3e82a0e2a3ab775233ca70a1d866f017391007af6d32a13ab16f1d17",
+        "written_output_sha256": "cf8e585b471fd9ee2c3aa50c93c6eca587b945cb15d319e8637f52274711124c",
+        "chunk_engine_latency_mean_seconds": 0.019027551079270406,
+        "timing_scope": "warm import; includes local input/output and API transport; no fsync"
+      }
+    },
+    {
+      "name": "evaluation_2",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/commercial_readiness/evaluation/evaluate.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/evaluation_2",
+        "--threads",
+        "1",
+        "--chunk-size",
+        "128"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "report_schema_version": 1,
+        "complete": true,
+        "started_utc": "2026-12-07T22:37:52.444012+00:00",
+        "input_path": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_100000.jsonl",
+        "stericx_version": "0.4.0rc1",
+        "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+        "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "logical_cpus": 12,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "settings": {
+          "threads": 1,
+          "chunk_size": 128,
+          "max_record_bytes": 16777216,
+          "scientific_settings": "explicit in each input request and successful result"
+        },
+        "records_written": 100000,
+        "ok_records": 100000,
+        "failed_records": 0,
+        "unmet_tolerance_records": 0,
+        "unique_molecules": null,
+        "uniqueness_note": "record counts are calculations; no molecular deduplication",
+        "chunk_count": 782,
+        "memory_samples": [
+          {
+            "records_written": 128,
+            "current_rss_bytes": 34635776,
+            "peak_rss_bytes": 34197504
+          },
+          {
+            "records_written": 256,
+            "current_rss_bytes": 31244288,
+            "peak_rss_bytes": 34590720
+          },
+          {
+            "records_written": 512,
+            "current_rss_bytes": 35037184,
+            "peak_rss_bytes": 34742272
+          },
+          {
+            "records_written": 1024,
+            "current_rss_bytes": 31539200,
+            "peak_rss_bytes": 34742272
+          },
+          {
+            "records_written": 2048,
+            "current_rss_bytes": 35135488,
+            "peak_rss_bytes": 34902016
+          },
+          {
+            "records_written": 4096,
+            "current_rss_bytes": 35135488,
+            "peak_rss_bytes": 34902016
+          },
+          {
+            "records_written": 8192,
+            "current_rss_bytes": 31563776,
+            "peak_rss_bytes": 34922496
+          },
+          {
+            "records_written": 16384,
+            "current_rss_bytes": 35180544,
+            "peak_rss_bytes": 35106816
+          },
+          {
+            "records_written": 32768,
+            "current_rss_bytes": 31633408,
+            "peak_rss_bytes": 35106816
+          },
+          {
+            "records_written": 65536,
+            "current_rss_bytes": 31731712,
+            "peak_rss_bytes": 35106816
+          }
+        ],
+        "engine_and_transport_wall_seconds": 15.738456387989572,
+        "serialization_and_write_wall_seconds": 7.684648997003023,
+        "chunk_engine_latency_min_seconds": 0.00572145099977206,
+        "chunk_engine_latency_max_seconds": 0.023902695000288077,
+        "controller_sha256": "42c562340998b98220205b4924c6dedc275d5d0fcae12b7d65ea509e73122ff2",
+        "native_sha256": "4e16f9987609da5ddeda4171459778872bebfe3a147e1cf85d89c4fb71a0ff22",
+        "wall_seconds": 24.924845919998916,
+        "process_cpu_seconds": 20.930001457,
+        "peak_rss_bytes": 35106816,
+        "final_current_rss_bytes": 31600640,
+        "records_per_second": 4012.0609098635646,
+        "consumed_input_sha256": "b9889c7d3e82a0e2a3ab775233ca70a1d866f017391007af6d32a13ab16f1d17",
+        "written_output_sha256": "cf8e585b471fd9ee2c3aa50c93c6eca587b945cb15d319e8637f52274711124c",
+        "chunk_engine_latency_mean_seconds": 0.02012590330944958,
+        "timing_scope": "warm import; includes local input/output and API transport; no fsync"
+      }
+    },
+    {
+      "name": "python_profile",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/envs/production_security/bin/python",
+        "-m",
+        "cProfile",
+        "-o",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/python.pstats",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/commercial_readiness/evaluation/evaluate.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_10000.jsonl",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/profile_data",
+        "--threads",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "report_schema_version": 1,
+        "complete": true,
+        "started_utc": "2026-12-07T22:38:17.450828+00:00",
+        "input_path": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_measure_v1/inputs/mixed_10000.jsonl",
+        "stericx_version": "0.4.0rc1",
+        "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+        "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "logical_cpus": 12,
+        "cpu_affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "settings": {
+          "threads": 1,
+          "chunk_size": 128,
+          "max_record_bytes": 16777216,
+          "scientific_settings": "explicit in each input request and successful result"
+        },
+        "records_written": 10000,
+        "ok_records": 10000,
+        "failed_records": 0,
+        "unmet_tolerance_records": 0,
+        "unique_molecules": null,
+        "uniqueness_note": "record counts are calculations; no molecular deduplication",
+        "chunk_count": 79,
+        "memory_samples": [
+          {
+            "records_written": 128,
+            "current_rss_bytes": 35704832,
+            "peak_rss_bytes": 35409920
+          },
+          {
+            "records_written": 256,
+            "current_rss_bytes": 36106240,
+            "peak_rss_bytes": 35803136
+          },
+          {
+            "records_written": 512,
+            "current_rss_bytes": 36122624,
+            "peak_rss_bytes": 35803136
+          },
+          {
+            "records_written": 1024,
+            "current_rss_bytes": 36163584,
+            "peak_rss_bytes": 35803136
+          },
+          {
+            "records_written": 2048,
+            "current_rss_bytes": 36229120,
+            "peak_rss_bytes": 35803136
+          },
+          {
+            "records_written": 4096,
+            "current_rss_bytes": 36282368,
+            "peak_rss_bytes": 35934208
+          },
+          {
+            "records_written": 8192,
+            "current_rss_bytes": 36294656,
+            "peak_rss_bytes": 35934208
+          }
+        ],
+        "engine_and_transport_wall_seconds": 1.4941909730041516,
+        "serialization_and_write_wall_seconds": 0.4862943350090063,
+        "chunk_engine_latency_min_seconds": 0.002946401000372134,
+        "chunk_engine_latency_max_seconds": 0.02351007600009325,
+        "controller_sha256": "42c562340998b98220205b4924c6dedc275d5d0fcae12b7d65ea509e73122ff2",
+        "native_sha256": "4e16f9987609da5ddeda4171459778872bebfe3a147e1cf85d89c4fb71a0ff22",
+        "wall_seconds": 2.1909174230004282,
+        "process_cpu_seconds": 2.092617449,
+        "peak_rss_bytes": 35934208,
+        "final_current_rss_bytes": 36294656,
+        "records_per_second": 4564.297994538357,
+        "consumed_input_sha256": "0f05f96fb09caf293229861391ccbed459e3427f035cc887b64cfb94865640f1",
+        "written_output_sha256": "cb0f599a84610eadd0330c4272a4752bd4faeadf459f707cdf11c7fe48a7ac8a",
+        "chunk_engine_latency_mean_seconds": 0.01891380978486268,
+        "timing_scope": "warm import; includes local input/output and API transport; no fsync"
+      }
+    },
+    {
+      "name": "xtb_free_ligand_0",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/free_ligand.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 31426.035392409598,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.18207495,
+        "threads": 1
+      },
+      "input_sha256": "05e6eaec6e49b3218e8b996d2c89f63ca7b683fddc594f2334a8bfcb833a3018"
+    },
+    {
+      "name": "xtb_free_ligand_1",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/free_ligand.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 31207.968337795937,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.204309839,
+        "threads": 1
+      },
+      "input_sha256": "05e6eaec6e49b3218e8b996d2c89f63ca7b683fddc594f2334a8bfcb833a3018"
+    },
+    {
+      "name": "xtb_free_ligand_2",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/free_ligand.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 31467.201077079495,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.17791213,
+        "threads": 1
+      },
+      "input_sha256": "05e6eaec6e49b3218e8b996d2c89f63ca7b683fddc594f2334a8bfcb833a3018"
+    },
+    {
+      "name": "xtb_metal_complex_0",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/metal_complex.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 25641.006324800877,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.900002938,
+        "threads": 1
+      },
+      "input_sha256": "1e84c36efc60423da6c0a78cb16decab5464bb261ef33ef196f0f377e9d52420"
+    },
+    {
+      "name": "xtb_metal_complex_1",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/metal_complex.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 25787.005681828894,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.87792213,
+        "threads": 1
+      },
+      "input_sha256": "1e84c36efc60423da6c0a78cb16decab5464bb261ef33ef196f0f377e9d52420"
+    },
+    {
+      "name": "xtb_metal_complex_2",
+      "argv": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/industrial_target/release/examples/coordination_benchmark",
+        "electronic",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/final_adapter_measure_v2/metal_complex.json",
+        "100000",
+        "1"
+      ],
+      "returncode": 0,
+      "measurement": {
+        "allocations": null,
+        "calculations": 100000,
+        "calculations_per_second": 25710.613195605074,
+        "iterations": 100000,
+        "mode": "electronic",
+        "scope": "warmed Rust workload excluding request decoding and final JSON encoding; no quantum solver; diagnostic unless paired quiet-window receipt exists",
+        "seconds": 3.88944438,
+        "threads": 1
+      },
+      "input_sha256": "1e84c36efc60423da6c0a78cb16decab5464bb261ef33ef196f0f377e9d52420"
+    }
+  ],
+  "exact_buffered_outputs": true,
+  "summaries": {
+    "evaluation": {
+      "median_seconds": 24.924845919998916,
+      "min_seconds": 24.088270906000616,
+      "max_seconds": 31.379637816000468,
+      "mad_seconds": 0.8365750139982993,
+      "calculations": 100000,
+      "calculations_per_second": 4012.0609098635646
+    },
+    "xtb_free_ligand": {
+      "median_seconds": 3.18207495,
+      "min_seconds": 3.17791213,
+      "max_seconds": 3.204309839,
+      "mad_seconds": 0.0041628199999999005,
+      "calculations": 100000,
+      "calculations_per_second": 31426.035392409598
+    },
+    "xtb_metal_complex": {
+      "median_seconds": 3.88944438,
+      "min_seconds": 3.87792213,
+      "max_seconds": 3.900002938,
+      "mad_seconds": 0.010558558000000051,
+      "calculations": 100000,
+      "calculations_per_second": 25710.613195605074
+    }
+  }
+}

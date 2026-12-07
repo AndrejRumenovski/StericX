@@ -1,9 +1,9 @@
 # Local packaging evidence
 
-Nothing from this campaign is published or externally distributed. Local wheel
-builds are engineering artifacts, not legal clearance or a completed customer
-evaluation bundle. The licensing/ownership/data audit and remaining reliability
-checks still govern any eventual distribution decision.
+Nothing from this campaign is published or externally distributed. Local wheels
+and the explicit-allowlist evaluation bundle are engineering artifacts, not legal
+clearance. The licensing/ownership/data audit and remaining reliability checks
+govern any eventual distribution decision.
 
 ## Corrected wheel contents
 
@@ -79,3 +79,45 @@ Clean-wheel hashes, members and installed versions are in
 [research validation](results/research_clean_wheel_validation.json). Earlier
 diagnostic artifacts remain preserved. Increased package size from required
 attribution is an accepted compliance cost.
+
+## Current clean-source evaluation candidate
+
+Later security work updates serde_json to 1.0.157 and PyO3 to 0.29.0. The original
+clean-wheel receipts above remain historical. The current separately restored
+source commit is `4af3fd3e`; [clean reproduction](results/clean_reproduction_receipt.json)
+records 26 successful offline commands and six examples/eight adversarial
+workflows on each of Python 3.11–3.14. Its rebuilt wheel also passes the complete
+74-test binding suite on Python 3.12. Required test packages were absent from the
+task-specific cache; the explicit offline retry using the existing user cache
+passes. No download was silently substituted for an offline check.
+
+The clean rebuilt wheel is **969,103 bytes**, SHA-256
+`2b9ef8e58c08d33cfea474a591ff91410fb867cab92b997dac7198077d4d6430`.
+Its native extension differs in bytes from the earlier working-tree build;
+reproducible functionality is established by tests, not a false bit-reproducible
+binary claim. Build paths/SBOM metadata and compiler/build context are retained.
+
+`build_evaluation_package.py NEW_DIRECTORY` creates a local Linux evaluation
+archive using explicit filenames. It includes the clean-built CLI/wheel, existing
+licenses and notices, original synthetic examples and saved PH3 calculation,
+the bounded evaluation runner, adversarial checks, selected production documents,
+source provenance and a hash manifest. The wheel contains its CycloneDX SBOM.
+The builder extracts the archive into a new directory, verifies every listed
+hash, installs the bundled wheel offline into a fresh environment, executes the
+examples/adversarial checks and a 100-record report, and runs the bundled CLI.
+The final `results/evaluation_package.json` receipt identifies its archive and
+successful checks; the archive remains under `.stericx/commercial_readiness/`.
+
+Historical molecular/test datasets, research archives, external solvers, optional
+scientific Python environments and unrelated media are excluded. Documentation
+links to full historical evidence refer to the repository at recorded commits;
+that evidence is not thereby redistributed. The restored clean-test checkout
+contains a 56-file historical corpus required by one original library test and
+is explicitly **not** the evaluation package.
+
+The native Rust library is integration-tested from source with defaults disabled.
+Generic Cargo/sdist redistribution remains blocked by ownership/test-asset review;
+this campaign does not silently change source-package licensing. No container,
+hosted service or license-enforcement infrastructure is necessary for the local
+evaluation. Platform runtime requirements, installation and uninstallation are
+in the bundled guide and README.

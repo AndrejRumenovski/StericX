@@ -1,0 +1,362 @@
+{
+  "complete": true,
+  "source_commit": "4af3fd3e5c548a923f0c36df8538f90924f56013",
+  "runs": [
+    {
+      "name": "source_cli_build",
+      "command": [
+        "cargo",
+        "+1.85.0",
+        "build",
+        "--release",
+        "--locked",
+        "--offline",
+        "--no-default-features",
+        "--features",
+        "cli",
+        "--target-dir",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/native_target"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source",
+      "returncode": 0,
+      "wall_seconds": 24.54772660999879
+    },
+    {
+      "name": "source_library_tests",
+      "command": [
+        "cargo",
+        "+1.85.0",
+        "test",
+        "--locked",
+        "--offline",
+        "--no-default-features",
+        "--lib",
+        "--target-dir",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/native_target"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source",
+      "returncode": 0,
+      "wall_seconds": 16.696665582001515
+    },
+    {
+      "name": "cli_help",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/native_target/release/stericx",
+        "--help"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.0017364060004183557
+    },
+    {
+      "name": "source_wheel_build",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/paton/python-build/bin/maturin",
+        "build",
+        "--release",
+        "--locked",
+        "--offline",
+        "--out",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/wheels"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/python",
+      "returncode": 0,
+      "wall_seconds": 23.980675505999898
+    },
+    {
+      "name": "venv_3.11",
+      "command": [
+        "uv",
+        "venv",
+        "--offline",
+        "--python",
+        "3.11",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.11"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.08804120399872772
+    },
+    {
+      "name": "install_3.11",
+      "command": [
+        "uv",
+        "pip",
+        "install",
+        "--offline",
+        "--no-deps",
+        "--python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.11/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/wheels/stericx-0.4.0rc1-cp311-abi3-manylinux_2_35_x86_64.whl"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.08903666600053839
+    },
+    {
+      "name": "import_3.11",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.11/bin/python",
+        "-I",
+        "-c",
+        "import importlib.util,stericx,sys; print(sys.version,stericx.__file__); assert importlib.util.find_spec('numpy') is None; assert importlib.util.find_spec('rdkit') is None"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.129577423000228
+    },
+    {
+      "name": "examples_3.11",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.11/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/examples.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/examples_3.11"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.12643478300014976
+    },
+    {
+      "name": "evaluation_checks_3.11",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.11/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/validate_evaluation.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/validation_3.11"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.49974033999933454
+    },
+    {
+      "name": "venv_3.12",
+      "command": [
+        "uv",
+        "venv",
+        "--offline",
+        "--python",
+        "3.12",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.12"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.04929299799914588
+    },
+    {
+      "name": "install_3.12",
+      "command": [
+        "uv",
+        "pip",
+        "install",
+        "--offline",
+        "--no-deps",
+        "--python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.12/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/wheels/stericx-0.4.0rc1-cp311-abi3-manylinux_2_35_x86_64.whl"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.05754533899926173
+    },
+    {
+      "name": "import_3.12",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.12/bin/python",
+        "-I",
+        "-c",
+        "import importlib.util,stericx,sys; print(sys.version,stericx.__file__); assert importlib.util.find_spec('numpy') is None; assert importlib.util.find_spec('rdkit') is None"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.0443445620003331
+    },
+    {
+      "name": "examples_3.12",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.12/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/examples.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/examples_3.12"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.052612251000027754
+    },
+    {
+      "name": "evaluation_checks_3.12",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.12/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/validate_evaluation.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/validation_3.12"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.5000323989988829
+    },
+    {
+      "name": "venv_3.13",
+      "command": [
+        "uv",
+        "venv",
+        "--offline",
+        "--python",
+        "3.13",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.13"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.034929864001242095
+    },
+    {
+      "name": "install_3.13",
+      "command": [
+        "uv",
+        "pip",
+        "install",
+        "--offline",
+        "--no-deps",
+        "--python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.13/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/wheels/stericx-0.4.0rc1-cp311-abi3-manylinux_2_35_x86_64.whl"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.05477059099939652
+    },
+    {
+      "name": "import_3.13",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.13/bin/python",
+        "-I",
+        "-c",
+        "import importlib.util,stericx,sys; print(sys.version,stericx.__file__); assert importlib.util.find_spec('numpy') is None; assert importlib.util.find_spec('rdkit') is None"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.06260611699872243
+    },
+    {
+      "name": "examples_3.13",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.13/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/examples.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/examples_3.13"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.0521460140007548
+    },
+    {
+      "name": "evaluation_checks_3.13",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.13/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/validate_evaluation.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/validation_3.13"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.4923246640009893
+    },
+    {
+      "name": "venv_3.14",
+      "command": [
+        "uv",
+        "venv",
+        "--offline",
+        "--python",
+        "3.14",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.14"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.054771301000073436
+    },
+    {
+      "name": "install_3.14",
+      "command": [
+        "uv",
+        "pip",
+        "install",
+        "--offline",
+        "--no-deps",
+        "--python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.14/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/wheels/stericx-0.4.0rc1-cp311-abi3-manylinux_2_35_x86_64.whl"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.0516966790000879
+    },
+    {
+      "name": "import_3.14",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.14/bin/python",
+        "-I",
+        "-c",
+        "import importlib.util,stericx,sys; print(sys.version,stericx.__file__); assert importlib.util.find_spec('numpy') is None; assert importlib.util.find_spec('rdkit') is None"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.04648321400054556
+    },
+    {
+      "name": "examples_3.14",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.14/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/examples.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/examples_3.14"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.05760337799983972
+    },
+    {
+      "name": "evaluation_checks_3.14",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/python_3.14/bin/python",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/source/docs/commercial_readiness/evaluation/validate_evaluation.py",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/validation_3.14"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.5541921109997929
+    },
+    {
+      "name": "cli_descriptors",
+      "command": [
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/native_target/release/stericx",
+        "descriptors",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/examples_3.12/synthetic_a.xyz",
+        "--donor-index",
+        "0",
+        "--reference-index",
+        "1",
+        "--format",
+        "json"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2",
+      "returncode": 0,
+      "wall_seconds": 0.002067728999463725
+    },
+    {
+      "name": "rust_consumer",
+      "command": [
+        "cargo",
+        "+1.85.0",
+        "run",
+        "--offline",
+        "--target-dir",
+        "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/consumer_target"
+      ],
+      "cwd": "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/clean_reproduction_v2/rust_consumer",
+      "returncode": 0,
+      "wall_seconds": 11.113617283999702
+    }
+  ],
+  "limitation": "Same Linux host and existing offline dependency/tool caches; fresh source, build outputs and environments",
+  "archive_sha256": "6058f58f517c61f55d7e147c86a5dbc30b8624c4767dc644b8954426db80ecbf",
+  "wheel": {
+    "name": "stericx-0.4.0rc1-cp311-abi3-manylinux_2_35_x86_64.whl",
+    "bytes": 969103,
+    "sha256": "2b9ef8e58c08d33cfea474a591ff91410fb867cab92b997dac7198077d4d6430"
+  },
+  "consumer_external_dependencies_unchanged": true
+}

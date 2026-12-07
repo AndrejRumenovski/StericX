@@ -62,11 +62,10 @@ pub(super) fn collect(
     Ok(())
 }
 
-#[cfg(test)]
+#[cfg(all(test, unix))]
 mod tests {
     use super::*;
 
-    #[cfg(unix)]
     #[test]
     fn noncyclic_aliases_remain_distinct_paths_in_lexical_order() {
         let root = crate::test_support::temporary_directory("coordinate_aliases");
@@ -84,7 +83,6 @@ mod tests {
         std::fs::remove_dir_all(root).unwrap();
     }
 
-    #[cfg(unix)]
     #[test]
     fn special_coordinate_files_fail_instead_of_blocking_on_read() {
         let root = crate::test_support::temporary_directory("coordinate_special");

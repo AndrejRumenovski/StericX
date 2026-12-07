@@ -14,6 +14,13 @@ use `default-features = false`. The
 [feature audit](docs/commercial_readiness/FEATURE_AUDIT.md) records the purpose,
 evidence and limitations of each capability.
 
+The [commercial-readiness assessment](docs/commercial_readiness/FINAL_REPORT.md)
+and [production guide](docs/commercial_readiness/PRODUCTION_GUIDE.md) describe the
+current local evaluation candidate, executed examples, patched dependencies and
+remaining scientific, platform and licensing limitations. Historical performance
+and multi-platform release-candidate results below retain their original scope;
+they are not universal guarantees or authorization to distribute this candidate.
+
 The [experimental chemistry and certified geometry campaign](docs/experimental_validation/FINAL_REPORT.md)
 adds explicit Rust APIs for certified quadrant, octant and radius-profile volumes.
 A separately selectable geometric method meets **all eighteen original analytical

@@ -1,0 +1,126 @@
+{
+  "phase": "timing",
+  "scope": "56 unique geometries; repeated paths form the 1000-calculation batch. Matched finite-grid volume only.",
+  "bindings": {
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/competitor_current_build/target/release/volume-workflow": "7ebb6fa93e2978617214402131380c8079818ddd40e05bd923816a76b81c40fa",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/competitive_worker.py": "82232779e610ea7e2e669eb63b3a990207b325b0ffa679dde88ca067f6ab541d",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/ultimate_engine/competitive_gate/summary.json": "c70165fa622fdb0a2e9ade374d5b91e96bfc3c62d3ced3a82124292eb45be5a1",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/ultimate_engine/competitive_warm_preflight/summary.json": "42053cc242aedd50064eb441791833ddc88ecd5cf2941f808f02bb653992309f",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/competitive_measure.py": "e85150e93e086461b79ba524a0113c788ffa096e5a609423236e1c11be44b029",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/host_activity.py": "5cd039f0346928cd07e2d0c1c425d0dd33c30cb6866a2586132d74fd0610e91d",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/benchmark_artifacts.py": "7e2770f7eba89b3d2407c8d9faa9f3a95c5513d65c9d9a8a0d0e85790aecaa8a"
+  },
+  "runs": [],
+  "complete": false,
+  "host_preflight": {
+    "interval_seconds": 10.012835150999308,
+    "busy_core_equivalents": 0.37052442630394566,
+    "io_wait_core_equivalents": 0.004993590650996573,
+    "processes": [
+      {
+        "pid": 49320,
+        "name": "warp-terminal",
+        "core_equivalents": 0.13782310196750538
+      },
+      {
+        "pid": 2737,
+        "name": "gnome-shell",
+        "core_equivalents": 0.11884745749371842
+      },
+      {
+        "pid": 53435,
+        "name": "codex",
+        "core_equivalents": 0.04394359772876984
+      },
+      {
+        "pid": 6763,
+        "name": "Xwayland",
+        "core_equivalents": 0.012983335692591089
+      },
+      {
+        "pid": 12487,
+        "name": "codex",
+        "core_equivalents": 0.009987181301993145
+      },
+      {
+        "pid": 866,
+        "name": "nvidia-modeset/kthread_q",
+        "core_equivalents": 0.005992308781195887
+      },
+      {
+        "pid": 11190,
+        "name": "Discord",
+        "core_equivalents": 0.005992308781195887
+      },
+      {
+        "pid": 18189,
+        "name": "brave",
+        "core_equivalents": 0.0029961543905979433
+      },
+      {
+        "pid": 2345,
+        "name": "dbus-daemon",
+        "core_equivalents": 0.001997436260398629
+      },
+      {
+        "pid": 2416,
+        "name": "pipewire-pulse",
+        "core_equivalents": 0.001997436260398629
+      },
+      {
+        "pid": 2950,
+        "name": "nvidia-drm/timeline-6",
+        "core_equivalents": 0.001997436260398629
+      },
+      {
+        "pid": 3457,
+        "name": "xdg-desktop-por",
+        "core_equivalents": 0.001997436260398629
+      },
+      {
+        "pid": 49585,
+        "name": "nvidia-drm/timeline-fc",
+        "core_equivalents": 0.001997436260398629
+      },
+      {
+        "pid": 531,
+        "name": "systemd-oomd",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 1754,
+        "name": "rsyslogd",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 6295,
+        "name": "kworker/9:2-mm_percpu_wq",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 6790,
+        "name": "mutter-x11-fram",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 10836,
+        "name": "Discord",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 11049,
+        "name": "Discord",
+        "core_equivalents": 0.0009987181301993144
+      },
+      {
+        "pid": 11052,
+        "name": "Discord",
+        "core_equivalents": 0.0009987181301993144
+      }
+    ],
+    "pressure_cpu": "some avg10=0.00 avg60=0.31 avg300=0.47 total=47876470\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0\n",
+    "pressure_io": "some avg10=0.22 avg60=4.50 avg300=7.81 total=843576180\nfull avg10=0.21 avg60=3.99 avg300=6.87 total=787798208\n",
+    "criteria": "At most 0.15 busy CPU cores and 0.05 cores of I/O wait averaged over this interval. Conservative local campaign gate, not a hardware universal.",
+    "quiet": false
+  }
+}

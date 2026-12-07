@@ -1,0 +1,212 @@
+{
+  "phase": "preflight",
+  "scope": "56 unique geometries; repeated paths form the 1000-calculation batch. Matched finite-grid volume only.",
+  "bindings": {
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/commercial_readiness/competitor_current_build/target/release/volume-workflow": "7ebb6fa93e2978617214402131380c8079818ddd40e05bd923816a76b81c40fa",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/competitive_worker.py": "82232779e610ea7e2e669eb63b3a990207b325b0ffa679dde88ca067f6ab541d",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/ultimate_engine/competitive_gate/summary.json": "c70165fa622fdb0a2e9ade374d5b91e96bfc3c62d3ced3a82124292eb45be5a1",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/.stericx/ultimate_engine/competitive_warm_preflight/summary.json": "42053cc242aedd50064eb441791833ddc88ecd5cf2941f808f02bb653992309f",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/competitive_measure.py": "e85150e93e086461b79ba524a0113c788ffa096e5a609423236e1c11be44b029",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/host_activity.py": "5cd039f0346928cd07e2d0c1c425d0dd33c30cb6866a2586132d74fd0610e91d",
+    "/run/media/andrej-rumenovski/New Volume/Code/StericX/docs/ultimate_engine/benchmark_artifacts.py": "7e2770f7eba89b3d2407c8d9faa9f3a95c5513d65c9d9a8a0d0e85790aecaa8a"
+  },
+  "runs": [
+    {
+      "size": 56,
+      "threads": 1,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "native",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        12032470
+      ],
+      "stdout_sha256": "3ce626ea1f90c36f5ffe6429265912f8eb847dd0ddbf8e5342205d0dbe45fc1d"
+    },
+    {
+      "size": 56,
+      "threads": 1,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "morfeus",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        1431791371
+      ],
+      "stdout_sha256": "2d7b3e60542b7668621d8c912cc76a76eb07d9b5f66b1041f4a7325a87371086"
+    },
+    {
+      "size": 56,
+      "threads": 1,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "dbstep",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        797107475
+      ],
+      "stdout_sha256": "704185535979bae00d613c38f5c3d867047cc82674f498114c3d7077a8dcd2f1"
+    },
+    {
+      "size": 56,
+      "threads": 2,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "native",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        7721151
+      ],
+      "stdout_sha256": "204597559835d64f87bccead40b980529905aa09aba25f5c736874b760d497b2"
+    },
+    {
+      "size": 56,
+      "threads": 2,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "morfeus",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        463580983
+      ],
+      "stdout_sha256": "0ff8562684fa49fb1e19ab95dc64ddf62f7714e72ac984a11b147723aa469052"
+    },
+    {
+      "size": 56,
+      "threads": 2,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "dbstep",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        410423116
+      ],
+      "stdout_sha256": "2e3d5bb47e4dccd5ec843a264f6206a147fa29b4bf537a2f009702bb402db29b"
+    },
+    {
+      "size": 56,
+      "threads": 4,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "native",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        2853437
+      ],
+      "stdout_sha256": "5ff674892f8c174b0216661d1a8c5fe243b70da882319f2f9a068ff82f14137e"
+    },
+    {
+      "size": 56,
+      "threads": 4,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "morfeus",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        259979157
+      ],
+      "stdout_sha256": "213be3e0e8fcf33a99536e9f2d568046732630898f931f1d3ae121243116d2d1"
+    },
+    {
+      "size": 56,
+      "threads": 4,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "dbstep",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        275050493
+      ],
+      "stdout_sha256": "dd38e33c3dde7a37192de7ff784a3da26ac8441df39d2c20741783201275e1ea"
+    },
+    {
+      "size": 56,
+      "threads": 6,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "native",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        1617593
+      ],
+      "stdout_sha256": "0c119ddb124ac23441857bb3c31dccad0239e3c0861b0cebeeef3513e8683cc1"
+    },
+    {
+      "size": 56,
+      "threads": 6,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "morfeus",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        199855108
+      ],
+      "stdout_sha256": "4a51b6ed23629885ac6985d5590e5ba269d6b4fe716488fde8302d003b68d967"
+    },
+    {
+      "size": 56,
+      "threads": 6,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "dbstep",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        186361510
+      ],
+      "stdout_sha256": "180f3d334e1270da6de1db9164ed284aa7effd3704015944eff6e4ccbcd83fb6"
+    },
+    {
+      "size": 56,
+      "threads": 12,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "native",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        1515169
+      ],
+      "stdout_sha256": "80bec9502422751bdb401a2047514e3ef364025e13bebcba06d751634a3ec423"
+    },
+    {
+      "size": 56,
+      "threads": 12,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "morfeus",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        176935192
+      ],
+      "stdout_sha256": "657b51659edca26fd52b2734d4113fbb3a4d16733423f459354615b0874741c6"
+    },
+    {
+      "size": 56,
+      "threads": 12,
+      "scope": "preflight",
+      "pair": 0,
+      "warmup": false,
+      "tool": "dbstep",
+      "status": "passed",
+      "warm_elapsed_ns": [
+        156572976
+      ],
+      "stdout_sha256": "427db63e66566cf4571accf2e5f4a434a979c121ffe3dca40522a3fec1256a43"
+    }
+  ],
+  "complete": true,
+  "memory_caveat": "Summed concurrent RSS double-counts shared pages and sampling can miss peaks. wait4 max RSS is not total process-tree memory. Memory sampling is never used for speed claims."
+}

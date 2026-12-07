@@ -358,23 +358,11 @@ fn collect_coordinate_files(
     found: &mut Vec<PathBuf>,
 ) -> Result<(), Box<dyn Error>> {
     steric_x::profile_scope!("file_parsing", "commands::search::collect_coordinate_files");
-    for entry in std::fs::read_dir(directory)? {
-        let path = entry?.path();
-        if path.is_dir() {
-            collect_coordinate_files(&path, found)?;
-        } else if path
-            .extension()
-            .and_then(|extension| extension.to_str())
-            .is_some_and(|extension| {
-                matches!(
-                    extension.to_ascii_lowercase().as_str(),
-                    "xyz" | "sdf" | "mol"
-                )
-            })
-        {
-            found.push(path);
-        }
-    }
+    super::coordinate_files::collect(
+        directory,
+        &["xyz".into(), "sdf".into(), "mol".into()],
+        found,
+    )?;
     Ok(())
 }
 
@@ -878,6 +866,24 @@ fn print_search_csv(report: &SearchReport) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(unix)]
+    #[test]
+    fn directory_cycle_is_an_explicit_error_in_library_collection() {
+        let root = crate::test_support::temporary_directory("search_directory_cycle");
+        std::fs::create_dir_all(&root).unwrap();
+        std::fs::write(root.join("valid.xyz"), "1\nsynthetic\nH 0 0 0\n").unwrap();
+        std::os::unix::fs::symlink(".", root.join("again")).unwrap();
+        let mut found = Vec::new();
+        let result = collect_coordinate_files(&root, &mut found);
+        std::fs::remove_dir_all(&root).unwrap();
+        assert!(
+            result.is_err(),
+            "cycle returned {} repeated files",
+            found.len()
+        );
+        assert!(result.unwrap_err().to_string().contains("directory cycle"));
+    }
 
     fn entry(file: &str, l: f32, b1: f32, b5: f32, vbur: f32) -> LibraryEntry {
         LibraryEntry {

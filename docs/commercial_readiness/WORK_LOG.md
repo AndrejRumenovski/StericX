@@ -143,3 +143,16 @@ this log is not a declaration of readiness.
   valid but budget-limited; separate 0.05/0.01 requests succeed, 0.001 at 262,144
   cells does not. Preserved all bounds, work, timing and false status. No target
   relaxation or convenience special case was used to claim original success.
+
+## 2026-12-07 — Directory discovery reliability
+
+- Reproduced a symlink cycle causing both database/search walkers to return the
+  same synthetic coordinate file 41 times without an error. Preserved two failing
+  witnesses (`directory_cycles_before`).
+- Consolidated the duplicate walkers into one deterministic explicit-stack walk.
+  Active-ancestor identity detects cycles; ordinary noncyclic aliases remain
+  distinct paths, preserving compatibility. Matching special files fail instead
+  of entering blocking coordinate reads. Broken links/discovery errors propagate.
+- Tests cover both callers, ordinary aliases/order and special files. Production
+  binary tests, full Rust regression and strict all-target Clippy pass. Traversal
+  is not a sandbox against concurrent filesystem mutation or external symlinks.

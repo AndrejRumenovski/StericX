@@ -3,6 +3,7 @@
 #[cfg(feature = "research")]
 pub(crate) mod buried_volume;
 pub(crate) mod compare;
+mod coordinate_files;
 pub(crate) mod db;
 #[cfg(feature = "research")]
 pub(crate) mod evaluate;

@@ -69,28 +69,7 @@ fn collect_coordinate_files(
     found: &mut Vec<PathBuf>,
 ) -> std::io::Result<()> {
     steric_x::profile_scope!("file_parsing", "commands::db::collect_coordinate_files");
-    let mut entries = std::fs::read_dir(directory)?
-        .collect::<Result<Vec<_>, _>>()?
-        .into_iter()
-        .map(|entry| entry.path())
-        .collect::<Vec<_>>();
-    entries.sort();
-    for path in entries {
-        if path.is_dir() {
-            collect_coordinate_files(&path, allowed, found)?;
-        } else if path
-            .extension()
-            .and_then(|extension| extension.to_str())
-            .is_some_and(|extension| {
-                allowed
-                    .iter()
-                    .any(|allow| allow.eq_ignore_ascii_case(extension))
-            })
-        {
-            found.push(path);
-        }
-    }
-    Ok(())
+    super::coordinate_files::collect(directory, allowed, found)
 }
 
 fn label_for(path: &Path, source: &Path, label_from: DbLabel) -> String {
@@ -354,6 +333,24 @@ pub(crate) fn db_build_command(args: DbBuildArgs<'_>) -> Result<(), Box<dyn Erro
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[cfg(unix)]
+    #[test]
+    fn directory_cycle_is_an_explicit_error_in_database_collection() {
+        let root = crate::test_support::temporary_directory("db_directory_cycle");
+        std::fs::create_dir_all(&root).unwrap();
+        std::fs::write(root.join("valid.xyz"), "1\nsynthetic\nH 0 0 0\n").unwrap();
+        std::os::unix::fs::symlink(".", root.join("again")).unwrap();
+        let mut found = Vec::new();
+        let result = collect_coordinate_files(&root, &["xyz".into()], &mut found);
+        std::fs::remove_dir_all(&root).unwrap();
+        assert!(
+            result.is_err(),
+            "cycle returned {} repeated files",
+            found.len()
+        );
+        assert!(result.unwrap_err().to_string().contains("directory cycle"));
+    }
 
     #[test]
     fn matches_published_sha256_vectors() {

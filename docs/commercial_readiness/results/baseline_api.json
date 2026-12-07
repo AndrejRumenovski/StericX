@@ -1,0 +1,2402 @@
+[
+  {
+    "declaration": "def molecular_features(",
+    "line": 48,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def assess_feature_domain(",
+    "line": 60,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def molecular_feature_ensemble(",
+    "line": 85,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "class Ensemble:",
+    "line": 113,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_file(cls, path: str | PathLike[str]) -> Ensemble:",
+    "line": 120,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_sdf(cls, path: str | PathLike[str]) -> Ensemble:",
+    "line": 124,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_sdf_string(cls, text: str, *, source: str = \"memory.sdf\") -> Ensemble:",
+    "line": 132,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_xyz_string(cls, text: str, *, source: str = \"memory.xyz\") -> Ensemble:",
+    "line": 136,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_rdkit(cls, molecule) -> Ensemble:",
+    "line": 140,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def records(self) -> tuple[dict, ...]:",
+    "line": 179,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def set_energies(self, energies: Sequence[Energy | None]) -> None:",
+    "line": 182,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def descriptors(",
+    "line": 188,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def buried_volume_scan(",
+    "line": 210,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "class Molecule:",
+    "line": 227,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_file(cls, path: str | PathLike[str]) -> Molecule:",
+    "line": 239,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_xyz_string(cls, text: str, *, source: str = \"memory.xyz\") -> Molecule:",
+    "line": 243,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_sdf_string(cls, text: str, *, source: str = \"memory.sdf\") -> Molecule:",
+    "line": 247,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_rdkit(cls, molecule, *, conformer_id: int | None = None) -> Molecule:",
+    "line": 251,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def descriptors(self, options: DescriptorOptions | None = None) -> ConformerResult:",
+    "line": 262,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def buried_volume_scan(",
+    "line": 266,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "class DensityGrid:",
+    "line": 275,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def from_cube(",
+    "line": 282,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def metadata(self) -> dict:",
+    "line": 294,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def buried_volume(",
+    "line": 297,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def buried_volume_scan(",
+    "line": 314,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "def calculate_files(",
+    "line": 333,
+    "path": "python/stericx/__init__.py"
+  },
+  {
+    "declaration": "class VolumeOptions:",
+    "line": 12,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class DescriptorOptions:",
+    "line": 21,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Energy:",
+    "line": 33,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Boltzmann:",
+    "line": 44,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class SuppliedWeights:",
+    "line": 51,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Failure:",
+    "line": 58,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Outcome(Generic[T]):",
+    "line": 64,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def successful(self) -> bool:",
+    "line": 69,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def require(self) -> T:",
+    "line": 72,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Sterimol:",
+    "line": 82,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Pyramidalization:",
+    "line": 90,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class VolumeSummary:",
+    "line": 96,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class RegionalVolume:",
+    "line": 109,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class BuriedVolume:",
+    "line": 120,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Geometry:",
+    "line": 129,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class ConformerResult:",
+    "line": 137,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def descriptor_values(self) -> dict[str, float | None]:",
+    "line": 151,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def to_dict(self) -> dict[str, Any]:",
+    "line": 171,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class ConformerIdentity:",
+    "line": 176,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class DescriptorStatistics:",
+    "line": 183,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class Population:",
+    "line": 203,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class EnsembleResult:",
+    "line": 209,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def sterimol_b5(self) -> DescriptorStatistics:",
+    "line": 230,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def sterimol_b1(self) -> DescriptorStatistics:",
+    "line": 234,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def sterimol_l(self) -> DescriptorStatistics:",
+    "line": 238,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def to_dict(self) -> dict[str, Any]:",
+    "line": 241,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def to_records(self) -> list[dict[str, Any]]:",
+    "line": 246,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def to_pandas(self):",
+    "line": 269,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def to_numpy(self):",
+    "line": 281,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class DensityVolume:",
+    "line": 318,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class RadiusSample(Generic[T]):",
+    "line": 335,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class VolumeProfile(Generic[T]):",
+    "line": 342,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "class BatchItem:",
+    "line": 350,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def outcome(row: dict[str, Any], convert, code: str = \"descriptor_error\"):",
+    "line": 357,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def volume(row):",
+    "line": 363,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def conformer(row):",
+    "line": 378,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def geometry(g):",
+    "line": 379,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def ensemble_result(row):",
+    "line": 402,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def statistics(s):",
+    "line": 411,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def density_volume(row):",
+    "line": 443,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "def profile(row, convert):",
+    "line": 447,
+    "path": "python/stericx/_types.py"
+  },
+  {
+    "declaration": "pub enum StructureOrigin {",
+    "line": 19,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub enum LigandRole {",
+    "line": 29,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct LigandDefinition {",
+    "line": 36,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct ComplexDefinition {",
+    "line": 49,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub enum AtomSelection {",
+    "line": 67,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct MetalFrame {",
+    "line": 82,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct DonorDistance {",
+    "line": 89,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct CoordinationAngle {",
+    "line": 96,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct CoordinationGeometry {",
+    "line": 104,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct MetalComplex<'a> {",
+    "line": 116,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn new(",
+    "line": 130,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn geometry(&self) -> CoordinationGeometry {",
+    "line": 230,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn select(&self, policy: &AtomSelection) -> Result<Vec<usize>, DescriptorError> {",
+    "line": 290,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn prepare(",
+    "line": 346,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct SelectedComplex {",
+    "line": 397,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn identity(&self) -> &str {",
+    "line": 409,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn atom_indices(&self) -> &[usize] {",
+    "line": 412,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn axes(&self) -> [[f32; 3]; 3] {",
+    "line": 415,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn finite_grid(",
+    "line": 418,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn certified_regions(",
+    "line": 453,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn radius_profile(",
+    "line": 470,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub fn sterimol(&self) -> Result<SterimolParams, DescriptorError> {",
+    "line": 487,
+    "path": "src/coordination.rs"
+  },
+  {
+    "declaration": "pub struct DensityVolume {",
+    "line": 7,
+    "path": "src/density/analysis.rs"
+  },
+  {
+    "declaration": "pub fn buried_volume(",
+    "line": 26,
+    "path": "src/density/analysis.rs"
+  },
+  {
+    "declaration": "pub use analysis::DensityVolume;",
+    "line": 10,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub const BOHR_ANGSTROM: f64 = 0.529_177_210_544;",
+    "line": 13,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct DensityError(pub String);",
+    "line": 16,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub enum DensityField {",
+    "line": 26,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub enum DensityUnit {",
+    "line": 31,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct DensityDeclaration {",
+    "line": 37,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct CubeAtom {",
+    "line": 45,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct GridMetadata {",
+    "line": 52,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct DensityGrid {",
+    "line": 68,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub fn from_cube_file(",
+    "line": 107,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub fn from_cube_str(",
+    "line": 119,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub fn metadata(&self) -> &GridMetadata {",
+    "line": 257,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub fn values(&self) -> &[f64] {",
+    "line": 260,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub fn value(&self, index: [usize; 3]) -> Option<f64> {",
+    "line": 263,
+    "path": "src/density/mod.rs"
+  },
+  {
+    "declaration": "pub struct FrontierOrbitals {",
+    "line": 4,
+    "path": "src/electronic/descriptors.rs"
+  },
+  {
+    "declaration": "pub struct ElectronicDescriptors {",
+    "line": 14,
+    "path": "src/electronic/descriptors.rs"
+  },
+  {
+    "declaration": "pub fn descriptors(&self) -> Result<ElectronicDescriptors, ElectronicError> {",
+    "line": 27,
+    "path": "src/electronic/descriptors.rs"
+  },
+  {
+    "declaration": "pub fn atomic_charge(",
+    "line": 165,
+    "path": "src/electronic/descriptors.rs"
+  },
+  {
+    "declaration": "pub mod descriptors;",
+    "line": 2,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub mod parsers;",
+    "line": 3,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub mod provenance;",
+    "line": 4,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub mod validation;",
+    "line": 5,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub use descriptors::*;",
+    "line": 7,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub use provenance::*;",
+    "line": 8,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub use validation::{ElectronicError, validate};",
+    "line": 9,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub const HARTREE_TO_EV: f64 = 27.211_386_245_981;",
+    "line": 14,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub const ATOMIC_DIPOLE_TO_DEBYE: f64 = 8.478_353_619_8e-30 / (1.0e-21 / 299_792_458.0);",
+    "line": 16,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub const BOHR_TO_ANGSTROM: f64 = 0.529_177_210_544;",
+    "line": 17,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum EnergyUnit {",
+    "line": 21,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub fn to_ev(self, value: f64) -> f64 {",
+    "line": 26,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum SpinChannel {",
+    "line": 36,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum OrbitalRepresentation {",
+    "line": 44,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct Orbitals {",
+    "line": 52,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum ChargeScheme {",
+    "line": 60,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct AtomicCharges {",
+    "line": 70,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum DipoleUnit {",
+    "line": 78,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct Dipole {",
+    "line": 85,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum PolarizabilityUnit {",
+    "line": 95,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct Polarizability {",
+    "line": 102,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub enum BondOrderScheme {",
+    "line": 111,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct BondOrder {",
+    "line": 118,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct BondOrders {",
+    "line": 125,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct ElectrostaticPotential {",
+    "line": 134,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub struct ElectronicResult {",
+    "line": 143,
+    "path": "src/electronic/mod.rs"
+  },
+  {
+    "declaration": "pub fn parse_pyscf_export(input: &str) -> Result<ElectronicResult, ElectronicError> {",
+    "line": 7,
+    "path": "src/electronic/parsers/mod.rs"
+  },
+  {
+    "declaration": "pub struct XtbArtifacts<'a> {",
+    "line": 46,
+    "path": "src/electronic/parsers/mod.rs"
+  },
+  {
+    "declaration": "pub fn parse_xtb_6_4(",
+    "line": 54,
+    "path": "src/electronic/parsers/mod.rs"
+  },
+  {
+    "declaration": "pub fn parse_xtb_wbo(input: &str, n_atoms: usize) -> Result<BondOrders, ElectronicError> {",
+    "line": 117,
+    "path": "src/electronic/parsers/mod.rs"
+  },
+  {
+    "declaration": "pub struct CalculationProvenance {",
+    "line": 5,
+    "path": "src/electronic/provenance.rs"
+  },
+  {
+    "declaration": "pub struct ElectronicError {",
+    "line": 6,
+    "path": "src/electronic/validation.rs"
+  },
+  {
+    "declaration": "pub fn validate(r: &ElectronicResult) -> Result<(), ElectronicError> {",
+    "line": 33,
+    "path": "src/electronic/validation.rs"
+  },
+  {
+    "declaration": "pub struct SourceProperty {",
+    "line": 9,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub struct Conformer {",
+    "line": 15,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub struct Ensemble {",
+    "line": 29,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub fn from_file(path: impl AsRef<Path>) -> Result<Self, String> {",
+    "line": 34,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub fn from_sdf(path: impl AsRef<Path>) -> Result<Self, String> {",
+    "line": 50,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub fn from_sdf_str(text: &str, source: &str) -> Result<Self, String> {",
+    "line": 58,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub fn from_xyz_str(text: &str, source: &str) -> Result<Self, String> {",
+    "line": 106,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub fn set_energy(&mut self, index: usize, energy: EnergyMetadata) -> Result<(), String> {",
+    "line": 152,
+    "path": "src/ensemble/input.rs"
+  },
+  {
+    "declaration": "pub use input::{Conformer, Ensemble, SourceProperty};",
+    "line": 20,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub use population::{Population, PopulationOrigin};",
+    "line": 21,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub use sensitivity::SensitivityReport;",
+    "line": 22,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub use statistics::{",
+    "line": 23,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub enum EnergyUnit {",
+    "line": 31,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub enum EnergyKind {",
+    "line": 41,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub struct EnergyMetadata {",
+    "line": 50,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub fn validate(&self) -> Result<(), String> {",
+    "line": 67,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub enum SterimolAxis {",
+    "line": 89,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub struct DescriptorOptions {",
+    "line": 101,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub enum DescriptorOutcome<T> {",
+    "line": 137,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub fn value(&self) -> Option<&T> {",
+    "line": 152,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub fn error(&self) -> Option<&str> {",
+    "line": 158,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub struct GeometrySnapshot {",
+    "line": 168,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub struct ConformerDescriptors {",
+    "line": 198,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub struct EnsembleDescriptors {",
+    "line": 216,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub fn descriptors(&self, options: &DescriptorOptions) -> EnsembleDescriptors {",
+    "line": 223,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub fn descriptors(&self, options: &DescriptorOptions) -> ConformerDescriptors {",
+    "line": 236,
+    "path": "src/ensemble/mod.rs"
+  },
+  {
+    "declaration": "pub enum PopulationOrigin {",
+    "line": 8,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub struct Population {",
+    "line": 23,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn supplied(weights: &[f64], provenance: &str) -> Result<Self, String> {",
+    "line": 29,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn boltzmann(",
+    "line": 47,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn weights(&self) -> &[f64] {",
+    "line": 117,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn origin(&self) -> &PopulationOrigin {",
+    "line": 120,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn is_boltzmann(&self) -> bool {",
+    "line": 123,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub fn boltzmann_population(",
+    "line": 131,
+    "path": "src/ensemble/population.rs"
+  },
+  {
+    "declaration": "pub struct SensitivityReport {",
+    "line": 7,
+    "path": "src/ensemble/sensitivity.rs"
+  },
+  {
+    "declaration": "pub fn sensitivity(&self, ligand_id: &str) -> SensitivityReport {",
+    "line": 17,
+    "path": "src/ensemble/sensitivity.rs"
+  },
+  {
+    "declaration": "pub fn to_csv(&self) -> Result<String, String> {",
+    "line": 39,
+    "path": "src/ensemble/sensitivity.rs"
+  },
+  {
+    "declaration": "pub enum MissingConformerPolicy {",
+    "line": 7,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub struct StatisticsOptions {",
+    "line": 18,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub struct ConformerIdentity {",
+    "line": 23,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub struct DescriptorStatistics {",
+    "line": 43,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub struct EnsembleStatistics {",
+    "line": 65,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub fn statistics(",
+    "line": 81,
+    "path": "src/ensemble/statistics.rs"
+  },
+  {
+    "declaration": "pub use ensemble::{FeatureEnsemble, FeatureStatistics, FeatureWeighting, aggregate_features};",
+    "line": 10,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub enum GeometryDefinition {",
+    "line": 14,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub enum ElectronicInput {",
+    "line": 28,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub fn parse(&self) -> Result<ElectronicResult, String> {",
+    "line": 44,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub struct FeatureRequest {",
+    "line": 77,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub struct Feature {",
+    "line": 89,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub struct FeatureRow {",
+    "line": 97,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub fn extract(request: &FeatureRequest) -> Result<FeatureRow, String> {",
+    "line": 133,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub fn extract_batch(requests: &[FeatureRequest]) -> Vec<Result<FeatureRow, String>> {",
+    "line": 537,
+    "path": "src/featurization.rs"
+  },
+  {
+    "declaration": "pub enum FeatureWeighting {",
+    "line": 8,
+    "path": "src/featurization/ensemble.rs"
+  },
+  {
+    "declaration": "pub struct FeatureStatistics {",
+    "line": 21,
+    "path": "src/featurization/ensemble.rs"
+  },
+  {
+    "declaration": "pub struct FeatureEnsemble {",
+    "line": 33,
+    "path": "src/featurization/ensemble.rs"
+  },
+  {
+    "declaration": "pub fn aggregate_features(",
+    "line": 55,
+    "path": "src/featurization/ensemble.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeConfig {",
+    "line": 12,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeParams {",
+    "line": 39,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct RegionalBuriedVolume {",
+    "line": 66,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeDetails {",
+    "line": 80,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedBuriedVolumeFrame {",
+    "line": 92,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_radius_profile(",
+    "line": 104,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_regions(",
+    "line": 113,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_explicit_frame(",
+    "line": 135,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn prepare_certified_frame(",
+    "line": 175,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeEnsembleParams {",
+    "line": 235,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeError(String);",
+    "line": 254,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct BuriedVolumeCalculator;",
+    "line": 266,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute(",
+    "line": 278,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn validate_for_sterimol(",
+    "line": 291,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn validate_with_neighbors(",
+    "line": 303,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_with_neighbors(",
+    "line": 326,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_with_center_and_neighbors(",
+    "line": 338,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_with_center(",
+    "line": 354,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_detailed_with_center_and_neighbors(",
+    "line": 402,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn aggregate(",
+    "line": 506,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn coordination_center(",
+    "line": 618,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn coordination_center_with_neighbors(",
+    "line": 631,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub fn bonded_neighbors(molecule: &Molecule, donor_idx: usize) -> Vec<(f32, usize)> {",
+    "line": 774,
+    "path": "src/geometry/buried_volume.rs"
+  },
+  {
+    "declaration": "pub struct ContinuousSterimolParams {",
+    "line": 10,
+    "path": "src/geometry/continuous_sterimol.rs"
+  },
+  {
+    "declaration": "pub fn compute_continuous(",
+    "line": 28,
+    "path": "src/geometry/continuous_sterimol.rs"
+  },
+  {
+    "declaration": "pub fn compute_continuous_with_dummy(",
+    "line": 53,
+    "path": "src/geometry/continuous_sterimol.rs"
+  },
+  {
+    "declaration": "pub use certified::{",
+    "line": 7,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub use geometric::sphere_union_volume_certified_geometric;",
+    "line": 13,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub struct AtomicSphere {",
+    "line": 17,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub enum ContinuousVolumeMethod {",
+    "line": 25,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub struct ContinuousVolumeResult {",
+    "line": 40,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub fn compute_continuous_with_center(",
+    "line": 60,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub fn sphere_union_volume(",
+    "line": 101,
+    "path": "src/geometry/continuous_volume.rs"
+  },
+  {
+    "declaration": "pub use regional::{",
+    "line": 7,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedVolumeOptions {",
+    "line": 15,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub enum CertifiedVolumeStatus {",
+    "line": 33,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedVolumeResult {",
+    "line": 45,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub fn sphere_union_volume_certified(",
+    "line": 124,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub fn compute_certified_with_center(",
+    "line": 318,
+    "path": "src/geometry/continuous_volume/certified.rs"
+  },
+  {
+    "declaration": "pub fn sphere_union_volume_certified_geometric(",
+    "line": 165,
+    "path": "src/geometry/continuous_volume/geometric.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedPercentage {",
+    "line": 7,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedRegionalMeasure {",
+    "line": 17,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedRegionalVolumeResult {",
+    "line": 34,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub fn sphere_union_volume_certified_regions(",
+    "line": 338,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedRadiusProfileEntry {",
+    "line": 500,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub struct CertifiedRadiusProfile {",
+    "line": 514,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub fn sphere_union_volume_certified_radius_profile(",
+    "line": 541,
+    "path": "src/geometry/continuous_volume/regional.rs"
+  },
+  {
+    "declaration": "pub struct DonorTopology {",
+    "line": 9,
+    "path": "src/geometry/donor.rs"
+  },
+  {
+    "declaration": "pub fn detect_trivalent_donor(",
+    "line": 21,
+    "path": "src/geometry/donor.rs"
+  },
+  {
+    "declaration": "pub use buried_volume::{",
+    "line": 11,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use continuous_sterimol::ContinuousSterimolParams;",
+    "line": 16,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use continuous_volume::{",
+    "line": 17,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use donor::{DonorTopology, detect_trivalent_donor};",
+    "line": 24,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use pyramidalization::{PyramidalizationCalculator, PyramidalizationParams};",
+    "line": 25,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use sterimol::{SterimolCalculator, SterimolParams};",
+    "line": 26,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub use xyz::{",
+    "line": 27,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub struct DescriptorError(pub(crate) String);",
+    "line": 34,
+    "path": "src/geometry/mod.rs"
+  },
+  {
+    "declaration": "pub struct PyramidalizationParams {",
+    "line": 12,
+    "path": "src/geometry/pyramidalization.rs"
+  },
+  {
+    "declaration": "pub struct PyramidalizationCalculator;",
+    "line": 31,
+    "path": "src/geometry/pyramidalization.rs"
+  },
+  {
+    "declaration": "pub fn compute(",
+    "line": 42,
+    "path": "src/geometry/pyramidalization.rs"
+  },
+  {
+    "declaration": "pub struct SterimolParams {",
+    "line": 6,
+    "path": "src/geometry/sterimol.rs"
+  },
+  {
+    "declaration": "pub struct SterimolCalculator;",
+    "line": 17,
+    "path": "src/geometry/sterimol.rs"
+  },
+  {
+    "declaration": "pub fn compute(",
+    "line": 28,
+    "path": "src/geometry/sterimol.rs"
+  },
+  {
+    "declaration": "pub fn compute_with_dummy(",
+    "line": 61,
+    "path": "src/geometry/sterimol.rs"
+  },
+  {
+    "declaration": "pub fn compute_with_dummy_with_sampling(",
+    "line": 87,
+    "path": "src/geometry/sterimol.rs"
+  },
+  {
+    "declaration": "pub struct Atom {",
+    "line": 10,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn new(element: impl Into<String>, position: Vec3) -> Self {",
+    "line": 22,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub struct Molecule {",
+    "line": 34,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub struct MolecularFrame {",
+    "line": 43,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn bonded_neighbors(&self, donor: usize) -> Option<Vec<usize>> {",
+    "line": 51,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn from_xyz_file(path: &Path) -> Result<Molecule, Box<dyn Error>> {",
+    "line": 75,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub enum GeometryError {",
+    "line": 84,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn parse_coordinate_file(path: impl AsRef<Path>) -> Result<Vec<Molecule>, GeometryError> {",
+    "line": 116,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn parse_coordinate_file_with_topology(",
+    "line": 124,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn parse_xyz(input: &str) -> Result<Molecule, GeometryError> {",
+    "line": 149,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn parse_sdf(input: &str) -> Result<Vec<Molecule>, GeometryError> {",
+    "line": 176,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn parse_sdf_with_topology(input: &str) -> Result<Vec<MolecularFrame>, GeometryError> {",
+    "line": 184,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn van_der_waals_radius(element: &str) -> f32 {",
+    "line": 351,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub fn covalent_radius(element: &str) -> f32 {",
+    "line": 377,
+    "path": "src/geometry/xyz.rs"
+  },
+  {
+    "declaration": "pub const BOLTZMANN_CONSTANT_J_K: f64 = 1.380_649e-23;",
+    "line": 2,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub const PLANCK_CONSTANT_J_S: f64 = 6.626_070_15e-34;",
+    "line": 4,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub const GAS_CONSTANT_KCAL_MOL_K: f64 = 0.001_987_204_258_640_831_6;",
+    "line": 6,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub enum RateConstantError {",
+    "line": 11,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub struct ProductRatio {",
+    "line": 33,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub struct EyringKineticLink;",
+    "line": 46,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn calculate_log_rate_constant(",
+    "line": 52,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn calculate_rate_constant_checked(",
+    "line": 67,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn calculate_rate_constant(activation_free_energy_kcal: f32, temp_k: f32) -> f32 {",
+    "line": 88,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn calculate_enantiomeric_ratio(ddg_kcal: f32, temp_k: f32) -> (f32, f32) {",
+    "line": 104,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn calculate_enantiomeric_excess(ddg_kcal: f32, temp_k: f32) -> f32 {",
+    "line": 116,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn product_ratio(ddg_kcal: f32, temp_k: f32) -> ProductRatio {",
+    "line": 130,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub fn product_ratios_over_range(",
+    "line": 157,
+    "path": "src/kinetics/eyring.rs"
+  },
+  {
+    "declaration": "pub use eyring::{",
+    "line": 5,
+    "path": "src/kinetics/mod.rs"
+  },
+  {
+    "declaration": "pub mod coordination;",
+    "line": 4,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod electronic;",
+    "line": 5,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod featurization;",
+    "line": 6,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod reliability;",
+    "line": 7,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod density;",
+    "line": 9,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod ensemble;",
+    "line": 12,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod geometry;",
+    "line": 13,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod kinetics;",
+    "line": 14,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod model;",
+    "line": 15,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod profiles;",
+    "line": 16,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod profiling;",
+    "line": 18,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub mod storage;",
+    "line": 19,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub use geometry::{",
+    "line": 52,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub use kinetics::{EyringKineticLink, ProductRatio};",
+    "line": 58,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub use model::{",
+    "line": 59,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub use storage::{",
+    "line": 64,
+    "path": "src/lib.rs"
+  },
+  {
+    "declaration": "pub const SUPPORTED_DATASET_SPLITS: [&str; 4] = [\"train\", \"external\", \"blind\", \"test\"];",
+    "line": 12,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn is_supported_split(value: &str) -> bool {",
+    "line": 16,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub struct ReactionLabel {",
+    "line": 27,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn new(",
+    "line": 42,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn is_training(&self) -> bool {",
+    "line": 56,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn training_group(&self) -> &str {",
+    "line": 66,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub struct TrainingSplit {",
+    "line": 78,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn from_labels(labels: &[ReactionLabel]) -> Result<Self, String> {",
+    "line": 90,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn training_indices(&self) -> &[usize] {",
+    "line": 119,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn frozen_indices(&self) -> &[usize] {",
+    "line": 125,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn training_groups(&self) -> &[String] {",
+    "line": 131,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub fn training_group_count(&self) -> usize {",
+    "line": 137,
+    "path": "src/model/dataset.rs"
+  },
+  {
+    "declaration": "pub struct TrainingGeometry {",
+    "line": 28,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub struct PredictionIntervalEvaluator<'a> {",
+    "line": 73,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn new(geometry: &'a TrainingGeometry) -> Self {",
+    "line": 81,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn prediction_interval(",
+    "line": 90,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub struct NeighborCalibration {",
+    "line": 122,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn from_points(points: &[Vec<f64>]) -> Option<Self> {",
+    "line": 146,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub enum DomainRule {",
+    "line": 208,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn threshold(self, calibration: &NeighborCalibration) -> f64 {",
+    "line": 224,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn label(self) -> &'static str {",
+    "line": 235,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn rule(self) -> &'static str {",
+    "line": 245,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub enum DomainVerdict {",
+    "line": 268,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn label(self) -> &'static str {",
+    "line": 283,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub struct DescriptorExceedance {",
+    "line": 295,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub struct ApplicabilityAssessment {",
+    "line": 311,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn validate(&self) -> Result<(), String> {",
+    "line": 357,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn design_vector(&self, expanded: &[f32; MODEL_FEATURE_COUNT]) -> Vec<f64> {",
+    "line": 441,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn leverage(&self, expanded: &[f32; MODEL_FEATURE_COUNT]) -> Option<f64> {",
+    "line": 461,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn degrees_of_freedom(&self) -> Option<usize> {",
+    "line": 480,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn t_multiplier(&self) -> Option<f64> {",
+    "line": 488,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn prediction_interval(",
+    "line": 501,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn standardized_point(&self, expanded: &[f32; MODEL_FEATURE_COUNT]) -> Vec<f64> {",
+    "line": 523,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn nearest_training_neighbour(",
+    "line": 529,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn nearest_training_label(&self, expanded: &[f32; MODEL_FEATURE_COUNT]) -> Option<String> {",
+    "line": 551,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn nearest_training_distance(&self, expanded: &[f32; MODEL_FEATURE_COUNT]) -> Option<f64> {",
+    "line": 558,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn mahalanobis_distance(",
+    "line": 581,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn confidence_interval(",
+    "line": 632,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn student_t_two_sided_quantile(alpha: f64, df: f64) -> f64 {",
+    "line": 814,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub fn assess_applicability(",
+    "line": 868,
+    "path": "src/model/domain.rs"
+  },
+  {
+    "declaration": "pub struct ScoredPrediction {",
+    "line": 17,
+    "path": "src/model/evaluation.rs"
+  },
+  {
+    "declaration": "pub struct EvaluationSummary {",
+    "line": 29,
+    "path": "src/model/evaluation.rs"
+  },
+  {
+    "declaration": "pub fn score_frozen_predictions(",
+    "line": 44,
+    "path": "src/model/evaluation.rs"
+  },
+  {
+    "declaration": "pub enum DescriptorAggregation {",
+    "line": 9,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub const fn label(self) -> &'static str {",
+    "line": 23,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub fn from_label(value: &str) -> Result<Self, String> {",
+    "line": 32,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub const MODEL_FEATURE_COUNT: usize = 8;",
+    "line": 44,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub const MODEL_FEATURE_NAMES: [&str; MODEL_FEATURE_COUNT] = [",
+    "line": 47,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub fn expand_features(record: &PackedReactionRecord) -> [f32; 8] {",
+    "line": 65,
+    "path": "src/model/features.rs"
+  },
+  {
+    "declaration": "pub struct FitOptions {",
+    "line": 10,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct ModelMetrics {",
+    "line": 34,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct BaselineReport {",
+    "line": 43,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct CoefficientInterval {",
+    "line": 57,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct BootstrapEnsemble {",
+    "line": 77,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct FeatureDomain {",
+    "line": 97,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub struct ScientificFitReport {",
+    "line": 108,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub fn fit_scientific_model(",
+    "line": 162,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub fn fit_scientific_model_grouped(",
+    "line": 174,
+    "path": "src/model/fit.rs"
+  },
+  {
+    "declaration": "pub mod dataset;",
+    "line": 17,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub mod evaluation;",
+    "line": 19,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub mod portable;",
+    "line": 22,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub mod training;",
+    "line": 24,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use dataset::{ReactionLabel, TrainingSplit, is_supported_split};",
+    "line": 26,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use domain::{",
+    "line": 27,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use evaluation::{EvaluationSummary, ScoredPrediction, score_frozen_predictions};",
+    "line": 32,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use features::{",
+    "line": 33,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use fit::{",
+    "line": 36,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use portable::{",
+    "line": 40,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use regress::RegressXPredictor;",
+    "line": 46,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub use training::{FrozenPrediction, TrainedModel, applicability_status, train_scientific_model};",
+    "line": 47,
+    "path": "src/model/mod.rs"
+  },
+  {
+    "declaration": "pub const PORTABLE_SCHEMA_VERSION: u32 = 3;",
+    "line": 64,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub const LEGACY_SCHEMA_VERSION: u32 = 1;",
+    "line": 71,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub enum ModelFormatError {",
+    "line": 80,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub enum Optimization {",
+    "line": 132,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn label(self) -> &'static str {",
+    "line": 148,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ResponseSpec {",
+    "line": 160,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn transition_state_energy_difference(",
+    "line": 183,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub enum FeatureTransform {",
+    "line": 204,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct FeatureSpaceSpec {",
+    "line": 215,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn physical_organic_v1() -> Self {",
+    "line": 227,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ModelTerm {",
+    "line": 264,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct InferenceSpec {",
+    "line": 281,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct DatasetDigest {",
+    "line": 292,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct TrainingProvenance {",
+    "line": 305,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ReactionProvenance {",
+    "line": 320,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ModelProvenance {",
+    "line": 331,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct CreationMetadata {",
+    "line": 344,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn now(produced_by: impl Into<String>) -> Self {",
+    "line": 354,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub enum Severity {",
+    "line": 365,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ModelIssue {",
+    "line": 374,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct DescriptorSummary {",
+    "line": 406,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct ModelSummary {",
+    "line": 421,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct PortableModel {",
+    "line": 456,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn from_fit_report(",
+    "line": 495,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn from_json(text: &str) -> Result<Self, ModelFormatError> {",
+    "line": 555,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn to_json(&self) -> Result<String, ModelFormatError> {",
+    "line": 583,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn schema_version(&self) -> u32 {",
+    "line": 591,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn is_portable(&self) -> bool {",
+    "line": 600,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn inference(&self) -> Result<&InferenceSpec, ModelFormatError> {",
+    "line": 605,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn provenance(&self) -> Result<&ModelProvenance, ModelFormatError> {",
+    "line": 614,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn predictor(&self) -> RegressXPredictor {",
+    "line": 624,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn missing_provenance(&self) -> Vec<&'static str> {",
+    "line": 633,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn summary(&self) -> ModelSummary {",
+    "line": 659,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn validate(&self) -> Result<(), ModelFormatError> {",
+    "line": 719,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn issues(&self) -> Vec<ModelIssue> {",
+    "line": 756,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct Diagnosis {",
+    "line": 1198,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn has_errors(&self) -> bool {",
+    "line": 1208,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn count(&self, severity: Severity) -> usize {",
+    "line": 1216,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub fn diagnose(text: &str) -> Diagnosis {",
+    "line": 1230,
+    "path": "src/model/portable.rs"
+  },
+  {
+    "declaration": "pub struct RegressXPredictor {",
+    "line": 7,
+    "path": "src/model/regress.rs"
+  },
+  {
+    "declaration": "pub const fn new(weights: [f32; 8]) -> Self {",
+    "line": 15,
+    "path": "src/model/regress.rs"
+  },
+  {
+    "declaration": "pub const fn weights(&self) -> &[f32; 8] {",
+    "line": 21,
+    "path": "src/model/regress.rs"
+  },
+  {
+    "declaration": "pub fn predict(&self, record: &PackedReactionRecord) -> f32 {",
+    "line": 28,
+    "path": "src/model/regress.rs"
+  },
+  {
+    "declaration": "pub fn predict_batch(&self, records: &[PackedReactionRecord]) -> Vec<f32> {",
+    "line": 40,
+    "path": "src/model/regress.rs"
+  },
+  {
+    "declaration": "pub struct FrozenPrediction {",
+    "line": 23,
+    "path": "src/model/training.rs"
+  },
+  {
+    "declaration": "pub struct TrainedModel {",
+    "line": 38,
+    "path": "src/model/training.rs"
+  },
+  {
+    "declaration": "pub fn train_scientific_model(",
+    "line": 51,
+    "path": "src/model/training.rs"
+  },
+  {
+    "declaration": "pub fn applicability_status(record: &PackedReactionRecord, report: &ScientificFitReport) -> String {",
+    "line": 115,
+    "path": "src/model/training.rs"
+  },
+  {
+    "declaration": "pub struct RadiusSample<T> {",
+    "line": 12,
+    "path": "src/profiles.rs"
+  },
+  {
+    "declaration": "pub struct HardSphereProfile {",
+    "line": 19,
+    "path": "src/profiles.rs"
+  },
+  {
+    "declaration": "pub struct DensityProfile {",
+    "line": 30,
+    "path": "src/profiles.rs"
+  },
+  {
+    "declaration": "pub fn buried_volume_scan(",
+    "line": 52,
+    "path": "src/profiles.rs"
+  },
+  {
+    "declaration": "pub fn buried_volume_scan(",
+    "line": 127,
+    "path": "src/profiles.rs"
+  },
+  {
+    "declaration": "pub struct Span {",
+    "line": 112,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub fn enter(",
+    "line": 119,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub struct TrackingAllocator;",
+    "line": 198,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub struct AllocationSnapshot {",
+    "line": 256,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub fn allocation_snapshot() -> AllocationSnapshot {",
+    "line": 267,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub struct Session {",
+    "line": 303,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub fn from_env() -> Option<Self> {",
+    "line": 310,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub fn finish(self) -> io::Result<()> {",
+    "line": 321,
+    "path": "src/profiling.rs"
+  },
+  {
+    "declaration": "pub struct DomainPoint {",
+    "line": 8,
+    "path": "src/reliability.rs"
+  },
+  {
+    "declaration": "pub struct FeatureDomainModel {",
+    "line": 14,
+    "path": "src/reliability.rs"
+  },
+  {
+    "declaration": "pub struct DomainAssessment {",
+    "line": 30,
+    "path": "src/reliability.rs"
+  },
+  {
+    "declaration": "pub fn fit(",
+    "line": 68,
+    "path": "src/reliability.rs"
+  },
+  {
+    "declaration": "pub fn assess(&self, values: &[f64], family: &str) -> Result<DomainAssessment, String> {",
+    "line": 201,
+    "path": "src/reliability.rs"
+  },
+  {
+    "declaration": "pub use pack::{SigPackReader, SigPackV2Reader, SigPackV2Writer, SigPackWriter};",
+    "line": 6,
+    "path": "src/storage/mod.rs"
+  },
+  {
+    "declaration": "pub use schema::{",
+    "line": 7,
+    "path": "src/storage/mod.rs"
+  },
+  {
+    "declaration": "pub struct SigPackWriter;",
+    "line": 9,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn export(records: &[PackedReactionRecord], output_path: &Path) -> io::Result<()> {",
+    "line": 16,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub struct SigPackReader {",
+    "line": 27,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub struct SigPackV2Writer;",
+    "line": 33,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn export(records: &[PackedReactionRecordV2], output_path: &Path) -> io::Result<()> {",
+    "line": 36,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub struct SigPackV2Reader {",
+    "line": 48,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn open(input_path: &Path) -> io::Result<Self> {",
+    "line": 53,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn header(&self) -> &SigPackHeaderV2 {",
+    "line": 78,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn records(&self) -> &[PackedReactionRecordV2] {",
+    "line": 83,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn len(&self) -> usize {",
+    "line": 88,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn is_empty(&self) -> bool {",
+    "line": 93,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn open(input_path: &Path) -> io::Result<SigPackReader> {",
+    "line": 154,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn records(&self) -> &[PackedReactionRecord] {",
+    "line": 185,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn len(&self) -> usize {",
+    "line": 194,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub fn is_empty(&self) -> bool {",
+    "line": 200,
+    "path": "src/storage/pack.rs"
+  },
+  {
+    "declaration": "pub struct PackedReactionRecord {",
+    "line": 9,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub struct PackedBuriedVolumeRecord {",
+    "line": 37,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub struct PackedReactionRecordV2 {",
+    "line": 60,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub struct SigPackHeaderV2 {",
+    "line": 68,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const MAGIC: [u8; 8] = *b\"SIGPKV2\\0\";",
+    "line": 79,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const SCHEMA_VERSION: u32 = 2;",
+    "line": 80,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const ENDIAN_MARKER: u32 = 0x0102_0304;",
+    "line": 81,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const DESCRIPTOR_COUNT: u32 = 32;",
+    "line": 82,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub fn new(record_count: usize) -> Self {",
+    "line": 85,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const ENSEMBLE_SCHEMA_VERSION: f32 = 1.0;",
+    "line": 100,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub fn from_sterimol(l: f32, b1: f32, b5: f32) -> Self {",
+    "line": 104,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub fn from_ensemble(",
+    "line": 116,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn l_min(&self) -> f32 {",
+    "line": 150,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn l_max(&self) -> f32 {",
+    "line": 156,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn b1_min(&self) -> f32 {",
+    "line": 162,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn b1_max(&self) -> f32 {",
+    "line": 168,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn b5_min(&self) -> f32 {",
+    "line": 174,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn b5_max(&self) -> f32 {",
+    "line": 180,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub fn conformer_count(&self) -> usize {",
+    "line": 186,
+    "path": "src/storage/schema.rs"
+  },
+  {
+    "declaration": "pub const fn ensemble_energy_span(&self) -> f32 {",
+    "line": 192,
+    "path": "src/storage/schema.rs"
+  }
+]

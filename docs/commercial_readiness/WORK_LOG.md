@@ -271,3 +271,30 @@ this log is not a declaration of readiness.
 - A final measurement controller initially failed on a deliberately absent
   electronic input after its evaluation runs; retained its controller/logs and
   corrected optional-input handling. No engine result or fixture was changed.
+
+## 2026-12-07 — Clean reproduction and final local assessment
+
+- Restored committed source with fresh target directories and offline cached
+  dependencies. The first restore omitted the 56-file historical conformer
+  corpus required by one library test; preserved its failure, restored that
+  local-only corpus and passed all 64 library tests without weakening assertions.
+  The verification checkout is not a redistribution package.
+- Clean Rust 1.85 CLI/library/consumer and clean Maturin wheel builds succeed.
+  Six examples and eight adversarial workflows pass in fresh CPython 3.11–3.14
+  environments with no optional scientific packages. The clean wheel then passes
+  all 74 binding tests on 3.12 using an explicitly selected existing offline cache.
+- Current Windows x86-64/macOS ARM64 cross-checks pass. Restricting a Unix-only
+  test module removes a Windows import warning; `-Dwarnings` cross-check passes.
+  No current non-Linux runtime claim follows. Final full Rust regression passes
+  418 tests and strict all-feature/all-target Clippy passes.
+- Current matched-volume preflight passes 840 ordered native/Morfeus/DBSTEP rows
+  across five worker counts. The separate timing attempt refuses to run at
+  0.3705 busy cores under the unchanged 0.15 threshold; zero timing samples.
+- Added public-source use-case analysis, executable Amdahl/cost assumptions,
+  production guide, platform matrix, claims register and FINAL_REPORT. Assessment
+  is a commercial evaluation candidate, with ownership/distribution/customer
+  and platform qualification gates explicitly unresolved.
+- The first explicit-allowlist local evaluation archive passes extraction/hash
+  checks, fresh offline installation, examples, adversarial checks, 100-record
+  evaluation and bundled CLI execution. A final archive refresh incorporates the
+  completed internal claim status; neither archive is externally distributed.

@@ -1,0 +1,134 @@
+{
+  "basis_commit": "2ea12e98e4ee4c41151f2df25d79ffe3a1914bd5",
+  "lock_changes": {
+    "Cargo.lock": {
+      "removed": [
+        [
+          "serde_json",
+          "1.0.151"
+        ]
+      ],
+      "added": [
+        [
+          "serde_json",
+          "1.0.157"
+        ]
+      ],
+      "before_sha256": "6fc56998d9bf2a41e27fa9b91af0ce674cc77f1252e382ee6ab39b8985494463",
+      "after_sha256": "85be7ebc90ca329823b970f7b41bed6eaf167ee29652c7efea2eb5f69e5f5694"
+    },
+    "python/Cargo.lock": {
+      "removed": [
+        [
+          "pyo3",
+          "0.28.2"
+        ],
+        [
+          "pyo3-build-config",
+          "0.28.2"
+        ],
+        [
+          "pyo3-ffi",
+          "0.28.2"
+        ],
+        [
+          "pyo3-macros",
+          "0.28.2"
+        ],
+        [
+          "pyo3-macros-backend",
+          "0.28.2"
+        ],
+        [
+          "serde_json",
+          "1.0.151"
+        ]
+      ],
+      "added": [
+        [
+          "pyo3",
+          "0.29.0"
+        ],
+        [
+          "pyo3-build-config",
+          "0.29.0"
+        ],
+        [
+          "pyo3-ffi",
+          "0.29.0"
+        ],
+        [
+          "pyo3-macros",
+          "0.29.0"
+        ],
+        [
+          "pyo3-macros-backend",
+          "0.29.0"
+        ],
+        [
+          "serde_json",
+          "1.0.157"
+        ]
+      ],
+      "before_sha256": "cc3a03831271b1efaa4e286f6765a8759627431755fb2c0444638b85d94a19b3",
+      "after_sha256": "1a0c7d8226db4aaea4fa33293428c0de4932a35443317f4a914978f10d909aa1"
+    },
+    "uv.lock": {
+      "removed": [
+        [
+          "certifi",
+          "2026.7.22"
+        ],
+        [
+          "pillow",
+          "12.3.0"
+        ],
+        [
+          "urllib3",
+          "2.7.0"
+        ]
+      ],
+      "added": [
+        [
+          "certifi",
+          "2026.11.20"
+        ],
+        [
+          "pillow",
+          "13.0.0"
+        ],
+        [
+          "urllib3",
+          "2.8.0"
+        ]
+      ],
+      "before_sha256": "78b324f85d00c9213c6fe93e2746c4a9875eb4b496508a73b6ecc78acedee0e4",
+      "after_sha256": "f8d6defabed0b47a815949e8e4bea19feadd41543559af5ce99e370332960dc4"
+    }
+  },
+  "audited_files": {
+    "Cargo.toml": "af699968eda5244ddd737094d3b3e16fb5a5ddd0b182ac220b55c5cdd4a087ed",
+    "python/Cargo.toml": "513b18e68727030e877afcd02f68fe641a805397b96419db8aefad3233b345ef",
+    "docs/commercial_readiness/fuzz/Cargo.toml": "24c767d4f30fecf67275b5a90cede61b8e615e62a4750808e26403260cb62f9a",
+    "docs/commercial_readiness/fuzz/Cargo.lock": "3abecad8c3e8bd289978f1012f92cc6b8bd32903bf72831ce7550d8e7c7a89a5",
+    "docs/commercial_readiness/fuzz/fuzz_targets/parsers.rs": "5eb432801828997553b2cd9a2074fe7296d5828b11d2d8e2b11035c338422df8",
+    "docs/commercial_readiness/deny.toml": "af68ea069ecd808554fff9e532669b662e8ead0acd2526460a68247ac032f675",
+    "docs/commercial_readiness/inventory_python_environment.py": "89e88255158bc03b0fa8b83520427a4ef346c81bcfb0fed77578bfcaacafb07f"
+  },
+  "fuzz_final_corpus": {
+    "path": ".stericx/commercial_readiness/final_fuzz_corpus.tar.gz",
+    "bytes": 552974,
+    "sha256": "a746a1d689e846efdd8c26a691c1727ca4dbd79b5a5c1217bc01744ff33d7841",
+    "members": 4803,
+    "limitation": "Final evolving corpus; original starting mutation corpus was not snapshotted."
+  },
+  "tools": {
+    "cargo_audit": "0.23.0",
+    "cargo_deny": "0.22.3",
+    "cargo_fuzz": "0.13.2",
+    "miri_toolchain": "nightly-2026-07-17 (1.99.0-nightly 3d50c25bc 2026-07-16)",
+    "valgrind": "3.26.0",
+    "strace": "6.19",
+    "pip_audit": "2.10.1"
+  }
+}

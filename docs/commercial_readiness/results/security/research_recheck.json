@@ -1,0 +1,89 @@
+{
+  "exact": true,
+  "changed_sections": [],
+  "compared_sections": [
+    "ablations",
+    "controls",
+    "correlation",
+    "historical_reproduction",
+    "influence",
+    "ligand_deletions",
+    "observations",
+    "scope"
+  ],
+  "current_environment": {
+    "utc": "2026-12-07T21:59:42.707656+00:00",
+    "source_commit": "2ea12e98e4ee4c41151f2df25d79ffe3a1914bd5",
+    "files": {
+      ".stericx/coordination_electronics/models_v1/dataset.json": "ff9cdbb87e32087643139582995aa6e720006c50bd597b29f24d6248c3cb418b",
+      ".stericx/coordination_electronics/models_v1/panels.json": "388d807abf317c3dbe5f258de558b9aea2fac923250b9de01e915f0a1bc56ed6",
+      ".stericx/coordination_electronics/models_v1/prefit_lock.json": "ed1a79cbab40b2f30273ac3d6196e8488c333a7f12ea276fe87fb760ea468893",
+      ".stericx/coordination_electronics/models_v1/primary_family_ridge_predictions.json": "06dc78d0716a8110a406563061a8e2e4f3db6df04641cbc621cd9eb9f612d4a0",
+      "docs/coordination_electronics/modeling.py": "4cd31cd02772a5d95d0ad7fffcf3d18f07d8e290301e88f2b8ac6d259926716b",
+      "docs/commercial_readiness/electronic_ablation.py": "973f50dccde167a93285491d4c35a6e2a555a5c56e15ab3d09c1afdf1bf19e7e",
+      ".stericx/commercial_readiness/research_environment_recheck/ELECTRONIC_ABLATION_PROTOCOL.md": "a73c010ab0c3fcfe7ac71a9bb1dfc3bc247e1b3e3490f8e69aaf4c163dded0c8"
+    },
+    "versions": {
+      "python": "3.13.14",
+      "numpy": "2.5.1",
+      "scipy": "1.18.0",
+      "sklearn": "1.9.0"
+    },
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "columns": [
+      "electronic.spatial.HOMO",
+      "electronic.spatial.LUMO",
+      "electronic.donor_charge.gfn2_xtb_atomic"
+    ],
+    "alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "subsets": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "families": {
+      "acyclic": 140,
+      "cyclohexyl": 150,
+      "adamantyl": 100
+    },
+    "reproduction_tolerance": 1e-10
+  },
+  "reports": {
+    "docs/commercial_readiness/results/electronic_ablation.json": "34a8a93af641d994426ecc38dd26aa3b96fbd278a722996a589516924cd6f54f",
+    ".stericx/commercial_readiness/research_environment_recheck/results/electronic_ablation.json": "6482be73c8610338cf96ded8f7ace637e815600792ac40b35506ad0d89d0eff4"
+  }
+}

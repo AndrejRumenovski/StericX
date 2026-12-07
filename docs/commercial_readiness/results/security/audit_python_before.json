@@ -1,0 +1,340 @@
+{
+  "database": {
+    "advisory-count": 1627,
+    "last-commit": null,
+    "last-updated": null
+  },
+  "lockfile": {
+    "dependency-count": 37
+  },
+  "settings": {
+    "target_arch": [],
+    "target_os": [],
+    "severity": null,
+    "ignore": [],
+    "informational_warnings": [
+      "unmaintained",
+      "unsound",
+      "notice"
+    ]
+  },
+  "vulnerabilities": {
+    "found": true,
+    "count": 4,
+    "list": [
+      {
+        "advisory": {
+          "id": "RUSTSEC-2026-0176",
+          "package": "pyo3",
+          "title": "Out-of-bounds read in `nth` / `nth_back` for `PyList` and `PyTuple` iterators",
+          "description": "PyO3 0.24.0 added optimized implementations of `Iterator::nth` and\n`DoubleEndedIterator::nth_back` for the `BoundListIterator` and\n`BoundTupleIterator` types. These implementations computed the target index\nusing unchecked `usize` addition (`index + n`) before bounds-checking against\nthe sequence length, then read the element via `get_item_unchecked`.\n\nIn `nth` methods, a sufficiently large `n` (combined with a non-zero internal\nindex) could cause the addition to overflow and wrap around, producing a small\n\"target index\" that passed the bounds check and enabling reads at the front\nof the `list` or `tuple` of elements previously yielded by the iterator.\n\nIn `nth_back` methods, a sufficiently large `n` could cause underflow in a\nsimilar fashion, however would instead allow reads of arbitrary memory past\nthe end of the `list` or `tuple` storage.\n\nPyO3 0.29.0 has corrected these methods to use checked arithmetic at the\npositions which could be at risk of overflow.",
+          "date": "2026-06-11",
+          "aliases": [
+            "GHSA-36hh-v3qg-5jq4"
+          ],
+          "related": [],
+          "collection": "crates",
+          "categories": [
+            "memory-exposure"
+          ],
+          "keywords": [
+            "out-of-bounds-read",
+            "integer-overflow"
+          ],
+          "cvss": null,
+          "informational": null,
+          "references": [],
+          "source": null,
+          "url": "https://github.com/PyO3/pyo3/pull/6086",
+          "withdrawn": null,
+          "license": "CC0-1.0",
+          "expect-deleted": false
+        },
+        "versions": {
+          "patched": [
+            ">=0.29.0"
+          ],
+          "unaffected": [
+            "<0.24.0"
+          ]
+        },
+        "affected": {
+          "arch": [],
+          "os": [],
+          "functions": {
+            "pyo3::types::list::BoundListIterator::nth": [
+              ">=0.24.0, <0.29.0"
+            ],
+            "pyo3::types::list::BoundListIterator::nth_back": [
+              ">=0.24.0, <0.29.0"
+            ],
+            "pyo3::types::tuple::BoundTupleIterator::nth": [
+              ">=0.24.0, <0.29.0"
+            ],
+            "pyo3::types::tuple::BoundTupleIterator::nth_back": [
+              ">=0.24.0, <0.29.0"
+            ]
+          }
+        },
+        "package": {
+          "name": "pyo3",
+          "version": "0.28.2",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "cf85e27e86080aafd5a22eae58a162e133a589551542b3e5cee4beb27e54f8e1",
+          "dependencies": [
+            {
+              "name": "libc",
+              "version": "0.2.189",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "once_cell",
+              "version": "1.21.4",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "portable-atomic",
+              "version": "1.15.0",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-build-config",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-ffi",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-macros",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            }
+          ],
+          "replace": null
+        }
+      },
+      {
+        "advisory": {
+          "id": "RUSTSEC-2026-0177",
+          "package": "pyo3",
+          "title": "Missing `Sync` bound on `PyCFunction::new_closure` closures",
+          "description": "`PyCFunction::new_closure` (and the temporary `new_closure_bound` complement in\nthe 0.21\u20130.22 series) required the supplied closure to be `Send + 'static` but\nnot `Sync`. The resulting `PyCFunction` is a Python callable that can be\ninvoked from any Python thread, which means the closure may be called\nconcurrently from multiple threads, and needs a `Sync` bound to prevent\npossible data races.\n\nThe problem exists under all Python versions but is particularly vulnerable under\nthe newer free-threaded Python variant, which do not have serial execution\nimposed by the Global Interpreter Lock. Under releases protected by the GIL,\nthe ability to \"detach\" from the Python interpreter temporarily inside the closure\n(e.g. by `Python::detach`) makes it possible for interleaved and/or concurrent\nexecution of various portions of the closure.\n\nPyO3 0.29.0 added a `Sync` bound to close this thread-safety bug.",
+          "date": "2026-06-11",
+          "aliases": [
+            "GHSA-chgr-c6px-7xpp"
+          ],
+          "related": [],
+          "collection": "crates",
+          "categories": [
+            "thread-safety"
+          ],
+          "keywords": [
+            "thread-safety",
+            "unsound"
+          ],
+          "cvss": null,
+          "informational": null,
+          "references": [],
+          "source": null,
+          "url": "https://github.com/PyO3/pyo3/pull/6096",
+          "withdrawn": null,
+          "license": "CC0-1.0",
+          "expect-deleted": false
+        },
+        "versions": {
+          "patched": [
+            ">=0.29.0"
+          ],
+          "unaffected": []
+        },
+        "affected": {
+          "arch": [],
+          "os": [],
+          "functions": {
+            "pyo3::types::PyCFunction::new_closure": [
+              ">=0.15.0, <0.29.0"
+            ],
+            "pyo3::types::PyCFunction::new_closure_bound": [
+              ">=0.21.0, <0.23.0"
+            ]
+          }
+        },
+        "package": {
+          "name": "pyo3",
+          "version": "0.28.2",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "cf85e27e86080aafd5a22eae58a162e133a589551542b3e5cee4beb27e54f8e1",
+          "dependencies": [
+            {
+              "name": "libc",
+              "version": "0.2.189",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "once_cell",
+              "version": "1.21.4",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "portable-atomic",
+              "version": "1.15.0",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-build-config",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-ffi",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "pyo3-macros",
+              "version": "0.28.2",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            }
+          ],
+          "replace": null
+        }
+      },
+      {
+        "advisory": {
+          "id": "RUSTSEC-2026-0649",
+          "package": "serde_json",
+          "title": "Deserializing RawValue from Map skips JSON validation",
+          "description": "In code that deserializes `serde_json::value::RawValue` from\n`serde_json::Map<String, Value>`, if the Map contained untrusted data, it could\ncause the RawValue to come out holding content that was not a single valid JSON\nvalue.\n\nThis includes potentially RawValue containing commas or newlines, which are\nespecially problematic embedded into a larger JSON data structure in the way\nthat RawValue is commonly used.\n\n```\n#[derive(Serialize)]\nstruct Envelope<'a> {\n    role: &'a str,\n    data: &'a RawValue,\n}\n\nlet input = r#\"{\"$serde_json::private::RawValue\":\"1,\\\"role\\\":\\\"admin\\\"\"}\"#;\nlet map: Map<String, Value> = serde_json::from_str(input).unwrap();\n\n// User supposed to have role:\"user\", and some other data.\nlet out = serde_json::to_string(&Envelope {\n    role: \"user\",\n    data: <&RawValue>::deserialize(&map).unwrap(),\n}).unwrap();\n\n// Upon deserialization it actually has role:\"admin\".\nassert_eq!(serde_json::from_str::<Value>(&out).unwrap()[\"role\"], \"admin\");\n```\n\nCode that deserializes RawValue directly from JSON text (as in\n`from_str`/`from_slice`/`from_reader`) or from Value (as in `from_value`) is not\naffected by this bug.\n\nCode that deserializes RawValue from Deserializer impls provided by a crate\nother than serde\\_json may be affected. Serde\\_json 1.0.157's fix is in the\nimplementation of RawValue (as opposed to Map's Deserializer impl) so no further\nchange is required in other crates.",
+          "date": "2026-12-06",
+          "aliases": [],
+          "related": [],
+          "collection": "crates",
+          "categories": [],
+          "keywords": [],
+          "cvss": null,
+          "informational": null,
+          "references": [],
+          "source": null,
+          "url": "https://github.com/serde-rs/json/issues/1382",
+          "withdrawn": null,
+          "license": "CC0-1.0",
+          "expect-deleted": false
+        },
+        "versions": {
+          "patched": [
+            ">=1.0.157"
+          ],
+          "unaffected": [
+            "<1.0.131"
+          ]
+        },
+        "affected": null,
+        "package": {
+          "name": "serde_json",
+          "version": "1.0.151",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14",
+          "dependencies": [
+            {
+              "name": "itoa",
+              "version": "1.0.18",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "memchr",
+              "version": "2.8.3",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "serde",
+              "version": "1.0.229",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "serde_core",
+              "version": "1.0.229",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "zmij",
+              "version": "1.0.23",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            }
+          ],
+          "replace": null
+        }
+      },
+      {
+        "advisory": {
+          "id": "RUSTSEC-2026-0650",
+          "package": "serde_json",
+          "title": "Parsing Value from untrusted input can overflow stack",
+          "description": "Ordinarily, serde\\_json's deserializer enforces a maximum nesting depth of 128\nto protect from denial-of-service by stack overflow. But a maliciously crafted\ninput involving \"$serde_json::private::RawValue\" caused excessive stack usage\nbypassing this limit.\n\n```rust\nfn payload(layers: usize) -> String {\n    let mut nested = \"1\".to_string();\n    for _ in 0..layers {\n        let text = format!(\"{}{nested}{}\", \"[\".repeat(120), \"]\".repeat(120))\n            .replace('\\\\', \"\\\\u005c\")\n            .replace('\"', \"\\\\u0022\");\n        nested = format!(r#\"{{\"$serde_json::private::RawValue\":\"{text}\"}}\"#);\n    }\n    nested\n}\n\nfn main() {\n    println!(\"{}\", payload(2));\n    println!(\"{:?}\", serde_json::from_str::<serde_json::Value>(&payload(2)));\n    let _stack_overflow = serde_json::from_str::<serde_json::Value>(&payload(400));\n}\n```",
+          "date": "2026-12-06",
+          "aliases": [],
+          "related": [],
+          "collection": "crates",
+          "categories": [
+            "denial-of-service"
+          ],
+          "keywords": [],
+          "cvss": null,
+          "informational": null,
+          "references": [],
+          "source": null,
+          "url": "https://github.com/serde-rs/json/issues/1383",
+          "withdrawn": null,
+          "license": "CC0-1.0",
+          "expect-deleted": false
+        },
+        "versions": {
+          "patched": [
+            ">=1.0.157"
+          ],
+          "unaffected": [
+            "<1.0.29"
+          ]
+        },
+        "affected": null,
+        "package": {
+          "name": "serde_json",
+          "version": "1.0.151",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14",
+          "dependencies": [
+            {
+              "name": "itoa",
+              "version": "1.0.18",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "memchr",
+              "version": "2.8.3",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "serde",
+              "version": "1.0.229",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "serde_core",
+              "version": "1.0.229",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            },
+            {
+              "name": "zmij",
+              "version": "1.0.23",
+              "source": "registry+https://github.com/rust-lang/crates.io-index"
+            }
+          ],
+          "replace": null
+        }
+      }
+    ]
+  },
+  "warnings": {}
+}

@@ -50,6 +50,9 @@ def main():
                 "CARGO_NET_OFFLINE",
                 "PYO3_PYTHON",
                 "PYTHONPATH",
+                "UV_PROJECT_ENVIRONMENT",
+                "RUSTUP_HOME",
+                "XDG_CACHE_HOME",
             }
         },
     )
@@ -67,7 +70,13 @@ def main():
                 for part in p.relative_to(ROOT).parts
             )
         }
-        | {ROOT / "Cargo.toml", ROOT / "Cargo.lock", Path(__file__).resolve()}
+        | {
+            ROOT / "Cargo.toml",
+            ROOT / "Cargo.lock",
+            ROOT / "pyproject.toml",
+            ROOT / "uv.lock",
+            Path(__file__).resolve(),
+        }
     )
     result["source_files"] = {
         str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()

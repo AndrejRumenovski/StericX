@@ -1,5 +1,46 @@
 # Campaign work log
 
+## 2026-12-07 — Dependency remediation and security/licensing audit
+
+- Dated RustSec scan found two serde_json and two PyO3 advisories. Updated only
+  serde_json to 1.0.157 and PyO3/internal crates to 0.29.0, with minimum manifest
+  constraints and refreshed original third-party notices. Both lock audits now
+  report zero findings; cargo-deny license/source/bans checks pass with explained
+  duplicate-syn/local-path/unused-allowance warnings retained.
+- Added a separately hashed replay controller that changes only the observer's
+  serde_json package pin/checksum and retains the original dependency equality
+  check. Sealed helpers, observations and private scientific adapter remain
+  unchanged. Patched source again reproduces all 128,021 outputs exactly.
+- All-feature Rust: 418 passed. Actual Rust 1.85 production CLI: 182 passed;
+  Python binding also checks on Rust 1.85. Strict Rust and binding Clippy pass.
+  Fresh production/research wheels each pass 74 Python tests offline, with no
+  optional-package smoke first. Wheel SBOM and package contents preserved.
+- Parser fuzzing found no crash in 775,466 initial diagnostic and 572,842
+  production-dependency-aligned executions. Starting mutation corpora were not
+  frozen, so exact-count reproducibility is explicitly limited. Final 4,803-file
+  corpus archived locally with hashes; harness/locks committed separately from
+  production dependencies.
+- Four adversarial parser witnesses pass Miri. Initial setup ran out of system
+  partition space; a workspace-local toolchain/cache succeeded without removing
+  unrelated files. Memcheck synthetic CLI smoke: zero errors/lost bytes, 706
+  bytes reachable. Network syscall trace: none in this tested CLI calculation.
+- Audited research/optional Python dependencies separately. The historical
+  27-package research environment yielded 47 advisory records in certifi, Pillow
+  and urllib3 (including duplicate/alias records). Updated only those three
+  research-lock versions and installed a separate environment, leaving the
+  historical one intact. New 27-package environment and 11-package optional
+  wheel-test environment report zero findings. Every locked ablation scientific
+  result reproduces exactly in the patched Python 3.13.14 environment.
+- Added SECURITY_AUDIT and LICENSE_AUDIT with exact scope and remaining limits.
+  MIT/Apache terms unchanged. Generic Cargo package listing includes research
+  topology fixtures, so that source distribution is not commercially cleared.
+  Imported research archives and unclear/noncommercial dataset rights remain
+  excluded from future evaluation artifacts. Ownership/permission/legal review
+  and explicit distribution authorization remain unresolved release conditions.
+- Campaign continues with production API/docs, bounded local evaluation,
+  industrial workloads/profiling, platform/clean-environment checks, customer
+  value and the final evidence-backed readiness assessment.
+
 ## 2026-12-07 — Baseline and audit
 
 - Created an active integrated campaign and froze all incoming tracked content.

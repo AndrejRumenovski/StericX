@@ -132,5 +132,34 @@ class ExperimentalArchiveTests(CampaignArchiveTests):
             published_records({"records": {"../outside": {}}}, self.campaign)
 
 
+class PredictiveArchiveTests(CampaignArchiveTests):
+    campaign = PurePosixPath("docs/predictive_chemistry")
+
+    def test_hash_only_files_manifest_still_detects_same_size_tampering(self):
+        row = self.records[0]
+        data = {"files": {row["path"]: row["sha256"]}}
+        records = published_records(data, self.campaign, "files")
+        self.assertEqual(self.verify(self.root, records, ["recorded.py"]), 1)
+        self.path.write_bytes(b"value = 2\n")
+        with self.assertRaisesRegex(ValueError, "Hash mismatch"):
+            self.verify(self.root, records, ["recorded.py"])
+
+
+class CoordinationArchiveTests(CampaignArchiveTests):
+    campaign = PurePosixPath("docs/coordination_electronics")
+
+    def test_source_seal_excludes_live_production_from_frozen_campaign_check(self):
+        row = self.records[0]
+        data = {
+            "files": {
+                row["path"]: {k: v for k, v in row.items() if k != "path"},
+                "python/stericx/__init__.py": {"sha256": "0" * 64, "bytes": 1},
+            }
+        }
+        records = published_records(data, self.campaign, "files")
+        self.assertEqual(records, self.records)
+        self.assertEqual(self.verify(self.root, records, ["recorded.py"]), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

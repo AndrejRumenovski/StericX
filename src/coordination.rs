@@ -105,7 +105,7 @@ pub struct CoordinationGeometry {
     pub coordination_number: usize,
     pub distances: Vec<DonorDistance>,
     pub angles: Vec<CoordinationAngle>,
-    /// RMS deviation of the sorted six angles from [90,90,90,90,180,180].
+    /// RMS deviation of the sorted six angles from `[90,90,90,90,180,180]`.
     pub square_planar_angle_rms_degrees: Option<f64>,
     /// RMS deviation from acos(-1/3), for four explicit donors only.
     pub tetrahedral_angle_rms_degrees: Option<f64>,

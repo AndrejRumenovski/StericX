@@ -45,7 +45,9 @@ from ._types import (
 __version__ = "0.4.0rc1"
 
 
-def molecular_features(requests: Sequence[dict], *, threads: int | None = None) -> list[dict]:
+def molecular_features(
+    requests: Sequence[dict], *, threads: int | None = None
+) -> list[dict]:
     """Extract explicit free/metal-centred and validated electronic features in Rust.
 
     Requests follow ``steric_x::featurization::FeatureRequest``. Results retain
@@ -55,28 +57,44 @@ def molecular_features(requests: Sequence[dict], *, threads: int | None = None) 
     return json.loads(_native.molecular_features(_json(list(requests)), threads))
 
 
-def assess_feature_domain(feature_names: Sequence[str], training: Sequence[dict],
-                          candidates: Sequence[dict], *, shrinkage: float = 0.1,
-                          quantile: float = 0.95) -> dict:
+def assess_feature_domain(
+    feature_names: Sequence[str],
+    training: Sequence[dict],
+    candidates: Sequence[dict],
+    *,
+    shrinkage: float = 0.1,
+    quantile: float = 0.95,
+) -> dict:
     """Fit training-only ligand-domain diagnostics and assess independent candidates.
 
     Each row contains identity, family and ordered values. Repeated identities
     must have identical features. Returned warnings are not calibrated error bars.
     Raw predictions, if any, remain the caller's responsibility.
     """
-    return json.loads(_native.assess_feature_domain(list(feature_names), _json(list(training)),
-                     _json(list(candidates)), shrinkage, quantile))
+    return json.loads(
+        _native.assess_feature_domain(
+            list(feature_names),
+            _json(list(training)),
+            _json(list(candidates)),
+            shrinkage,
+            quantile,
+        )
+    )
 
 
-def molecular_feature_ensemble(requests: Sequence[dict], *, correspondence: str,
-                               weighting: dict | None = None) -> dict:
+def molecular_feature_ensemble(
+    requests: Sequence[dict], *, correspondence: str, weighting: dict | None = None
+) -> dict:
     """Complete-case feature statistics with explicit state correspondence.
 
     Electronic Boltzmann weighting is an explicitly requested approximation,
     not a solution free-energy population. Incompatible species/methods fail.
     """
-    return json.loads(_native.molecular_feature_ensemble(_json(list(requests)), correspondence,
-                     _json(weighting or {"kind": "none"})))
+    return json.loads(
+        _native.molecular_feature_ensemble(
+            _json(list(requests)), correspondence, _json(weighting or {"kind": "none"})
+        )
+    )
 
 
 def _json(value) -> str:

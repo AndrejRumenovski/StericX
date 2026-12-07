@@ -27,17 +27,33 @@ ARCHIVES = [
         "campaign_manifest.json",
         "7d24348d5a555f29c41ceed641f678fcf7e993f571927aba46c5371df729c6bc",
     ),
+    (
+        PurePosixPath("docs/predictive_chemistry"),
+        "campaign_seal.json",
+        "531d7a84e009267a71bbb8980ff836ea5076f267f6f2463757525917bba5c10a",
+        "files",
+    ),
+    (
+        PurePosixPath("docs/coordination_electronics"),
+        "results/source_manifest_final_20261207.json",
+        "009136841a6195b98215d7681d2b02c971e64ae7432ff26d02beb414b912964a",
+        "files",
+    ),
 ]
 
 
-def published_records(data, campaign=CAMPAIGN):
+def published_records(data, campaign=CAMPAIGN, record_key="records"):
     """Select exactly the campaign paths, without requiring private raw files."""
     records = []
     seen = set()
-    source_records = data["records"]
+    source_records = data[record_key]
     if isinstance(source_records, dict):
         source_records = [
-            dict(metadata, path=path) for path, metadata in source_records.items()
+            dict(
+                {"sha256": metadata} if isinstance(metadata, str) else metadata,
+                path=path,
+            )
+            for path, metadata in source_records.items()
         ]
     for row in source_records:
         path = PurePosixPath(row["path"])
@@ -62,7 +78,7 @@ def verify_records(root, records, exclusions, campaign=CAMPAIGN):
         if path.is_symlink():
             raise ValueError(f"Archived file replaced with symlink: {relative}")
         content = path.read_bytes()
-        if len(content) != row["bytes"]:
+        if "bytes" in row and len(content) != row["bytes"]:
             raise ValueError(f"Size mismatch: {relative}")
         if hashlib.sha256(content).hexdigest() != row["sha256"]:
             raise ValueError(f"Hash mismatch: {relative}")
@@ -86,13 +102,13 @@ def verify_index(records, tracked, exclusions):
             raise ValueError(f"Archive exclusion would hide a new helper: {name}")
 
 
-def verify_archive(root, campaign, seal_name, expected_hash):
+def verify_archive(root, campaign, seal_name, expected_hash, record_key="records"):
     directory = root / campaign
     seal = directory / seal_name
     content = seal.read_bytes()
     if hashlib.sha256(content).hexdigest() != expected_hash:
         raise ValueError("Original campaign seal changed")
-    records = published_records(json.loads(content), campaign)
+    records = published_records(json.loads(content), campaign, record_key)
     config = tomllib.loads((directory / ".ruff.toml").read_text())
     if set(config) != {"extend", "extend-exclude"}:
         raise ValueError("Archive Ruff config may only inherit and name sealed files")

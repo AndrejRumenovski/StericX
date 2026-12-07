@@ -1,0 +1,34 @@
+# Preserve exact executed campaign sources and their recorded hashes.
+# CI checks pinned seals, file contents and Python syntax through
+# scripts/verify_campaign_archive.py; new helpers keep repository lint rules.
+extend = "../../pyproject.toml"
+extend-exclude = [
+    "acquire_structures.py",
+    "analyze_precision.py",
+    "analyze_quantum.py",
+    "archive_evidence.py",
+    "audit_geometry.py",
+    "capture_environment.py",
+    "common.py",
+    "data_quality.py",
+    "dft.py",
+    "export_results.py",
+    "features.py",
+    "freeze_baseline.py",
+    "generate_conformers.py",
+    "ingest.py",
+    "map_atom_order.py",
+    "merge_radius_retry.py",
+    "modeling.py",
+    "normalization.py",
+    "prepare_quantum_analysis.py",
+    "prepare_structures.py",
+    "profile_preparation.py",
+    "profile_workflow.py",
+    "quantum.py",
+    "reproduce.py",
+    "seal_campaign.py",
+    "sensitivity_models.py",
+    "test_pipeline.py",
+    "validate_completion.py",
+]

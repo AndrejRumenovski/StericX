@@ -3,8 +3,9 @@
 Run descriptors on local files without uploading structures, creating an account
 or contacting a service. This directory contains an evaluation adapter and six
 executable examples. All descriptor algorithms run in the installed native
-StericX wheel. This is a local, nonpublished candidate, not an authorized external
-distribution or a promise of chemical accuracy for every input.
+StericX wheel. The [December 15 qualification](../../pilot_qualification/FINAL_REPORT.md)
+covers local Linux x86-64 use. The restricted evaluation archive remains
+uncleared for external distribution.
 
 ## Install and run
 
@@ -112,10 +113,12 @@ throughput is not a guaranteed customer speed or a controlled competitor ratio.
 
 ## Verification, privacy and licensing
 
-`validate_evaluation.py` checks eight adversarial workflows against the real
-wheel, including malformed schema, geometry errors, duplicate identities,
-ordering across threads/chunks, empty input, oversized/UTF-8-invalid lines,
-nonfinite values, duplicate certified radii and explicit unmet/error status.
+`validate_evaluation.py` checks [nine workflows](../../pilot_qualification/results/json_recovery.json)
+against the installed wheel. These cover malformed schemas, geometry errors,
+duplicate identities, ordering across threads and chunks, empty input, oversized
+or invalid UTF-8 lines, nonfinite values, duplicate certified radii and explicit
+unmet or error status. The reader also rejects duplicate JSON keys and
+isolates nesting failures so that the next valid record can still run.
 It uses fresh local directories and refuses to replace old validation evidence.
 
 No evaluation code opens a network connection. Reports and results may contain

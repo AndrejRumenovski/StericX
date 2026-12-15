@@ -100,6 +100,8 @@ def main():
     rust = {}
     for name in [
         "final_rust_all_check",
+        "minimal_lib",
+        "minimal_cli",
         "security_msrv_cli",
         "isolated_miri_parser_counts",
     ]:
@@ -112,6 +114,20 @@ def main():
         "checks.json",
         dict(
             rust=rust,
+            auxiliary={
+                name: [
+                    x for x in log(name).splitlines() if x.startswith(("Ran ", "OK"))
+                ]
+                for name in (
+                    "ci_python",
+                    "dbstep_tests",
+                    "archive_test",
+                    "calculator_tests",
+                )
+            },
+            final_memcheck=log("final_memcheck")
+            .split("HEAP SUMMARY:")[-1]
+            .splitlines(),
             oracle_sha256=hashlib.sha256(oracle.read_bytes()).hexdigest(),
             python={
                 n: re.findall(r"\d+ passed in .*", log(n))
@@ -144,6 +160,7 @@ def main():
             first_kit_layout_failure=log("check1").splitlines()[:2],
         ),
     )
+    save("final_stress.json", load("final_stress/report.json"))
     print(rust)
 
 

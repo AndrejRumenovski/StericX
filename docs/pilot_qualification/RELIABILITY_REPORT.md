@@ -23,3 +23,7 @@ Initial workspace reserve and estimates are in [baseline](BASELINE.md). New loca
 ## Performance decision
 
 [Existing profiles](../commercial_readiness/INDUSTRIAL_BENCHMARKS.md) identify occupancy, certified refinement, aggregation and transport. Keep the measured bounded buffering improvement. No customer workload locates the next economically significant bottleneck. Do not infer a kernel regression from end-to-end JSON timings or optimize away output validation. No further optimization accepted.
+
+## Final artifact confirmation
+
+A [second 90-second run](results/final_stress.json) on the exact packaged wheel in the CPython 3.12 environment covered 628,936 rows, including 89,848 expected errors and zero unexpected outcomes. Peak parent RSS was 72,548,352 bytes. The packaged CLI repeated Memcheck with 506 allocations, 480 frees, 675,095 requested bytes, zero errors and 706 bytes still reachable. [Both allocation receipts](results/checks.json) retain the byte-count difference. The final free-space check showed about 265 GiB on the workspace volume, above the 252 GiB reserve. Volume-wide changes include shared target caches and any unrelated host writes.

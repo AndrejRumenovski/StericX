@@ -35,6 +35,20 @@
     "log_sha256": "56f7a62531b6f96461b1906bc610f539b4367e0c934d948371942a47b36286bb"
   },
   {
+    "name": "archive_test",
+    "started": 1797373167.5442638,
+    "command": [
+      ".stericx/commercial_readiness/research_env/bin/python",
+      "-m",
+      "unittest",
+      "scripts/test_verify_campaign_archive.py"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.06 0.05 0.01 21464",
+    "log_sha256": "96114c016be952c97b10f6bd8d4f77e13cb6430ba5aa32a6b61113a696b32386"
+  },
+  {
     "name": "audit_python",
     "started": 1797371960.2100325,
     "command": [
@@ -69,6 +83,34 @@
     "status": 0,
     "seconds_user_system_maxrssKiB": "0.73 0.04 0.04 17740",
     "log_sha256": "adc4663fd5ae1e6028b26a325aca83a4efc871f500e09c58533097329b403222"
+  },
+  {
+    "name": "binding_fmt",
+    "started": 1797373199.5498722,
+    "command": [
+      "cargo",
+      "fmt",
+      "--manifest-path",
+      "python/Cargo.toml",
+      "--",
+      "--check"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.04 0.02 0.01 41464",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "calculator_tests",
+    "started": 1797373199.5081422,
+    "command": [
+      "python3",
+      "docs/pilot_qualification/test_value.py"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.04 0.03 0.00 16492",
+    "log_sha256": "33060fd73862c5e1af97335504d5b45211fce6d229657f556d8deceeadc52ce4"
   },
   {
     "name": "cargo_deny_python",
@@ -117,6 +159,45 @@
     "status": 0,
     "seconds_user_system_maxrssKiB": "3.01 0.17 0.09 70976",
     "log_sha256": "c3da08c03cca5cecf9838c1d1bd79c0946078bb73e09f61014891698827c5011"
+  },
+  {
+    "name": "ci_python",
+    "started": 1797373142.996296,
+    "command": [
+      ".stericx/commercial_readiness/research_env/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_*.py"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "24.53 2.78 0.49 244292",
+    "log_sha256": "6eae75750520cdc333b4e5e4e48e2bf9d8047749133b5bb7327a95122643b397"
+  },
+  {
+    "name": "cli_lint",
+    "started": 1797373137.8693964,
+    "command": [
+      "cargo",
+      "clippy",
+      "--offline",
+      "--locked",
+      "--no-default-features",
+      "--features",
+      "cli",
+      "--all-targets",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "4.68 6.49 1.09 315224",
+    "log_sha256": "9518e7fe7dcb6d6517ff09ec7d28a3438356061cb53bb810de34bb63782571bc"
   },
   {
     "name": "competitor_build_check",
@@ -197,6 +278,22 @@
     "log_sha256": "105226d9946756f1d5b3778a5063ab049b7e1d35d59fee7fc9a815e859728937"
   },
   {
+    "name": "dbstep_tests",
+    "started": 1797373198.7799969,
+    "command": [
+      ".stericx/paton/reference/venv/bin/python",
+      "-m",
+      "unittest",
+      "-v",
+      "tests/test_dbstep_point_domains.py",
+      "tests/test_dbstep_volume_convergence.py"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.72 0.43 0.08 86120",
+    "log_sha256": "4bb3c20e8f5c133c8cdf960f8c0327fbc23ad129f88a53c7bfbe5d2b9d6f5a5c"
+  },
+  {
     "name": "electronic_portable_replay",
     "started": 1797372051.0532005,
     "command": [
@@ -264,6 +361,33 @@
     "log_sha256": "3fb4c357e099ce4d60cdc4fe4308b22f751bb05485809f35137528350af48811"
   },
   {
+    "name": "final_memcheck",
+    "started": 1797373310.0930672,
+    "command": [
+      "env",
+      "VALGRIND_LIB=/tmp/tmp_t2vtyxg/vg",
+      "RAYON_NUM_THREADS=2",
+      "./.stericx/pilot/vg/usr/bin/valgrind.bin",
+      "--tool=memcheck",
+      "--error-exitcode=99",
+      "--leak-check=full",
+      "--errors-for-leak-kinds=definite,indirect",
+      ".stericx/pilot/native/stericx",
+      "descriptors",
+      ".stericx/commercial_readiness/security_runtime/synthetic.xyz",
+      "--donor-index",
+      "0",
+      "--reference-index",
+      "1",
+      "--format",
+      "json"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.64 0.60 0.03 56936",
+    "log_sha256": "226463d724b84e69a58cbaed27c60161e906ab40c07e3536ccfc04a31a0f6c91"
+  },
+  {
     "name": "final_rust_all_check",
     "started": 1797372177.1801972,
     "command": [
@@ -280,6 +404,21 @@
     "log_sha256": "73153ecb9fb95d98e993f4bf60af3bf5d379a946e6f85041e18824567ab441b1"
   },
   {
+    "name": "final_stress",
+    "started": 1797373310.7551212,
+    "command": [
+      ".stericx/commercial_readiness/envs/pilot_prod/bin/python",
+      "docs/pilot_qualification/stress.py",
+      ".stericx/pilot/final_stress",
+      "--seconds",
+      "90"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "90.59 160.93 1.96 88164",
+    "log_sha256": "41236a89e02410e737c7b0fcc4cecbf3b05fd30b2fdd0ccc6bcf1a3ce6af57d7"
+  },
+  {
     "name": "final_wheel",
     "started": 1797372639.9584718,
     "command": [
@@ -290,6 +429,21 @@
     "status": 0,
     "seconds_user_system_maxrssKiB": "7.63 7.17 0.60 115804",
     "log_sha256": "9388d1a718861bf68715867262d29f2bacf0753684de493a18747d0df51557a9"
+  },
+  {
+    "name": "fmt",
+    "started": 1797373142.5541322,
+    "command": [
+      "cargo",
+      "fmt",
+      "--all",
+      "--",
+      "--check"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.40 0.28 0.03 57072",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
     "name": "independent_profiles",
@@ -345,6 +499,40 @@
     "status": 0,
     "seconds_user_system_maxrssKiB": "9.73 1.33 0.27 184204",
     "log_sha256": "427843e2af105f258382a3d821e28973606ead38369c22f58d43d4157bb64b52"
+  },
+  {
+    "name": "minimal_cli",
+    "started": 1797373109.467442,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--no-default-features",
+      "--features",
+      "cli",
+      "--all-targets"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "28.40 22.53 5.71 398152",
+    "log_sha256": "90fc2647b8c99505aed1114ba1f7f473653e593e37d6036d3073c3e4ce4cc3d7"
+  },
+  {
+    "name": "minimal_lib",
+    "started": 1797373093.7830758,
+    "command": [
+      "cargo",
+      "test",
+      "--offline",
+      "--locked",
+      "--no-default-features",
+      "--all-targets"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "15.68 17.19 4.41 408756",
+    "log_sha256": "98f77fc4e1eac209b62efba41ebdb1b58f2665ddc41c39293270c711e2058214"
   },
   {
     "name": "native_build",
@@ -460,6 +648,37 @@
     "status": 0,
     "seconds_user_system_maxrssKiB": "23.69 0.31 0.09 46668",
     "log_sha256": "79d30422388543b2563e1dde76bb7e7857d7ef0c6fdf05c8c71598633ca07e1e"
+  },
+  {
+    "name": "python_format",
+    "started": 1797373392.4148705,
+    "command": [
+      ".venv/bin/ruff",
+      "format",
+      "--check",
+      "--exclude",
+      "docs/media",
+      "."
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.41 0.13 0.10 25644",
+    "log_sha256": "66709b68398c43c459ca9fcb37ae2edd9f8671b4c36c481036a2d16803ed600a"
+  },
+  {
+    "name": "python_lint",
+    "started": 1797373392.1169121,
+    "command": [
+      ".venv/bin/ruff",
+      "check",
+      "--exclude",
+      "docs/media",
+      "."
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.29 0.13 0.10 26564",
+    "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
   },
   {
     "name": "recovery311",

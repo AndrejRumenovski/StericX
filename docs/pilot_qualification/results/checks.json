@@ -1,9 +1,46 @@
 {
   "rust": {
     "final_rust_all_check": 418,
+    "minimal_lib": 144,
+    "minimal_cli": 182,
     "security_msrv_cli": 182,
     "isolated_miri_parser_counts": 4
   },
+  "auxiliary": {
+    "ci_python": [
+      "Ran 156 tests in 2.011s",
+      "OK (skipped=13)"
+    ],
+    "dbstep_tests": [
+      "Ran 13 tests in 0.329s",
+      "OK"
+    ],
+    "archive_test": [
+      "Ran 59 tests in 0.016s",
+      "OK"
+    ],
+    "calculator_tests": [
+      "Ran 3 tests in 0.000s",
+      "OK"
+    ]
+  },
+  "final_memcheck": [
+    "",
+    "==122915==     in use at exit: 706 bytes in 26 blocks",
+    "==122915==   total heap usage: 506 allocs, 480 frees, 675,095 bytes allocated",
+    "==122915== ",
+    "==122915== LEAK SUMMARY:",
+    "==122915==    definitely lost: 0 bytes in 0 blocks",
+    "==122915==    indirectly lost: 0 bytes in 0 blocks",
+    "==122915==      possibly lost: 0 bytes in 0 blocks",
+    "==122915==    still reachable: 706 bytes in 26 blocks",
+    "==122915==         suppressed: 0 bytes in 0 blocks",
+    "==122915== Reachable blocks (those to which a pointer was found) are not shown.",
+    "==122915== To see them, rerun with: --leak-check=full --show-leak-kinds=all",
+    "==122915== ",
+    "==122915== For lists of detected and suppressed errors, rerun with: -s",
+    "==122915== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)"
+  ],
   "oracle_sha256": "2e904d2cb11f738171ac656ecd12a72513346c56feaa2817e770f7f083f53141",
   "python": {
     "security_wheel_validation": [

@@ -84,6 +84,16 @@ def main():
     assert a[2]["error"]["kind"] == "input_or_execution_setup"
     assert a[4]["error"]["kind"] == "engine"
     run("empty", [], [])
+    # Decoders differ in recursion limits. A rejected line must not lose the next.
+    deep = b'{"a":' + b"[" * 4000 + b"]" * 4000 + b"}\n"
+    duplicate = line(valid).replace(b'"density":', b'"density": 1.0, "density":')
+    rows = run(
+        "nested_and_duplicate",
+        [deep, duplicate, line(valid)],
+        ["error", "error", "ok"],
+    )
+    assert rows[1]["error"]["message"] == "duplicate JSON object key"
+    assert rows[2]["result"] == a[0]["result"]
     run(
         "oversized_then_valid",
         [b"x" * 10000 + b"\n", line(valid)],

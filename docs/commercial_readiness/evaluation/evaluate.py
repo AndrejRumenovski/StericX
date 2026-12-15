@@ -23,6 +23,15 @@ def reject_constant(value):
     raise ValueError(f"nonfinite JSON constant: {value}")
 
 
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("duplicate JSON object key")
+        result[key] = value
+    return result
+
+
 def records(stream, maximum_bytes, digest):
     """Bound each readline, draining an oversized record before continuing."""
     index = 0
@@ -38,11 +47,13 @@ def records(stream, maximum_bytes, digest):
             yield index, None, "record exceeds maximum input bytes"
             continue
         try:
-            value = json.loads(line, parse_constant=reject_constant)
+            value = json.loads(
+                line, parse_constant=reject_constant, object_pairs_hook=unique_object
+            )
             if not isinstance(value, dict):
                 raise ValueError("each line must be a FeatureRequest object")
             yield index, value, None
-        except (ValueError, UnicodeError) as error:
+        except (ValueError, RecursionError) as error:
             yield index, None, str(error)
 
 
@@ -51,7 +62,7 @@ def calculate(chunk, threads):
     if inputs:
         try:
             results = stericx.molecular_features(inputs, threads=threads)
-        except stericx.InputError:
+        except (stericx.InputError, RecursionError):
             # Deserialization is batch-level in the current native API. Preserve
             # all good rows if a dictionary has a bad schema/nonfinite number.
             results = []
@@ -60,7 +71,7 @@ def calculate(chunk, threads):
                     results.extend(
                         stericx.molecular_features([request], threads=threads)
                     )
-                except stericx.InputError as error:
+                except (stericx.InputError, RecursionError) as error:
                     results.append({"SchemaError": str(error)})
         if len(results) != len(inputs):
             raise RuntimeError("native result count differs from input count")

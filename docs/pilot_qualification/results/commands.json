@@ -1,0 +1,725 @@
+[
+  {
+    "name": "advanced",
+    "started": 1797372283.686704,
+    "command": [
+      ".stericx/pilot/py311/venv/bin/python",
+      "docs/commercial_readiness/evaluation/advanced_workloads.py",
+      ".stericx/pilot/advanced"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "6.18 3.23 0.61 109572",
+    "log_sha256": "3fb4b5839ea22a7ad97b933f424a670064fd8d2a055ca34743e44e8e463f8e43"
+  },
+  {
+    "name": "aligned_observer",
+    "started": 1797372097.1236184,
+    "command": [
+      "cargo",
+      "build",
+      "--release",
+      "--offline",
+      "--manifest-path",
+      "./.stericx/pilot/observer/Cargo.toml",
+      "--bin",
+      "regions",
+      "--bin",
+      "profiles",
+      "--bin",
+      "geometric"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "50.17 55.46 4.35 625544",
+    "log_sha256": "56f7a62531b6f96461b1906bc610f539b4367e0c934d948371942a47b36286bb"
+  },
+  {
+    "name": "audit_python",
+    "started": 1797371960.2100325,
+    "command": [
+      ".stericx/commercial_readiness/tools/bin/cargo-audit",
+      "audit",
+      "--db",
+      ".stericx/pilot/advisory-db",
+      "--no-fetch",
+      "--json",
+      "--file",
+      "python/Cargo.lock"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.06 0.03 0.03 15980",
+    "log_sha256": "4fd84d5681ab389b6842c6a56ed78e52f8908f85c8f304200dfdb016d34a3ee7"
+  },
+  {
+    "name": "audit_root",
+    "started": 1797371959.3563883,
+    "command": [
+      ".stericx/commercial_readiness/tools/bin/cargo-audit",
+      "audit",
+      "--db",
+      ".stericx/pilot/advisory-db",
+      "--no-fetch",
+      "--json",
+      "--file",
+      "Cargo.lock"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.73 0.04 0.04 17740",
+    "log_sha256": "adc4663fd5ae1e6028b26a325aca83a4efc871f500e09c58533097329b403222"
+  },
+  {
+    "name": "cargo_deny_python",
+    "started": 1797372120.008217,
+    "command": [
+      ".stericx/commercial_readiness/tools/bin/cargo-deny",
+      "--manifest-path",
+      "python/Cargo.toml",
+      "--locked",
+      "--offline",
+      "--all-features",
+      "--format",
+      "json",
+      "--config",
+      "docs/commercial_readiness/deny.toml",
+      "check",
+      "licenses",
+      "bans",
+      "sources",
+      "--show-stats"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.14 0.16 0.08 75384",
+    "log_sha256": "d52c5fa46316a455ebbe11f36245b92679730288e67847bd04a42bd8ea7bbc40"
+  },
+  {
+    "name": "cargo_deny_root",
+    "started": 1797372116.9848666,
+    "command": [
+      ".stericx/commercial_readiness/tools/bin/cargo-deny",
+      "--locked",
+      "--offline",
+      "--all-features",
+      "--format",
+      "json",
+      "--config",
+      "docs/commercial_readiness/deny.toml",
+      "check",
+      "licenses",
+      "bans",
+      "sources",
+      "--show-stats"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "3.01 0.17 0.09 70976",
+    "log_sha256": "c3da08c03cca5cecf9838c1d1bd79c0946078bb73e09f61014891698827c5011"
+  },
+  {
+    "name": "competitor_build_check",
+    "started": 1797372054.538732,
+    "command": [
+      "python3",
+      "docs/commercial_readiness/recheck_competitors.py",
+      "build",
+      ".stericx/pilot/competitor_current_build"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "31.97 24.20 2.45 546484",
+    "log_sha256": "66a2a890c2fcf3075e11c0bdafa30902cead44821ff93b03e73e9338ba8776ba"
+  },
+  {
+    "name": "competitor_preflight_check",
+    "started": 1797372086.518284,
+    "command": [
+      "python3",
+      "docs/commercial_readiness/recheck_competitors.py",
+      "preflight",
+      ".stericx/pilot/competitor_preflight_v1",
+      "--build",
+      ".stericx/pilot/competitor_current_build"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "30.41 41.21 7.09 79904",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "competitor_timing_admission_check",
+    "started": 1797372470.980022,
+    "command": [
+      "python3",
+      "docs/commercial_readiness/recheck_competitors.py",
+      "timing",
+      ".stericx/pilot/competitor_timing_v1",
+      "--build",
+      ".stericx/pilot/competitor_current_build"
+    ],
+    "cwd": ".",
+    "status": 1,
+    "seconds_user_system_maxrssKiB": "10.15 0.11 0.02 34176",
+    "log_sha256": "a9512217fc992e90985fa2c612faf766498da94c2bc900273089fbab3a08df07"
+  },
+  {
+    "name": "current_profiles",
+    "started": 1797372147.3372507,
+    "command": [
+      ".venv/bin/python",
+      "docs/experimental_validation/validate_profiles.py",
+      "--engine",
+      "./.stericx/pilot/observer/target/release/profiles",
+      "--output",
+      "./.stericx/pilot/aligned_profiles"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "11.49 7.28 0.05 38764",
+    "log_sha256": "8f75991ec396b6b6ddedced87fd7001f5fba9d24dde9a85b20c0dc3ceebe10cc"
+  },
+  {
+    "name": "current_regions",
+    "started": 1797372159.1605191,
+    "command": [
+      ".venv/bin/python",
+      "docs/experimental_validation/validate_regions.py",
+      "--engine",
+      "./.stericx/pilot/observer/target/release/regions",
+      "--output",
+      "./.stericx/pilot/aligned_regions"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "4.84 3.33 0.04 36552",
+    "log_sha256": "105226d9946756f1d5b3778a5063ab049b7e1d35d59fee7fc9a815e859728937"
+  },
+  {
+    "name": "electronic_portable_replay",
+    "started": 1797372051.0532005,
+    "command": [
+      ".stericx/commercial_readiness/research_env/bin/python",
+      "docs/coordination_electronics/replay_portable.py",
+      "--bundle",
+      "docs/coordination_electronics/results/scientific_evidence.tar.gz",
+      "--output",
+      ".stericx/pilot/electronic_portable_replay"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "3.40 2.73 0.06 59392",
+    "log_sha256": "703555f86d81ab8b1150f8c358af4c561bf7b05dd02944b5e0347482641bc51e"
+  },
+  {
+    "name": "electronic_reference_final_check",
+    "started": 1797372036.8667946,
+    "command": [
+      ".stericx/commercial_readiness/research_env/bin/python",
+      "docs/commercial_readiness/recheck_electronic.py",
+      "--output",
+      ".stericx/pilot/electronic_reference_final"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "14.16 0.74 0.09 64324",
+    "log_sha256": "2e4d41d68e9d048b734afa8a92697aa3f6a4c170f10b3b58646aa080f5ecc2aa"
+  },
+  {
+    "name": "electronic_replay_build",
+    "started": 1797372033.775333,
+    "command": [
+      "cargo",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--no-default-features",
+      "--example",
+      "coordination_features"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "3.07 0.02 0.05 35836",
+    "log_sha256": "da1c66cfa6cfc9f3d4fc4814548750527a805729b8f1e0a1984a76b0ac9d3602"
+  },
+  {
+    "name": "final_clippy_check",
+    "started": 1797372191.0923088,
+    "command": [
+      "cargo",
+      "clippy",
+      "--locked",
+      "--offline",
+      "--all-features",
+      "--all-targets",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "1.10 0.05 0.06 38872",
+    "log_sha256": "3fb4c357e099ce4d60cdc4fe4308b22f751bb05485809f35137528350af48811"
+  },
+  {
+    "name": "final_rust_all_check",
+    "started": 1797372177.1801972,
+    "command": [
+      "cargo",
+      "test",
+      "--locked",
+      "--offline",
+      "--all-features",
+      "--all-targets"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "13.86 10.51 0.96 38472",
+    "log_sha256": "73153ecb9fb95d98e993f4bf60af3bf5d379a946e6f85041e18824567ab441b1"
+  },
+  {
+    "name": "final_wheel",
+    "started": 1797372639.9584718,
+    "command": [
+      "bash",
+      ".stericx/pilot/regress.sh"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "7.63 7.17 0.60 115804",
+    "log_sha256": "9388d1a718861bf68715867262d29f2bacf0753684de493a18747d0df51557a9"
+  },
+  {
+    "name": "independent_profiles",
+    "started": 1797372023.9599206,
+    "command": [
+      ".venv/bin/python",
+      "docs/experimental_validation/validate_profiles.py",
+      "--engine",
+      ".stericx/commercial_readiness/numerical_observer/release/profiles",
+      "--output",
+      ".stericx/pilot/independent_profiles"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "9.77 7.35 0.05 38680",
+    "log_sha256": "e98f056d5b20aba221a7a57449d486234e08eaae66a4f6095c913c01f2b93217"
+  },
+  {
+    "name": "independent_regions",
+    "started": 1797372008.5638251,
+    "command": [
+      ".venv/bin/python",
+      "docs/experimental_validation/validate_regions.py",
+      "--engine",
+      ".stericx/commercial_readiness/numerical_observer/release/regions",
+      "--output",
+      ".stericx/pilot/independent_regions"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "15.34 3.42 0.07 36332",
+    "log_sha256": "883fe752e817e0fcffb95d5c548fedfdbe1a8c222fde8360a8e1c2f6f89faa49"
+  },
+  {
+    "name": "isolated_miri_parser_counts",
+    "started": 1797372120.3179722,
+    "command": [
+      "env",
+      "RUSTUP_HOME=./.stericx/commercial_readiness/rustup",
+      "XDG_CACHE_HOME=./.stericx/commercial_readiness/miri_cache",
+      "CARGO_TARGET_DIR=./.stericx/commercial_readiness/miri_target",
+      "cargo",
+      "+nightly-2026-07-17",
+      "miri",
+      "test",
+      "--locked",
+      "--offline",
+      "--no-default-features",
+      "--test",
+      "input_resource_limits"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "9.73 1.33 0.27 184204",
+    "log_sha256": "427843e2af105f258382a3d821e28973606ead38369c22f58d43d4157bb64b52"
+  },
+  {
+    "name": "native_build",
+    "started": 1797372576.2821593,
+    "command": [
+      "python3",
+      "docs/pilot_qualification/build_local.py"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "45.97 77.67 5.22 547520",
+    "log_sha256": "b168a45bf01d1deb909a74165b47b96add36cf46bb062eda01441684d3a0980c"
+  },
+  {
+    "name": "numerical_observer_build",
+    "started": 1797372008.274745,
+    "command": [
+      "cargo",
+      "build",
+      "--locked",
+      "--offline",
+      "--release",
+      "--manifest-path",
+      "docs/experimental_validation/observer/Cargo.toml",
+      "--target-dir",
+      ".stericx/commercial_readiness/numerical_observer",
+      "--bin",
+      "regions",
+      "--bin",
+      "profiles",
+      "--bin",
+      "geometric"
+    ],
+    "cwd": ".",
+    "status": 101,
+    "seconds_user_system_maxrssKiB": "0.24 0.01 0.01 28988",
+    "log_sha256": "398bf95c7466e52040d16bc1a9145e66be25e093b731c7808c358f43326b69d9"
+  },
+  {
+    "name": "parser_fuzz_patched",
+    "started": 1797372130.1004214,
+    "command": [
+      "env",
+      "CARGO_NET_OFFLINE=true",
+      "cargo",
+      "+nightly",
+      "fuzz",
+      "run",
+      "--fuzz-dir",
+      "docs/commercial_readiness/fuzz",
+      "parsers",
+      "./.stericx/pilot/corpus",
+      "--",
+      "-max_total_time=60",
+      "-seed=20261215",
+      "-max_len=4096",
+      "-rss_limit_mb=1024",
+      "-timeout=2"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "77.12 22.96 2.12 530180",
+    "log_sha256": "1be576d11a934cd43bd46347071a8f9dc3804294201331154fe46cd1ba6764e1"
+  },
+  {
+    "name": "pip_audit_optional",
+    "started": 1797371960.3203347,
+    "command": [
+      ".stericx/commercial_readiness/audit_env/bin/python",
+      "-m",
+      "pip_audit",
+      "--disable-pip",
+      "--no-deps",
+      "--strict",
+      "--progress-spinner",
+      "off",
+      "--cache-dir",
+      ".stericx/pilot/pip_cache",
+      "-r",
+      "docs/commercial_readiness/results/security/optional_python_environment.requirements.txt",
+      "--format",
+      "json",
+      "--output",
+      ".stericx/pilot/pip_optional.json"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "23.85 0.38 0.08 45416",
+    "log_sha256": "79d30422388543b2563e1dde76bb7e7857d7ef0c6fdf05c8c71598633ca07e1e"
+  },
+  {
+    "name": "pip_audit_research_patched",
+    "started": 1797371984.408987,
+    "command": [
+      ".stericx/commercial_readiness/audit_env/bin/python",
+      "-m",
+      "pip_audit",
+      "--disable-pip",
+      "--no-deps",
+      "--strict",
+      "--progress-spinner",
+      "off",
+      "--cache-dir",
+      ".stericx/pilot/pip_cache",
+      "-r",
+      "docs/commercial_readiness/results/security/patched_research_python_environment.requirements.txt",
+      "--format",
+      "json",
+      "--output",
+      ".stericx/pilot/pip_research_patched.json"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "23.69 0.31 0.09 46668",
+    "log_sha256": "79d30422388543b2563e1dde76bb7e7857d7ef0c6fdf05c8c71598633ca07e1e"
+  },
+  {
+    "name": "recovery311",
+    "started": 1797372282.9395492,
+    "command": [
+      ".stericx/pilot/py311/venv/bin/python",
+      "docs/commercial_readiness/evaluation/validate_evaluation.py",
+      ".stericx/pilot/recovery311"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.74 0.44 0.13 25304",
+    "log_sha256": "71d6888f020b58ec7f57a782a44694602ff1bb1c13c09d275b467f16968db8f9"
+  },
+  {
+    "name": "security_msrv_cli",
+    "started": 1797372202.7309945,
+    "command": [
+      "cargo",
+      "+1.85.0",
+      "test",
+      "--locked",
+      "--offline",
+      "--no-default-features",
+      "--features",
+      "cli"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "36.58 7.91 1.53 222128",
+    "log_sha256": "3412bf550d7dacf4dd914450d85eb115cad2958619474e9f55251d2ef526bb53"
+  },
+  {
+    "name": "security_msrv_python",
+    "started": 1797372239.3185747,
+    "command": [
+      "cargo",
+      "+1.85.0",
+      "check",
+      "--locked",
+      "--offline"
+    ],
+    "cwd": "python",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "8.26 1.45 0.34 269984",
+    "log_sha256": "6601f904304617205515754e3db593a0832f785ed82ff0a16c13112083098969"
+  },
+  {
+    "name": "security_production_cli_build",
+    "started": 1797372192.1946461,
+    "command": [
+      "cargo",
+      "build",
+      "--release",
+      "--locked",
+      "--offline",
+      "--no-default-features",
+      "--features",
+      "cli",
+      "--target-dir",
+      ".stericx/commercial_readiness/production_target"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "10.53 13.57 0.43 398728",
+    "log_sha256": "b1410bef7efb7d3992d27a99d0315838e6701ec304013cf6676a1c2f5ec854aa"
+  },
+  {
+    "name": "security_python_clippy",
+    "started": 1797372247.6351378,
+    "command": [
+      "cargo",
+      "clippy",
+      "--locked",
+      "--offline",
+      "--all-features",
+      "--all-targets",
+      "--",
+      "-D",
+      "warnings"
+    ],
+    "cwd": "python",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "3.16 1.53 0.32 284664",
+    "log_sha256": "a73afa31f76121d80af02498b75cecdfc746f54be41d9f0157f47ae738939660"
+  },
+  {
+    "name": "security_replay_build",
+    "started": 1797371866.7012708,
+    "command": [
+      ".venv/bin/python",
+      "docs/commercial_readiness/replay_patched_dependencies.py",
+      "build",
+      "--oracle",
+      ".stericx/profiling/scientifically_validated_optimization/scientific_oracle_v3",
+      "--adapter",
+      ".stericx/predictive_chemistry/regression/build_v1/observer",
+      "--output",
+      ".stericx/pilot/historical_build_security"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "140.10 86.41 5.28 546540",
+    "log_sha256": "e7e1ac843a91c60eaf7492cecfe01ea7a8d580041526adc3a845b1c27e62c05a"
+  },
+  {
+    "name": "security_replay_compare",
+    "started": 1797372352.5338736,
+    "command": [
+      ".venv/bin/python",
+      "docs/ultimate_engine/compare_replay.py",
+      ".stericx/ultimate_engine/baseline_observations",
+      ".stericx/pilot/historical_observations_security",
+      ".stericx/pilot/historical_comparison_security"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "35.64 34.41 1.07 17332",
+    "log_sha256": "8f8cd19df52b7f911afa6bf6478718fb3ef713fe346f91d90c83c0f03aa7de90"
+  },
+  {
+    "name": "security_replay_observe",
+    "started": 1797372007.0025957,
+    "command": [
+      ".venv/bin/python",
+      "docs/commercial_readiness/replay_patched_dependencies.py",
+      "observe",
+      "--build",
+      ".stericx/pilot/historical_build_security",
+      "--output",
+      ".stericx/pilot/historical_observations_security"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "345.52 101.21 5.29 80040",
+    "log_sha256": "3b5576ec1bee2e3fe306af9a0abd3cd855214de53a140ab94b2ef9590b882e31"
+  },
+  {
+    "name": "security_research_wheel_build",
+    "started": 1797372114.4447222,
+    "command": [
+      "../.stericx/paton/python-build/bin/python",
+      "-m",
+      "maturin",
+      "build",
+      "--release",
+      "--locked",
+      "--offline",
+      "--features",
+      "research",
+      "--out",
+      "../.stericx/commercial_readiness/wheels/pilot_research"
+    ],
+    "cwd": "python",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "14.60 20.39 0.59 408036",
+    "log_sha256": "fb653249e58b748d6b1cfa68501a4e8be37162a84c1f6fb1e6a6075b5e150533"
+  },
+  {
+    "name": "security_research_wheel_validation",
+    "started": 1797372129.0538406,
+    "command": [
+      ".stericx/paton/python-build/bin/python",
+      "docs/commercial_readiness/validate_wheels.py",
+      "research",
+      "--run-name",
+      "pilot_research"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "48.07 1.66 0.98 129404",
+    "log_sha256": "bdb2a393f50401f960516194dd79e1713b770e7d36e33858f7b43bae47b509b0"
+  },
+  {
+    "name": "security_wheel_build",
+    "started": 1797371872.2545552,
+    "command": [
+      "../.stericx/paton/python-build/bin/python",
+      "-m",
+      "maturin",
+      "build",
+      "--release",
+      "--locked",
+      "--offline",
+      "--out",
+      "../.stericx/commercial_readiness/wheels/pilot_prod"
+    ],
+    "cwd": "python",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "68.03 18.55 0.72 375092",
+    "log_sha256": "03978ca36be31e3fa3a6611f769bbb3ee278ad520edcb82ab48ff7bf0e1a41dc"
+  },
+  {
+    "name": "security_wheel_validation",
+    "started": 1797371940.3439841,
+    "command": [
+      ".stericx/paton/python-build/bin/python",
+      "docs/commercial_readiness/validate_wheels.py",
+      "production",
+      "--run-name",
+      "pilot_prod"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "174.08 2.22 1.43 127972",
+    "log_sha256": "e3824c19a51bfe4d2e9e2d31fad347e582b26543184dc4fa8b860ff8b2fdf822"
+  },
+  {
+    "name": "sterimol",
+    "started": 1797372027.6626318,
+    "command": [
+      "python3",
+      "docs/ultimate_engine/sterimol_competitive.py",
+      "preflight",
+      "--output",
+      ".stericx/pilot/b1"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "74.00 0.80 0.21 76540",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "stress",
+    "started": 1797372317.9830027,
+    "command": [
+      ".stericx/pilot/py311/venv/bin/python",
+      "docs/pilot_qualification/stress.py",
+      ".stericx/pilot/stress"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "152.10 268.89 3.14 81872",
+    "log_sha256": "cde7e4ec5e7ae634e732e84a60491716d40ed8aae89cadaa3a61eac3c263268d"
+  },
+  {
+    "name": "valgrind",
+    "started": 1797372336.1479683,
+    "command": [
+      "env",
+      "VALGRIND_LIB=/tmp/tmprgfensr2/vg",
+      "RAYON_NUM_THREADS=2",
+      "./.stericx/pilot/vg/usr/bin/valgrind.bin",
+      "--tool=memcheck",
+      "--error-exitcode=99",
+      "--leak-check=full",
+      "--errors-for-leak-kinds=definite,indirect",
+      ".stericx/commercial_readiness/production_target/release/stericx",
+      "descriptors",
+      ".stericx/commercial_readiness/security_runtime/synthetic.xyz",
+      "--donor-index",
+      "0",
+      "--reference-index",
+      "1",
+      "--format",
+      "json"
+    ],
+    "cwd": ".",
+    "status": 0,
+    "seconds_user_system_maxrssKiB": "0.82 0.65 0.03 56796",
+    "log_sha256": "31e28e160f684884a0d79e569baf99b86bfa866c601bf80ee560f1b6d61f0ba7"
+  }
+]

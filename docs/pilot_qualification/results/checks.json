@@ -1,0 +1,185 @@
+{
+  "rust": {
+    "final_rust_all_check": 418,
+    "security_msrv_cli": 182,
+    "isolated_miri_parser_counts": 4
+  },
+  "oracle_sha256": "2e904d2cb11f738171ac656ecd12a72513346c56feaa2817e770f7f083f53141",
+  "python": {
+    "security_wheel_validation": [
+      "74 passed in 4.90s"
+    ],
+    "security_research_wheel_validation": [
+      "74 passed in 5.14s"
+    ],
+    "final_wheel": [
+      "74 passed in 0.35s"
+    ]
+  },
+  "wheels": {
+    "pilot_prod": "b6b3d502bbb0657e9b6d2724aa71eaf8c4ed1b4f355b9f8f541c6f1836c63081",
+    "pilot_research": "ab58468802ced21f990f57471edccc4cc9716106cd241c09ac4a7e7f07d17c81"
+  },
+  "memcheck": [
+    "",
+    "==70808==     in use at exit: 706 bytes in 26 blocks",
+    "==70808==   total heap usage: 506 allocs, 480 frees, 675,129 bytes allocated",
+    "==70808== ",
+    "==70808== LEAK SUMMARY:",
+    "==70808==    definitely lost: 0 bytes in 0 blocks",
+    "==70808==    indirectly lost: 0 bytes in 0 blocks",
+    "==70808==      possibly lost: 0 bytes in 0 blocks",
+    "==70808==    still reachable: 706 bytes in 26 blocks",
+    "==70808==         suppressed: 0 bytes in 0 blocks",
+    "==70808== Reachable blocks (those to which a pointer was found) are not shown.",
+    "==70808== To see them, rerun with: --leak-check=full --show-leak-kinds=all",
+    "==70808== ",
+    "==70808== For lists of detected and suppressed errors, rerun with: -s",
+    "==70808== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)"
+  ],
+  "rustsec_git": "e6a4960f44887d97ef7978baf51dbfcb12c89ef2 2026-12-15 11:22:58 -0700",
+  "audit": {
+    "root": {
+      "database": {
+        "advisory-count": 1651,
+        "last-commit": null,
+        "last-updated": null
+      },
+      "lockfile": {
+        "dependency-count": 44
+      },
+      "settings": {
+        "target_arch": [],
+        "target_os": [],
+        "severity": null,
+        "ignore": [],
+        "informational_warnings": [
+          "unmaintained",
+          "unsound",
+          "notice"
+        ]
+      },
+      "vulnerabilities": {
+        "found": false,
+        "count": 0,
+        "list": []
+      },
+      "warnings": {}
+    },
+    "python": {
+      "database": {
+        "advisory-count": 1651,
+        "last-commit": null,
+        "last-updated": null
+      },
+      "lockfile": {
+        "dependency-count": 37
+      },
+      "settings": {
+        "target_arch": [],
+        "target_os": [],
+        "severity": null,
+        "ignore": [],
+        "informational_warnings": [
+          "unmaintained",
+          "unsound",
+          "notice"
+        ]
+      },
+      "vulnerabilities": {
+        "found": false,
+        "count": 0,
+        "list": []
+      },
+      "warnings": {}
+    }
+  },
+  "deny": {
+    "root": [
+      "duplicate",
+      "license-not-encountered",
+      {
+        "bans": {
+          "errors": 0,
+          "helps": 0,
+          "notes": 0,
+          "warnings": 1
+        },
+        "licenses": {
+          "errors": 0,
+          "helps": 44,
+          "notes": 0,
+          "warnings": 1
+        },
+        "sources": {
+          "errors": 0,
+          "helps": 0,
+          "notes": 0,
+          "warnings": 0
+        }
+      }
+    ],
+    "python": [
+      "wildcard",
+      "duplicate",
+      {
+        "bans": {
+          "errors": 0,
+          "helps": 0,
+          "notes": 0,
+          "warnings": 2
+        },
+        "licenses": {
+          "errors": 0,
+          "helps": 37,
+          "notes": 0,
+          "warnings": 0
+        },
+        "sources": {
+          "errors": 0,
+          "helps": 0,
+          "notes": 0,
+          "warnings": 0
+        }
+      }
+    ]
+  },
+  "fuzz": "Done 506015 runs in 61 second(s)",
+  "ensemble": {
+    "conformers": 1000,
+    "distinct_coordinate_strings": 1000,
+    "wall_seconds": 0.1738044899993838,
+    "arithmetic_l_mean": 20.03203014278412,
+    "thermodynamic_claim": false
+  },
+  "interruption": {
+    "returncode": -2,
+    "valid_prefix_records": 256,
+    "limitation": "One cooperative SIGINT check; no SIGKILL/power-loss or automatic-resume guarantee"
+  },
+  "profiles": {
+    "calculations": 100,
+    "radii_per_request": 6,
+    "unique_radii": 5,
+    "wall_seconds": 1.4274187310002162,
+    "identical_scientific_rows": 100,
+    "scientific_sha256": "a175a76b2fceae663f152b189977b7ed35ea484699f0ca098b5c6a97dc7fadb3"
+  },
+  "first_observer_error": [
+    "error: failed to select a version for `serde_json`.",
+    "    ... required by package `steric_x v0.3.0 (.)`",
+    "    ... which satisfies path dependency `steric_x` (locked to 0.3.0) of package `stericx-ultimate-observer v0.1.0 (./docs/experimental_validation/observer)`",
+    "versions that meet the requirements `^1.0.157` are: 1.0.157",
+    "",
+    "all possible versions conflict with previously selected packages",
+    "",
+    "  previously selected package `serde_json v1.0.151`",
+    "    ... which satisfies dependency `serde_json = \"=1.0.151\"` of package `stericx-ultimate-observer v0.1.0 (./docs/experimental_validation/observer)`",
+    ""
+  ],
+  "first_limit_output_collision": "FileExistsError: [Errno 17] File exists: './.stericx/pilot/limits'",
+  "first_kit_layout_failure": [
+    "./.stericx/pilot/py311/venv/bin/python: can't open file './docs/pilot_qualification/kit/examples.py': [Errno 2] No such file or directory",
+    "./.stericx/pilot/py311/venv/bin/python: can't open file './docs/pilot_qualification/kit/validate_evaluation.py': [Errno 2] No such file or directory"
+  ]
+}

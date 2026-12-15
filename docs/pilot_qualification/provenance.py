@@ -1,11 +1,11 @@
 """Index local pre-campaign history, manifests and tracked source evidence."""
 
-from collections import Counter
 import hashlib
 import json
-from pathlib import Path
 import re
 import subprocess
+from collections import Counter
+from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 OUT = BASE / "results"

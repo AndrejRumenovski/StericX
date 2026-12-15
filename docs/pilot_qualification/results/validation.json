@@ -1,0 +1,139 @@
+{
+  "stericx": "0.4.0rc1",
+  "native_sha256": "a809033d65127bd07a82c31c3ee819ef412f4724b7325a59495682f84e1af131",
+  "passed": true,
+  "cases": [
+    {
+      "name": "axial support",
+      "category": "validated",
+      "passed": true,
+      "observed": [
+        3.200000047683716,
+        1.7000000476837158,
+        1.7000000476837158
+      ]
+    },
+    {
+      "name": "half-degree B1 phase",
+      "category": "convention_difference",
+      "passed": true,
+      "observed": {
+        "continuous": 1.7,
+        "sampled": 1.7261793613433838
+      }
+    },
+    {
+      "name": "mapped rigid motion and order",
+      "category": "validated",
+      "passed": true,
+      "observed": {
+        "metal_features": 42,
+        "permuted_features": 28
+      }
+    },
+    {
+      "name": "26 analytical integrals",
+      "category": "validated",
+      "passed": true,
+      "observed": [
+        {
+          "analytical": 0.0005235987755982989,
+          "total": {
+            "absolute_error_bound_angstrom3": 9.943627508846205e-06,
+            "lower_bound_angstrom3": 0.0005037115205806073,
+            "percent_buried_volume": {
+              "absolute_error_bound": 1.8990929643569245,
+              "estimate": 98.10090703564308,
+              "lower_bound": 96.20181407128617,
+              "upper_bound": 100.0
+            },
+            "relative_error_bound": 0.019740718849123408,
+            "status": "tolerance_achieved",
+            "target_met": true,
+            "upper_bound_angstrom3": 0.0005235987755982996,
+            "volume_angstrom3": 0.0005136551480894535
+          }
+        },
+        {
+          "analytical": 0.0,
+          "total": {
+            "absolute_error_bound_angstrom3": 3e-323,
+            "lower_bound_angstrom3": 0.0,
+            "percent_buried_volume": {
+              "absolute_error_bound": 5.66175e-318,
+              "estimate": 5.661745e-318,
+              "lower_bound": 0.0,
+              "upper_bound": 1.1323495e-317
+            },
+            "relative_error_bound": null,
+            "status": "tolerance_achieved",
+            "target_met": true,
+            "upper_bound_angstrom3": 6e-323,
+            "volume_angstrom3": 3e-323
+          }
+        }
+      ]
+    },
+    {
+      "name": "work budget",
+      "category": "unmet_precision",
+      "passed": true,
+      "observed": {
+        "absolute_error_bound_angstrom3": 44.89859500755421,
+        "lower_bound_angstrom3": 0.0,
+        "percent_buried_volume": {
+          "absolute_error_bound": 25.0000000000001,
+          "estimate": 25.0000000000001,
+          "lower_bound": 0.0,
+          "upper_bound": 50.0000000000002
+        },
+        "relative_error_bound": null,
+        "status": "cell_budget_exhausted",
+        "target_met": false,
+        "upper_bound_angstrom3": 89.79719001510843,
+        "volume_angstrom3": 44.89859500755421
+      }
+    },
+    {
+      "name": "H, radii, distance, directional L",
+      "category": "convention_difference",
+      "passed": true,
+      "observed": {
+        "grid_default_H_scale_distance": [
+          24.078400433363523,
+          29.919521923896465,
+          18.302181803169994,
+          26.622532660099747
+        ],
+        "directional_L": 3.799999952316284,
+        "absolute_axis_L": 6.8
+      }
+    },
+    {
+      "name": "ambiguous frame, NaN, grid overflow, ORCA",
+      "category": "unsupported_input",
+      "passed": true,
+      "observed": [
+        "planar coordination direction is ambiguous at input coordinate precision; supply an explicit center",
+        "invalid coordinate data: XYZ atom line 3 has non-finite x coordinate `NaN`",
+        "integration grid exceeds finite representable range",
+        "unknown variant `orca_console`, expected `validated_export` or `xtb640` at line 1 column 680"
+      ]
+    },
+    {
+      "name": "ensemble, batch and electronic reference",
+      "category": "validated",
+      "passed": true,
+      "observed": {
+        "independently_checked_homo_eV": -1.7385895710177202,
+        "wrong_hash_rejected": true
+      }
+    },
+    {
+      "name": "bad records",
+      "category": "expected_rejection",
+      "passed": true,
+      "observed": "nine ordered recovery and error workflows passed"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "complete": true,
+  "kind": "diagnostic; no controlled speed claim",
+  "settings": {
+    "input": ".stericx/pilot/mixed.jsonl",
+    "output": ".stericx/pilot/mixed1",
+    "threads": 1,
+    "batch": 32,
+    "record_bytes": 1048576,
+    "atoms": 1024,
+    "grid_limit": 1000000,
+    "cells": 262144,
+    "against": null
+  },
+  "stericx": "0.4.0rc1",
+  "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+  "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "cpu": "AMD Ryzen 5 5600G with Radeon Graphics",
+  "cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "memory": "MemTotal:       32179028 kB",
+  "native_sha256": "a809033d65127bd07a82c31c3ee819ef412f4724b7325a59495682f84e1af131",
+  "controller_sha256": "2ee024944a455e4ef800b9311bc8a2e0d2b1a71b67b59f660c8d1e8c57adcb1e",
+  "counts": {
+    "ok": 10000
+  },
+  "rows": 10000,
+  "differences": 0,
+  "first_differences": [],
+  "api_seconds": 1.6125530669924046,
+  "batches": 313,
+  "wall_seconds": 2.2050739850001264,
+  "cpu_seconds": 2.1803886550000002,
+  "rows_per_second": 4534.995228289098,
+  "api_batch_latency_upper_seconds": {
+    "50": 0.005152999250460991,
+    "95": 0.005635759390382737,
+    "99": 0.006287638361271841
+  },
+  "peak_rss_bytes": 26935296,
+  "input_sha256": "0f05f96fb09caf293229861391ccbed459e3427f035cc887b64cfb94865640f1",
+  "output_sha256": "cb0f599a84610eadd0330c4272a4752bd4faeadf459f707cdf11c7fe48a7ac8a"
+}

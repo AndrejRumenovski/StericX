@@ -1,0 +1,4004 @@
+{
+ "commits": [
+  [
+   "b47fee1a399e64c1d37ce36bfa6c6905c4423638",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add project scaffold: Cargo and uv build configuration"
+  ],
+  [
+   "0fec011a78db65a1115f90c0d532adc8b9fb9184",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add cache-aligned .sigpack storage schema and memory-mapped I/O"
+  ],
+  [
+   "b88ddd268d11e002eb3b980669bb10a7b00f6ff4",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add geometry module: XYZ/SDF parsing, Sterimol, and buried volume"
+  ],
+  [
+   "efc8e73bc2a48d74967b7f52096be950f587824a",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add RegressX model: feature interactions, SIMD inference, and fitting"
+  ],
+  [
+   "c0a0e273b0390cf5742fd40ff2bf17d01d85c6a9",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Eyring kinetics link for selectivity and enantiomeric excess"
+  ],
+  [
+   "6bdfebf55feedc9964d5c47a7280c8d22b5dcba8",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Wire up library API, clap CLI, and .sigpack roundtrip test"
+  ],
+  [
+   "2b695e8ea7e2b64b5073ab9930fbb4133a9e8cee",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add dataset preparation pipeline and Ni-hDA source data"
+  ],
+  [
+   "e65bdea0aecc510f380cf1819943dfac12a1881c",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add chemical fidelity validation against morfeus-fsu"
+  ],
+  [
+   "25dfd3c65827db4f1d51e4f6914033485d03cad2",
+   "2026-07-25",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Study 001: Ni-hDA enantioselectivity reproduction"
+  ],
+  [
+   "9b80419246c7552f517181d902d7e50677fd5c37",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Study 002: coordination-aware buried-volume validation"
+  ],
+  [
+   "6a8feb1bf232f5801689e0aaf84d8f5ebc8a4749",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Study 003 quantum backend: CREST/xTB toolchain and inputs"
+  ],
+  [
+   "47c57a139050cb3f630ea23b71e56e4c65671ec6",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Study 003 quantum-geometry study driver"
+  ],
+  [
+   "c3b4fbe9ae59b779ea2a5ef6302e500139015d60",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Linux benchmarks, CI workflow, and README"
+  ],
+  [
+   "f1f5d73a537c4c004c1c632878d4efcd9adbf273",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: separate model training from CLI layer"
+  ],
+  [
+   "b7b2960b7b91d428ff6164a5347a8acb8363b4d7",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: define portable StericX model format"
+  ],
+  [
+   "4fdb612663e62a5aeea01b2d9dc6a185c88e7f44",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Document production CREST ensemble results in Study 003"
+  ],
+  [
+   "1fdcab5d2cf07a8d0454096b0e1eb83854c1a56e",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Make provenance paths repo-relative for portability"
+  ],
+  [
+   "7118c0ec65be598fcb0d1473283090c64b3994f2",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Record provenance paths relative to the repo root"
+  ],
+  [
+   "53388304082d0b4fb8685af65940023c146d53f3",
+   "2026-07-26",
+   "Andrej Rumenovski",
+   "primary",
+   "Add production CREST ensemble outputs"
+  ],
+  [
+   "5a8a1e3fdd0bf5d15565943e8a63c95d77872017",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Add licenses, citation metadata, and correct the Study 003 report label"
+  ],
+  [
+   "ad1b111af8ad26c955d5a1af2dd7a2f6ceddb521",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Add bootstrap script and reproduction guide for clean checkouts"
+  ],
+  [
+   "56f3cc53e324dd0895b3a6910cff4c5653635320",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Study 004: close the descriptor gap on Kraken's DFT geometries"
+  ],
+  [
+   "67ebc65632aaa004499ab3cdcc840d6f0909418b",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Add manuscript-style reproduction report"
+  ],
+  [
+   "982f6523aee5852f8b828a49fa172bf5b477efe6",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Scale Study 004 to the full Kraken set (1,535 ligands)"
+  ],
+  [
+   "0e89fec9d6a1979e4402e4f7879c1219afb1b453",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Resolve the Study 004 residual with Kraken's 2.28 A centre convention"
+  ],
+  [
+   "168f2765b73e071af59939d682954a816d439aed",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Add a single-page visual results overview"
+  ],
+  [
+   "1b92c8a09644146c7d3a28b9677e8bea3224bfde",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Polish reproduction report into an updated preprint"
+  ],
+  [
+   "f9a8ac8d547cca54aed80f9b11820543f16d19f4",
+   "2026-07-27",
+   "Andrej Rumenovski",
+   "primary",
+   "Fix buried-volume frame for primary and secondary phosphines"
+  ],
+  [
+   "e7cb44de7122bcdc39cdc408db9beaaad05931a8",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Add residual-anatomy analysis: the last error is understood"
+  ],
+  [
+   "989088cc2532c24e572438389513f7a91dd04ad3",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Add `descriptors` command: featurize any ligand file directly"
+  ],
+  [
+   "539c6a6649334e6de9905076b3839c4d208069c8",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Harden descriptors path: tests, CI coverage, and a changelog"
+  ],
+  [
+   "dcfdd228d7777a04f6c2ce6f4d3fbf5ee6449c4b",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete package metadata and add CI/license badges"
+  ],
+  [
+   "6a27576d28728a6db45e64a45763d59071848f2b",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Add Zenodo archival metadata for DOI minting"
+  ],
+  [
+   "959a86e47969a6e009aa1ff62029052c17b7f867",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Validate the whole buried-volume descriptor family at scale"
+  ],
+  [
+   "bf71ca0a5709439893e9abf896f1bfce4cafa043",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Reproduce Kraken's published Sterimol at scale (mean R^2 = 0.9887)"
+  ],
+  [
+   "47eaf5cadc2dc3efca03ac56981c5a20492f0bfb",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "Bring the README up to date with the full Kraken reproduction"
+  ],
+  [
+   "bedf7fe8e4725bd17619a66785372c503d363bb5",
+   "2026-07-28",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: restructure README for readability and first impression"
+  ],
+  [
+   "5c37ac5749afcc377fef117f28ff95c7221eaf1a",
+   "2026-07-29",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: native pyramidalization descriptors + Study 005 (mean R\u00b2 0.99998)"
+  ],
+  [
+   "422d9d2f935b73f361ae230793db7350ef489d51",
+   "2026-07-29",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: dedup descriptor plumbing after cleanup review"
+  ],
+  [
+   "0643bb8ffbd4fcabfb545521e39abf039acf98a5",
+   "2026-07-30",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: Study 006 \u2014 localize the buried-volume residual to the coordination centre"
+  ],
+  [
+   "03d687a40bc60597be505370079240d6b1784914",
+   "2026-07-30",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: Study 007 \u2014 independent second reaction model (Ni cross-coupling)"
+  ],
+  [
+   "bba73211b3b53e8b32696e082fd49e818200c098",
+   "2026-07-30",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: report MCC and majority-class baseline in Study 007"
+  ],
+  [
+   "edd6b614b668c9cbd9b6358b3814c751a8d4d698",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: strengthen Study 007 with transferability, independent geometry, and CIs"
+  ],
+  [
+   "b907e0595f482fb4fa40300d080655bbfd1f89ce",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: Study 008 \u2014 head-to-head speed benchmark vs morfeus"
+  ],
+  [
+   "26c4477c804fc789e6dc9a40e30b59ae2fa51d00",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: move study/analysis scripts into studies/ with numbered names"
+  ],
+  [
+   "bbe2a51f411073039f4db898bdd5a4ec835ab6c7",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: split support utilities into scripts/, studies/ holds only drivers"
+  ],
+  [
+   "98d8e19bec4e83cadc518ed541546562bb8bc4a4",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: pre-registered, falsifiable prospective prediction for the Ni-hDA deck"
+  ],
+  [
+   "0a15ccb67dfda4b85da0592011dd5b925397cec5",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: package v0.1.0 \u2014 preprint polish, citation, Zenodo metadata, release runbook"
+  ],
+  [
+   "9a7ae3888896a7416f6ea4b17d3afe815fed89c6",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: refresh results.html to the full eight-study scope"
+  ],
+  [
+   "83e293c62c3f4e36dacf601a24c2f3af2ce885d9",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: add Zenodo DOI for v0.1.0"
+  ],
+  [
+   "ee1548823b15b32d60006a5a1ebe78b47d371161",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: quality cleanups from /simplify sweep (behavior-preserving)"
+  ],
+  [
+   "31e1c1653677c71a09e0d6bc207dcb9f544389a4",
+   "2026-07-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: Study 009 (opposite cliff direction) + Study 008 all-conformers scale check"
+  ],
+  [
+   "4845a6548fe7b1912ef79ee0a3e1e084b9d4d80b",
+   "2026-08-01",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: restructure README as a scannable landing page"
+  ],
+  [
+   "8fae4c47551703181600e85bdb70f0f6b3c4498e",
+   "2026-08-01",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: cut statistical density to a curated Key Results block"
+  ],
+  [
+   "64b5460d72f10b68446c66d0d3a7d811be5840e6",
+   "2026-08-01",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: lead with a plain-language intro; put validation ahead of speed"
+  ],
+  [
+   "6ac52c85f1006612e186b06fa4ba2fed79eac30b",
+   "2026-08-02",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: add a Technical Challenges section (verified, honestly scoped)"
+  ],
+  [
+   "4f465399a8de92a59b9ff55d3d0166e77514ecf2",
+   "2026-08-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: assert the AVX2 kernel matches the scalar fallback"
+  ],
+  [
+   "5c702ddea02993d21ee906d01a3160a182ec11fc",
+   "2026-08-02",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: validate the non-phosphorus (nitrogen) donor path against morfeus"
+  ],
+  [
+   "1333ea1f25e32562db8b204a920ed5fbe70a3a71",
+   "2026-08-02",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: Study 010 \u2014 grid convergence of the buried-volume integrator"
+  ],
+  [
+   "8e22ebb2a1363fb354b18cd3c54a481239494b93",
+   "2026-08-02",
+   "Andrej Rumenovski",
+   "GitHub noreply",
+   "Updated README"
+  ],
+  [
+   "eab4d74ab684cf3ec4d2093363b209a94a6478ae",
+   "2026-08-05",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: quality cleanups from a /simplify sweep (behavior-preserving)"
+  ],
+  [
+   "b1652f0a1358e8a29e25893822a61ed6ca50a719",
+   "2026-08-09",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: split main.rs monolith into cli/reaction/descriptors/commands modules"
+  ],
+  [
+   "8ee01146109833ea4010250f515e6c13347dcf49",
+   "2026-08-12",
+   "Andrej Rumenovski",
+   "primary",
+   "ci: add macOS + Windows build/test matrix; changelog the CLI refactor"
+  ],
+  [
+   "301e617ebc21d7e378eec7e6a40f0510e6753966",
+   "2026-08-12",
+   "Andrej Rumenovski",
+   "primary",
+   "changelog: record cross-platform CI now that Linux/macOS/Windows are green"
+  ],
+  [
+   "3695d1413996193d968a54daf8f117ceaa2f1681",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add 'stericx search' ligand similarity and constraint search"
+  ],
+  [
+   "5a8de3c6898c4885c00dbf42b85f27333183cae7",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add 'stericx screen' reaction-specific ligand ranking"
+  ],
+  [
+   "d27bf8eb6f15e525432aa0ef5983b7a154537300",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: leverage-based applicability domain and true prediction intervals"
+  ],
+  [
+   "a7158534a793cf10467b179b3354aafd77a84e46",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: v0.2.0 -- ligand search, comparison, and a precomputed database"
+  ],
+  [
+   "e5da01d2a386648b943e1472fb7934a5fa035b32",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "release: prepare v0.2.0 metadata"
+  ],
+  [
+   "f230e236787c580c6eb3f7d22a82fc630f7cd55b",
+   "2026-08-17",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record Zenodo DOI for v0.2.0 and generalize the release runbook"
+  ],
+  [
+   "52e785ddd768dcb56d9c54ed17fc234ab3b32c39",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Merge origin/main into the model-format work"
+  ],
+  [
+   "94da90bbbe02976d0ac8439951d30f4cd13b71c1",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: regenerate the Study 001 model artifact"
+  ],
+  [
+   "060fa796e04ee45e7727ffc2218a86adef869720",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add model inspection and validation"
+  ],
+  [
+   "2876a49caaf65b19c5e9462e4e54d6aa8f7b487c",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add ligand library model screening"
+  ],
+  [
+   "612771394f78892cd68d42cee38292de2269ad07",
+   "2026-08-18",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: rank screened ligands by predicted response"
+  ],
+  [
+   "8b278e870ff4b108db17a29f56686ee4fa9743b6",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add model applicability-domain scoring"
+  ],
+  [
+   "b1cac74200ec584049e14732a2af05c53e736220",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: add project handoff"
+  ],
+  [
+   "40b237e7b0f911574d0627c1004f7fbe77c208a5",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: emit schema-2 portable model for Study 001"
+  ],
+  [
+   "788c4b96e20a0c5e83a28ab86a2362de8ba8619c",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "chore: keep handoff.md local"
+  ],
+  [
+   "c2f8840ffb02ed9b8938faa20ce9c8003b889e32",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: emit schema-2 portable model for Study 001"
+  ],
+  [
+   "9405d645b340f6016011d32af4d3f5e4d1bc7b6e",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: expose out-of-domain screening warnings"
+  ],
+  [
+   "d3b3130e2ce363adcd15b7badc7b17b3f52fbda3",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add screening uncertainty estimates and scientific provenance"
+  ],
+  [
+   "d3aa31de418f5ab5e8fb48460d43c9d536946731",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add diversity-aware candidate ranking"
+  ],
+  [
+   "c21766f2e9b530a382e71fc5fe36f4c5a7b8c0dd",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: support exclusion of previously tested ligands"
+  ],
+  [
+   "77b692cd556e1083abf145fcf13e562b2394c787",
+   "2026-08-19",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: export reproducible screening candidate decks"
+  ],
+  [
+   "0fdfbb39cfcf7a78263c15f49b86dc748da37a56",
+   "2026-09-03",
+   "Andrej Rumenovski",
+   "primary",
+   "study: evaluate retrospective ligand ranking"
+  ],
+  [
+   "4e174fb3f2d1c3a1a48dab54136fc584e640bace",
+   "2026-09-03",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: add reaction screening workflow"
+  ],
+  [
+   "f04ed98f670446628ff5a6d1cd57d005a3a20742",
+   "2026-09-04",
+   "Andrej Rumenovski",
+   "primary",
+   "release: StericX v0.3.0"
+  ],
+  [
+   "8ba9f97d43b1a499d4300cf4fa92234a4365b04a",
+   "2026-09-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record Zenodo DOI for v0.3.0"
+  ],
+  [
+   "37a3f0ae27b38ea4d67628fc84fd1ffc031462aa",
+   "2026-09-16",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: harden scientific demo workflows and clarify validation"
+  ],
+  [
+   "6393aafe0d983e504baf8abc1e18dc2a0f0d40e7",
+   "2026-09-19",
+   "Andrej Rumenovski",
+   "primary",
+   "perf: accelerate screening and buried-volume integration exactly"
+  ],
+  [
+   "b515c4f1736a1519be19a3ecdf40c3c1327ac9b4",
+   "2026-09-21",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish independent scientific accuracy audit"
+  ],
+  [
+   "1ecfbd5be8b354711bdadd8a8d148417e03d8e7a",
+   "2026-09-21",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: remediate audited scientific failures and verify corrected baseline"
+  ],
+  [
+   "3ea936d553940dc51a39550cc2cc77ed6be54018",
+   "2026-09-22",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: restore standalone CI fixtures and reduce CLI stack usage"
+  ],
+  [
+   "0143f153f974cb66c723e3ad21e42cc51e211d58",
+   "2026-09-22",
+   "Andrej Rumenovski",
+   "primary",
+   "perf: accelerate batches and screening without changing validated outputs"
+  ],
+  [
+   "ccf7d15bc4ee229ea3bf4e646c2c65515d2727c9",
+   "2026-09-22",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish earlier morfeus measurements with pre-policy status"
+  ],
+  [
+   "aaf52ffc12b3579d175597c727a98ca59a1a0022",
+   "2026-09-22",
+   "Andrej Rumenovski",
+   "primary",
+   "ci: verify frozen benchmark evidence without reformatting it"
+  ],
+  [
+   "ce97f6d98b404710eaed38e9af6cad33a0a98e7c",
+   "2026-09-22",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish prospectively gated morfeus benchmark"
+  ],
+  [
+   "4386f41790bb2f542e9d447ba8bb270b4ac7af37",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add optional source-compatible Sterimol angular sampling"
+  ],
+  [
+   "db9119091cdbecf12b44612ceb1e72b713f83ee6",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish complete Kraken residual forensic findings"
+  ],
+  [
+   "fb09269ad71abc1950b5ae5a16ef38f79bf8023b",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 1/7"
+  ],
+  [
+   "1f18dd24eb1fe783ec801a265e6faa7847eb92b4",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 2/7"
+  ],
+  [
+   "b063a5c2d07f47e4d905b19758f941b75e51d78d",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 3/7"
+  ],
+  [
+   "abc505778869ce9f768c07156582c211486b4bd6",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 4/7"
+  ],
+  [
+   "16e671f92a4f7a7f444fdcb12d18f78522629e13",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 5/7"
+  ],
+  [
+   "c7e15deb98b08a471b546e6e807601d8731e3c6a",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 6/7"
+  ],
+  [
+   "81b121ada93dee21bacd28e74c119fbaddb4aec1",
+   "2026-10-04",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: publish forensic evidence batch 7/7"
+  ],
+  [
+   "f48c88decbc262874e1563bb68211d70afbf05eb",
+   "2026-10-05",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: update README with Kraken residual forensics"
+  ],
+  [
+   "c9380d2c24ba5d48cd52ec13c139ee6e57f04991",
+   "2026-10-05",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: remove research demo link from README"
+  ],
+  [
+   "2d6bf43e08ca926f11d36c28c08ec5d0f594d2be",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "chore: establish Paton feedback implementation baseline"
+  ],
+  [
+   "5d37ff95480aaebf5c25ac7de5d2c605f997e3d9",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: expose per-conformer steric descriptors"
+  ],
+  [
+   "5952ad13c937efe0ac91da189792d494ff927137",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add conformer ensemble descriptor statistics"
+  ],
+  [
+   "0ff74649859d72d5bdc99b6d8563e9b12ec9f01b",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: verify fresh baseline scientific replay"
+  ],
+  [
+   "7536efe7f057acc1fd3f189dfe96f7e81a755c0a",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: independently validate conformer population calculations"
+  ],
+  [
+   "28e99f9f5e88e9cba3d3a896394194b4b9a830af",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add conformer sensitivity reports"
+  ],
+  [
+   "a1f3cf402ee69cd94c0314311930c7d3a700b628",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "study: evaluate conformer-aware descriptor behavior"
+  ],
+  [
+   "c892407df99321279f97505d04e88b1ee6fd3dbc",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: establish reproducible DBSTEP reference environment"
+  ],
+  [
+   "278db84f340cc3f28b34ec41ca2c7f2768846033",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: validate Sterimol descriptors against DBSTEP"
+  ],
+  [
+   "c145279616d7a928cc2f2dfe65bafb711684e827",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: support serializable kernels in scientific observer"
+  ],
+  [
+   "1c373504417737064547c30737fbbb99de7f98fa",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "test: validate buried volume against DBSTEP"
+  ],
+  [
+   "c22184ecf8743d2d930c2f758d4fa782f645e028",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "study: document DBSTEP cross-validation discrepancies"
+  ],
+  [
+   "78d5bb5be9333d5b70165f6d5895eeb5566bbd2d",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: establish electron-density buried-volume methodology"
+  ],
+  [
+   "32aa9ad4380886333587e0b54975fae81ebe37c1",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add electron-density grid input"
+  ],
+  [
+   "25088cfbeeeea1110d4d00607046fb62858eeb98",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: implement density-based buried-volume analysis"
+  ],
+  [
+   "eaf0d2f6d89f0bc100fadaf4b7db299fdc948822",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: add distance-dependent buried-volume profiles"
+  ],
+  [
+   "89f6f4ad1e131f389fb1be248620710a22fdfb60",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "refactor: stabilize StericX Python descriptor API"
+  ],
+  [
+   "debde8065cea1eb1642e5261cac39d6a14f0773c",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "feat: expose advanced descriptor methods through Python"
+  ],
+  [
+   "d93696182904e78711b2d4bf7ef83b2dce49c7da",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "chore: enforce validation controller quality checks"
+  ],
+  [
+   "72ab8f99bcb5a7a5162ef22f4578aaced7f8c43f",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "build: prepare cross-platform Python distribution"
+  ],
+  [
+   "c45aeee4318c4fc6d01dff97cf2a24db056fb937",
+   "2026-10-31",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: add computational chemistry Python tutorials"
+  ],
+  [
+   "a62696944c96fae3a867d4ad8b8d5eba06b09db8",
+   "2026-11-01",
+   "Andrej Rumenovski",
+   "primary",
+   "test: freeze expanded descriptor performance protocol"
+  ],
+  [
+   "e068e062075fa1e30fb2f3f73730dc855db14aa8",
+   "2026-11-01",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: refocus README on validated descriptor engine"
+  ],
+  [
+   "daccaae30cb5c41f9fd47aaad75676325cb38a8a",
+   "2026-11-01",
+   "Andrej Rumenovski",
+   "primary",
+   "test: replay independent model checks with explicit input bindings"
+  ],
+  [
+   "8d794d0d433f89956eeb4e087795081aa61c2efe",
+   "2026-11-01",
+   "Andrej Rumenovski",
+   "primary",
+   "chore: format README Python examples"
+  ],
+  [
+   "aa78ecb09d337488255937f6eb85e9027f0984db",
+   "2026-11-01",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: select supported Python inside manylinux wheel builds"
+  ],
+  [
+   "732f7b66e24f17150e7c4ff4aacccd03cae0b408",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: verify scientific correctness after descriptor extensions"
+  ],
+  [
+   "c304781ff728303a3fedab4964a3be864c94ab25",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "perf: benchmark expanded descriptor engine"
+  ],
+  [
+   "f04b156f7b8b31700e1c6ab978e337b00cc734e0",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record validated implementation and release limitations"
+  ],
+  [
+   "c40cd3fd52e59da75cea56bc79e9de1ca0e9b624",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: freeze DBSTEP discrepancy reference evidence"
+  ],
+  [
+   "98d86d63ca3a2901aacb0f34772f22b2ab2cf870",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "study: establish independent volume predicates and reference diagnostics"
+  ],
+  [
+   "e96b4d3270647247564a18aca5db49f2ed5fcf42",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: compare buried-volume occupancy on identical sample domains"
+  ],
+  [
+   "5c521fe6bf864d7abeebdaacf9a1bcc02b5c5814",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: propose independent hard-sphere validation lanes"
+  ],
+  [
+   "0358094903b88ac62c305cce5ef5e375b2bc587e",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record approval of independent validation policy"
+  ],
+  [
+   "3f9b8eebcb9505c1c6147fb764190404ee3031aa",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: guard volume boundaries and molecular invariance"
+  ],
+  [
+   "156f0cd0d98d289b0e5a87618c422766278e4c0c",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "study: bound integration error and classify all volume discrepancies"
+  ],
+  [
+   "d8615152d8a7d2b1de6348dc80725731ca8775d4",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: revalidate conformers and cross-platform Python distributions"
+  ],
+  [
+   "bcecb6e3b2e59141b4d4513621885c89847be19f",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: integrate volume reference checks with unittest discovery"
+  ],
+  [
+   "e0ed388f32ac37f6436604441aaa833b0ed84897",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: complete scientific replay under the approved validation policy"
+  ],
+  [
+   "9517f755394e138ea1b23892d3ef44aed4fba3f8",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "perf: prepare matched pre-correction performance measurements"
+  ],
+  [
+   "497de873d503d624d6d47b3100a04b7093bd0218",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record resolved volume discrepancies and validation limits"
+  ],
+  [
+   "03557ed5279abf8487012ddb39fab019f0538416",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "build: version the validated Python release candidate"
+  ],
+  [
+   "b65e7e7e2b4f99717d5e71fae43d5202a22e73f2",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "perf: preserve controlled alternating baseline and candidate benchmarks"
+  ],
+  [
+   "6c2eddfadc3329b6ddf2e40dc2eb981ef865e4f2",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: verify one Windows RC artifact across supported Python versions"
+  ],
+  [
+   "a371345a2f489744b3112f8cfc46197e086c67ab",
+   "2026-11-02",
+   "Andrej Rumenovski",
+   "primary",
+   "test: rerun unchanged macOS Rust suite after runner capacity failure"
+  ],
+  [
+   "f5078d1b33c9da3d306a8612dffd297e314df512",
+   "2026-11-12",
+   "Andrej Rumenovski",
+   "primary",
+   "test: validate versioned RC artifacts across supported platforms"
+  ],
+  [
+   "eedf103bfa366f0424fe840c1e733993df071f22",
+   "2026-11-12",
+   "Andrej Rumenovski",
+   "primary",
+   "release: prepare validated StericX Python 0.4.0rc1"
+  ],
+  [
+   "c03630cb3595eb85b5d05bdbecd3f10305b818bf",
+   "2026-11-12",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: finalize DBSTEP resolution and release audit"
+  ],
+  [
+   "51131ec7259b95d28c6cae8796cac8defba16a10",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: freeze ultimate engine baseline and record measured profiling"
+  ],
+  [
+   "ab1465bed15b79bc9c774115c3b5b0bbafc0118f",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "perf(density): avoid allocating unchanged cube numeric tokens"
+  ],
+  [
+   "a286124b75f13448caa74a6b66f1aeaa57f5a4a3",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(model): preserve R-squared for small nonconstant targets"
+  ],
+  [
+   "e04bc0cf162110011a95d40a2d7ab4b79e9b1743",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "perf(geometry): reuse bounded exact integration grids per thread"
+  ],
+  [
+   "f3658d3656dedea6b75257624577333aff7cf792",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "perf(geometry): vectorize exact row occupancy with guarded AVX2"
+  ],
+  [
+   "81b2bdc931ba1b797fbe715d611dbeba17d269c2",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(geometry): avoid newer syntax in grid cache and boundary tests"
+  ],
+  [
+   "c4dce2d01023d084e3d8f979d3db51f810720677",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "feat(geometry): add explicit continuous-angle Sterimol reference method"
+  ],
+  [
+   "cdc2ddbaec99cde6add1bea8fdea2c855be13a8b",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "fix: restore compatibility with the declared Rust 1.85 toolchain"
+  ],
+  [
+   "f9c952e269a4f30b70a5bf024870783b27ab0b4d",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "feat(geometry): add explicit continuous volume quadrature and enclosures"
+  ],
+  [
+   "06c785da48f457f28b42acef9efd2ffb7329b365",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: seal full scientific replay and prepare controlled performance audit"
+  ],
+  [
+   "13792a23a9ab9682ee6266d1af1378236779dfb5",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: record quiet-window blocker before final performance measurements"
+  ],
+  [
+   "13d4096650e5680a4ce25e703b96699e80b04b55",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: audit remaining campaign requirements against sealed evidence"
+  ],
+  [
+   "7fce4879b8fd9b2d833263e9aaf61a46974fbc2d",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: retain resumed host admission check before timing"
+  ],
+  [
+   "b3f2707c527f37b0122c60fd2e7a9d469606a8b0",
+   "2026-11-15",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: preserve quiet-window admission and prepare guarded UI suspension"
+  ],
+  [
+   "29d3e2320725234dffbe960d4c6b8c3939f84bfa",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(bench): retain compact exact fingerprints and accurate UI resume status"
+  ],
+  [
+   "123bce3d5566fa8e8ad7b30da01668a1f2b48dec",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(bench): avoid rewriting full argument lists between timed trials"
+  ],
+  [
+   "8eaf191db5f5999bf740bfd0b8ff87c95c859438",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(bench): drain generated artifacts before postflight idle checks"
+  ],
+  [
+   "ded41cc6e255fa64784fdd4c49b0958fd3c32acd",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Add prospective accuracy-gated Sterimol workflow benchmark"
+  ],
+  [
+   "66140e7112fe51a5d75acb53424b7243055f0850",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete scientific campaign with controlled benchmarks and sealed final reports"
+  ],
+  [
+   "01dd05d5d8a7eb8fb8d8bd2c0913c6eb9bccc028",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: update README with validated engine accuracy and performance"
+  ],
+  [
+   "8c139e72e58f6a0ffc6e8b26376f0250a882fddc",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(ci): verify sealed campaign sources and use supported macOS runners"
+  ],
+  [
+   "ffc698f479cc5b0d75ae4f6856edc81ad5ca9c2a",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "test(ci): keep archive maintenance checks outside frozen science sources"
+  ],
+  [
+   "7bbeab480b0e78a3df774bc91a967f7bb70d9bd4",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Freeze occupancy and precision baseline with fresh scientific replay and profiles"
+  ],
+  [
+   "29bc33138431251c0bdfac212c1ca39376a7b7ec",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Optimize AVX2 occupancy tails with exact overlapping vector masks"
+  ],
+  [
+   "34e32d3398c3942c7ba20da399078b0ee87b7390",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Reuse exact grid rows and regional masks across occupancy evaluations"
+  ],
+  [
+   "d732d1cb458bd6f0900d50c7ddda09754577d5a0",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Reuse bounded prepared grids across radius profiles"
+  ],
+  [
+   "15534fb82ba4b9a245883aa65263f8f557e6b155",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Add explicit certified adaptive chord-volume integration with verified bounds"
+  ],
+  [
+   "69faf82026069eb907623549c3694415cb5962de",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Expand independent precision validation and preserve spatial research evidence"
+  ],
+  [
+   "2ae0b3fbd5fa0cc6bab3fe31d0251ad391552d1a",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Specialize nonnegative certified interval arithmetic without changing bounds"
+  ],
+  [
+   "aeb3ca747ffbefa5003854e5709f2efa0ba0905e",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Reuse certified integration scratch storage while preserving decisions"
+  ],
+  [
+   "8f55ddb53d91abee323d3e453927a25b7c3c7cb2",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Seal final scientific admission and prepare controlled occupancy precision measurements"
+  ],
+  [
+   "c0ba0ffa2fe45d1ebc1d7e0890ff64319990127f",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Record final quiet-host gate failure without claiming timing completion"
+  ],
+  [
+   "aa5a8f9e26a383e8cb20d70f252d6e09ca31ff99",
+   "2026-11-17",
+   "Andrej Rumenovski",
+   "primary",
+   "Preserve three-turn quiet-window blocker audit and resume command"
+  ],
+  [
+   "a9d1c8c0dfadde23c71b5adbcb50ffe6fdc17e16",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Add authorized temporary Warp suspension with automatic benchmark restoration"
+  ],
+  [
+   "e16f1b97cb2f8467e10faa3541e800fa472832f2",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Measure exact certified-volume batch scaling at fixed accuracy"
+  ],
+  [
+   "6933b5bc604ad040582c7a508ac922a50254460f",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete controlled occupancy precision campaign with audited results and reports"
+  ],
+  [
+   "ccdb53d8b7759ca35357af1565c794b5a659fb98",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Add temporary process suspension with automatic benchmark restoration"
+  ],
+  [
+   "78028f0ee387aca013e0b4dd8e1de8c1e535ce8a",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Measure exact certified-volume batch scaling at fixed accuracy"
+  ],
+  [
+   "c4aefa6a5227b03b1d3449f354c88b3daece2874",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete controlled occupancy precision campaign with audited results and reports"
+  ],
+  [
+   "e0f1dc79d23bf6638614e85cfc0c9f2282b6b6eb",
+   "2026-11-18",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(ci): verify frozen occupancy evidence and refresh README"
+  ],
+  [
+   "1a69ca5d7fc269ed626a7bc43837205040ed7b31",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Freeze experimental chemistry and certified geometry campaign baseline"
+  ],
+  [
+   "aa43bc98d49c5ca21da2e26c72f198e3129475bb",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Lock retrospective Ni-hDA single-conformer versus ensemble protocol"
+  ],
+  [
+   "25abfeef1f4f40f0629d5f8de72f942823c24ee6",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Add explicit certified triangle-free sphere union and exact contact proofs"
+  ],
+  [
+   "da188573d542ea8a37aa30233f90cb21e2fb6e54",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Certify underflow-scale sphere volumes without false zero assumptions"
+  ],
+  [
+   "e65ffeef4bf85a8858504388eb7973c7963c937c",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Add shared certified quadrant and octant integration with explicit molecular frames"
+  ],
+  [
+   "368454252d7bc5b9bea094a328bb970490c7c7f0",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Add certified radius profiles with shared geometry and explicit duplicate reuse"
+  ],
+  [
+   "5cb8cdb78c0dab3faf2f183b1231520ba8564c9d",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Evaluate published Ni-hDA selectivity with audited conformer ensembles and held-out models"
+  ],
+  [
+   "656b7a49e7268d316f76612863121af7d4a5e9c1",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "Replay full scientific regression and profile certified regional methods"
+  ],
+  [
+   "fd5631d3e3969f525444f5a91e60cabbb290a7ef",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "docs(science): conclude integrated experimental and certified geometry campaign"
+  ],
+  [
+   "7d9e56dad044b3c514232d17ce0477c95ba3726d",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(ci): verify sealed experimental campaign without rewriting evidence"
+  ],
+  [
+   "8cbab95b980054ad0c0858c07f7e5c07e8ae60dc",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "fix(ci): satisfy Rust 1.100 iteration lints with exact scientific replay"
+  ],
+  [
+   "828b03d2dd6b4ec538bbe2e9a6755b362642ff0a",
+   "2026-11-24",
+   "Andrej Rumenovski",
+   "primary",
+   "docs: update README with experimental validation and certified regional results"
+  ],
+  [
+   "6eed72d02f4da527836cd5d53ee7bbba5accc659",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Freeze predictive chemistry scope and external evaluation protocol before new outcomes"
+  ],
+  [
+   "e343d85ffdf95989f6c60be0f98a7debe643bd21",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Record immutable production and 128021-row scientific baseline identities"
+  ],
+  [
+   "5f2394af2025fd6c99fe547d3226386d035d2529",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Add source-audited experimental pipeline and locked chemistry research adapters"
+  ],
+  [
+   "34c05ee29f1c984663edaa04185a06ad2992240c",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Document structural conflicts and completed quantum conformer diagnostics"
+  ],
+  [
+   "a3b955fa36be33c348e79acbc43baf9af45ad6ac",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Evaluate grouped predictive models and preserve numerical and extrapolation failures"
+  ],
+  [
+   "3c8bc9236a786e076456dd44453d6c1910ac74d2",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Reproduce chemistry campaign and report limits of predictive usefulness"
+  ],
+  [
+   "16066f69999bbafdf56ec53f7de2f134b4bdfb4b",
+   "2026-11-29",
+   "Andrej Rumenovski",
+   "primary",
+   "Seal predictive chemistry evidence and independent restoration proof"
+  ],
+  [
+   "1482aeb3504dd5126cdb2daa7c75546483e531fd",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Freeze coordination campaign source, molecular inputs and historical evidence"
+  ],
+  [
+   "2be7e390aab5edfcd9d7756a336dba90e73e89c2",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Register coordination hypotheses, matched evaluation and domain criteria"
+  ],
+  [
+   "e1edf35185ac2fe2786ced61a7a7e41491c6c63b",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Add explicit metal-centred analysis with validated atom policies"
+  ],
+  [
+   "d780bf2dd1351b95cabeb1ca55356ba586d529cf",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Validate external electronic quantities with explicit units and spin channels"
+  ],
+  [
+   "9df4d1af504482e7715f657f4b439d55ccca049b",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Integrate provenance-bound molecular features and training-only domain warnings"
+  ],
+  [
+   "7c03a39299d9a538364989148a6b982dbaf93938",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Add reproducible coordination calculations and grouped predictive evaluation"
+  ],
+  [
+   "49dedd726e8904a109d6de7ebda0b06a4dd1d7ed",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Remove temporary bond-order parsing allocations with exact-output validation"
+  ],
+  [
+   "9a0c325f5f2097c606a920f22a7fa217e7112d81",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Validate coordinated ensembles, original rate evidence and independent descriptor controls"
+  ],
+  [
+   "f03a0e6b1b9a06bea2b6d8a6127cb44bb6ed80f7",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Add source-isolated performance controls and independent tensor checks"
+  ],
+  [
+   "5dee47de47bb184c1ee9f63a3274d39ab0e55912",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Validate fixed molecular panels with explicit scaffold holdouts"
+  ],
+  [
+   "b40d5b7a2e8900460e7d7d5092f2fcb39d81566a",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Preserve bounded DFT failures and validate representative electronic results"
+  ],
+  [
+   "bb4de44c811beefd0fe15e4f82819fbcbc4b1a96",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Document coordination campaign and seal reproducible scientific evidence"
+  ],
+  [
+   "fe8319552376e51c25462cd9da28904336eca954",
+   "2026-11-30",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete pinned external performance controls and requirement audit"
+  ],
+  [
+   "58aac1e12579861efa0da27384478241406b0f79",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Add bounded restoration guard for authorized quiet benchmarking"
+  ],
+  [
+   "2b568c6326fb8542848234a614504b8a977944c6",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Complete controlled timing and seal coordination electronics campaign evidence"
+  ],
+  [
+   "e3a43de673d1140d2233ff8e165a1c4c5e94c48d",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Integrate sealed chemistry campaigns with CI and fix documentation formatting"
+  ],
+  [
+   "bcc9ab6c0908e803d294f50d790f099ff23e31d1",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Preserve tensor calculation order while satisfying Rust 1.100 Clippy"
+  ],
+  [
+   "4bc2331577043011a5db5cba3ddd0d0d9d3e2c8a",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Freeze commercial readiness baseline and historical evidence"
+  ],
+  [
+   "6dd72f6f27df17cccdbac492481960732d9f1ba2",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Bound untrusted coordinate counts before allocation and indexing"
+  ],
+  [
+   "13a15f502ffdf6f9f2574d47f3a43bde7c496785",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Separate production descriptors from optional research workflows"
+  ],
+  [
+   "ec7488330befd85594d4274f866faf9cb6897d77",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Verify historical outputs and clean local wheel license contents"
+  ],
+  [
+   "4c61a35bce3736f69ab2f00c12a275b19f09a536",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Protect atomic outputs from symlink and concurrent-writer collisions"
+  ],
+  [
+   "a818928ad3e7f86223f3b42d91c6c701531113e3",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Lock original electronic-panel ablation before fitting"
+  ],
+  [
+   "65a6453aeb40b49dd9d67e048b37b4b8811b406b",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Reproduce original electronic panel and retain all locked ablations"
+  ],
+  [
+   "b32321af70248658c61672e177cb42462cf0c7a1",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Specify scientific contracts and extend independent numerical assurance"
+  ],
+  [
+   "2ea12e98e4ee4c41151f2df25d79ffe3a1914bd5",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Reject cyclic coordinate traversal and share deterministic discovery"
+  ],
+  [
+   "3d6be52de54f7ec07d5f03a7d2a3ae7dfbe24e79",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Patch vulnerable dependencies and record security and licensing evidence"
+  ],
+  [
+   "7c240fa60edfe9f2014f5b7caa43232e2e295365",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Add bounded local evaluation and executed production API examples"
+  ],
+  [
+   "4af3fd3e5c548a923f0c36df8538f90924f56013",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Measure industrial workloads and buffer bounded evaluation output"
+  ],
+  [
+   "b7645fa85425b31ebc8b3b4341fc7e3c9bbc3f9c",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Validate clean installations and document bounded commercial readiness"
+  ],
+  [
+   "ccbdbc18f720d0a64f57f73827c3a2d0e1b498da",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Record verified local evaluation package and completed internal assessment"
+  ],
+  [
+   "c78221a7ba0f29d0f08bda122a0da7a3b63214b6",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Preserve verified evaluation archive and add final evidence seal"
+  ],
+  [
+   "9f77fdc8fbfb9c69722586f95162e37067b9206c",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Seal completed commercial-readiness evidence and local artifact hashes"
+  ],
+  [
+   "a4d8203e108216f4ae790a40dc6fa70199476810",
+   "2026-12-07",
+   "Andrej Rumenovski",
+   "primary",
+   "Fix macOS special-file fixture and Python source archive licenses"
+  ]
+ ],
+ "files": {
+  "Cargo.lock": [
+   "8c83ebdad4f10c0b61f831d9fa81119a06759a3b",
+   "b47fee1a39",
+   "3d6be52de5",
+   4,
+   []
+  ],
+  "Cargo.toml": [
+   "01b8d62f09e1082f08cb890ad748c9c50c38e714",
+   "b47fee1a39",
+   "3d6be52de5",
+   10,
+   [
+    9
+   ]
+  ],
+  "LICENSE-APACHE": [
+   "be4d0628116aa7634cb54b8ca67ad417620be76d",
+   "5a8a1e3fdd",
+   "5a8a1e3fdd",
+   1,
+   []
+  ],
+  "LICENSE-MIT": [
+   "97b9405c157d09c147a26a650be990c39336af06",
+   "5a8a1e3fdd",
+   "5a8a1e3fdd",
+   1,
+   []
+  ],
+  "THIRD_PARTY_NOTICES.txt": [
+   "c5c3b8279fbdbf294a2836fd134b3e47028c1ceb",
+   "ec7488330b",
+   "3d6be52de5",
+   2,
+   []
+  ],
+  "examples/coordination_benchmark.rs": [
+   "f3c92aa886334326c190387ac4e241594862f40d",
+   "49dedd726e",
+   "49dedd726e",
+   1,
+   []
+  ],
+  "examples/coordination_features.rs": [
+   "a76dbf0e9372f814c6ed9652445cc9a5f6cfe0e4",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "examples/coordination_reference.rs": [
+   "70e97ff379cf50cb44fdd26d1f0bd182453c2941",
+   "9a0c325f5f",
+   "9a0c325f5f",
+   1,
+   []
+  ],
+  "examples/density_report.rs": [
+   "c1ac162817482f634d15515970877d5721126e98",
+   "25088cfbee",
+   "25088cfbee",
+   1,
+   []
+  ],
+  "examples/electronic_reference.rs": [
+   "b6fa50d164db87e8e2bf6db11fbc1dcb090f6d29",
+   "9a0c325f5f",
+   "9a0c325f5f",
+   1,
+   []
+  ],
+  "examples/ensemble_report.rs": [
+   "31f5394f47e0c0a5537d3faf030ef7b40f082f11",
+   "28e99f9f5e",
+   "28e99f9f5e",
+   1,
+   []
+  ],
+  "examples/paton_ensemble_allocations.rs": [
+   "76e49c7cfd5ac43323a97dadfafe358256e67a43",
+   "c304781ff7",
+   "c304781ff7",
+   1,
+   []
+  ],
+  "examples/paton_ensemble_benchmark.rs": [
+   "532ffcd08df0dfc3e55ca34ab715812373c6aa96",
+   "a62696944c",
+   "a62696944c",
+   1,
+   []
+  ],
+  "examples/population_observer.rs": [
+   "c282ac83b4697ebc6a07914f190a007ae64d4332",
+   "7536efe7f0",
+   "7536efe7f0",
+   1,
+   []
+  ],
+  "examples/profile_predictions.rs": [
+   "1fff9277d662339cc679f5dfa511f19d5231e32b",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "examples/volume_profile.rs": [
+   "e32d4574976d05d11aaa0de05ceb06756beff67d",
+   "eaf0d2f6d8",
+   "eaf0d2f6d8",
+   1,
+   []
+  ],
+  "python/.gitignore": [
+   "c07869c6c59d8067fbf5651135410bd54fda16ea",
+   "89f6f4ad1e",
+   "c45aeee431",
+   2,
+   []
+  ],
+  "python/Cargo.lock": [
+   "503db5f80eefcda48782bd7a05393841863df5df",
+   "89f6f4ad1e",
+   "3d6be52de5",
+   4,
+   []
+  ],
+  "python/Cargo.toml": [
+   "b75ab4e906c461db2d259e207ecc606c53ec26df",
+   "89f6f4ad1e",
+   "3d6be52de5",
+   4,
+   []
+  ],
+  "python/README.md": [
+   "d651ee5affff07bdd779d154bc25df5b27d12732",
+   "89f6f4ad1e",
+   "13a15f502f",
+   3,
+   []
+  ],
+  "python/examples/README.md": [
+   "52a029ffc7e55c632c92f8c211de36b6e643c840",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/DBSTEP_LICENSE.txt": [
+   "0c514018d518e21bfe6f015b341dcc26ded13fd7",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/Ne_medium.cube": [
+   "976e4a65724da5b1b5bbca52e02c484e4fac2dbd",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/ligand_401_conformer_0.xyz": [
+   "8f7465ca72d90925473b1b9a64f4a26f9ff0fcc8",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/ligand_401_conformer_1.xyz": [
+   "76d2f6f177367b5049c3b2ca80900f62fd5de98d",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/ligand_401_energies.json": [
+   "4199b318529c502b85369a464806d71237cd2744",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/ligand_401_ensemble.xyz": [
+   "926d5d61d629b5c1ce7b42e525b4e0cb26a2ea7a",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/ligand_401_options.json": [
+   "acf988686a7f0993c97cf0750ec9b1138d5f8149",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/manifest.json": [
+   "308680cab94c2e762fc19bf79e6de1f7a5758b7b",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/data/mapped_ligand.sdf": [
+   "76f18c718019295bf21d4ec42ded1ebdd7bb25b3",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/examples/research_workflow.py": [
+   "e9fe6466ace144a2c6809315d3cf966645d8d72d",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   [
+    91
+   ]
+  ],
+  "python/examples/stericx_research.ipynb": [
+   "dab28294835d839d799d07765fcd98d2c6e1c512",
+   "c45aeee431",
+   "c45aeee431",
+   1,
+   []
+  ],
+  "python/licenses/LICENSE-APACHE": [
+   "be4d0628116aa7634cb54b8ca67ad417620be76d",
+   "a4d8203e10",
+   "a4d8203e10",
+   1,
+   []
+  ],
+  "python/licenses/LICENSE-MIT": [
+   "97b9405c157d09c147a26a650be990c39336af06",
+   "a4d8203e10",
+   "a4d8203e10",
+   1,
+   []
+  ],
+  "python/licenses/THIRD_PARTY_NOTICES.txt": [
+   "0e9ac06e8c4e6d28ea2d566ec73298307a679503",
+   "a4d8203e10",
+   "a4d8203e10",
+   1,
+   []
+  ],
+  "python/pyproject.toml": [
+   "7386fedd628a3af63ec6b1ef27de6f65bb09cde4",
+   "89f6f4ad1e",
+   "a4d8203e10",
+   5,
+   [
+    33
+   ]
+  ],
+  "python/rust/lib.rs": [
+   "d81077c54bd643426bcb070967c9149d5a58190e",
+   "89f6f4ad1e",
+   "13a15f502f",
+   3,
+   []
+  ],
+  "python/stericx/__init__.py": [
+   "ed3949dda516401d96d809b7939935837b6c8d1d",
+   "89f6f4ad1e",
+   "13a15f502f",
+   6,
+   []
+  ],
+  "python/stericx/_types.py": [
+   "a2aa936b646d8b1ebc6b4acbdac8135830a5457a",
+   "89f6f4ad1e",
+   "89f6f4ad1e",
+   1,
+   []
+  ],
+  "python/stericx/py.typed": [
+   "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "89f6f4ad1e",
+   "89f6f4ad1e",
+   1,
+   []
+  ],
+  "python/tests/data/DBSTEP_LICENSE.txt": [
+   "0c514018d518e21bfe6f015b341dcc26ded13fd7",
+   "debde8065c",
+   "debde8065c",
+   1,
+   []
+  ],
+  "python/tests/data/Ne_medium.cube": [
+   "976e4a65724da5b1b5bbca52e02c484e4fac2dbd",
+   "debde8065c",
+   "debde8065c",
+   1,
+   []
+  ],
+  "python/tests/data/density_goldens.json": [
+   "c67ffb025f40077e0980d1a42c7d5b07d83552a5",
+   "debde8065c",
+   "debde8065c",
+   1,
+   []
+  ],
+  "python/tests/data/native_goldens.json": [
+   "fa0d96ee95a8a6e45077221c7bcaa8fbce052f9d",
+   "89f6f4ad1e",
+   "89f6f4ad1e",
+   1,
+   []
+  ],
+  "python/tests/test_advanced.py": [
+   "82cbad1c20d781a9f41750985144ab7dffc471db",
+   "debde8065c",
+   "debde8065c",
+   1,
+   [
+    16
+   ]
+  ],
+  "python/tests/test_api.py": [
+   "3e3ea4a50618ad0a47f2c652314852de0a6427c4",
+   "89f6f4ad1e",
+   "89f6f4ad1e",
+   1,
+   []
+  ],
+  "python/tests/test_coordination_electronics.py": [
+   "871c09e3172c826568b423ff497005fce47ee419",
+   "9df4d1af50",
+   "13a15f502f",
+   3,
+   []
+  ],
+  "scripts/analyze_dbstep_molecular_adversaries.py": [
+   "c62279f3496dd500a352c8f5a6d897376930a0e9",
+   "3f9b8eebcb",
+   "3f9b8eebcb",
+   1,
+   [
+    2,
+    12,
+    13,
+    243,
+    244
+   ]
+  ],
+  "scripts/analyze_dbstep_point_domains.py": [
+   "0c6e670f9de02369790d6ce137694db8a49facfc",
+   "e96b4d3270",
+   "e96b4d3270",
+   1,
+   [
+    22,
+    23,
+    28,
+    108,
+    114,
+    128,
+    129,
+    158,
+    165,
+    177,
+    180,
+    188,
+    211,
+    315,
+    316,
+    350,
+    351,
+    352
+   ]
+  ],
+  "scripts/analyze_dbstep_volume_convergence.py": [
+   "5c43e176098a65fcf81258fd5b2210d998675805",
+   "156f0cd0d9",
+   "156f0cd0d9",
+   1,
+   [
+    25,
+    26,
+    34,
+    408,
+    564,
+    598,
+    605,
+    636,
+    639,
+    651,
+    655,
+    656,
+    658,
+    668,
+    689,
+    690,
+    692,
+    697,
+    700,
+    768,
+    769,
+    914,
+    943,
+    967,
+    977,
+    988,
+    990,
+    993,
+    995,
+    996,
+    998,
+    1001,
+    1010,
+    1012
+   ]
+  ],
+  "scripts/archive_dbstep_performance_evidence.py": [
+   "9e59f749d7f21a2a0f2201744683213963a003da",
+   "b65e7e7e2b",
+   "b65e7e7e2b",
+   1,
+   []
+  ],
+  "scripts/benchmark_corrected_pair.md": [
+   "af6a513cdf72dae1dfb9fbc56666b842ae5f56ad",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "scripts/benchmark_corrected_pair.py": [
+   "f9f1eeede0b0b4634ee0fbb19cf3842de7c72619",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "scripts/benchmark_paton_extensions.py": [
+   "6fbedef9923c9bd46bf1431efddf89dae864524a",
+   "a62696944c",
+   "c304781ff7",
+   2,
+   []
+  ],
+  "scripts/benchmark_paton_python.py": [
+   "09c7a93d6e9758d5f0823693a7961f41c09dda81",
+   "a62696944c",
+   "a62696944c",
+   1,
+   []
+  ],
+  "scripts/capture_remediation_cli.py": [
+   "8d76618c4508105a10230fce5b811737769e204f",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/check_current_scientific_equivalence.py": [
+   "3f4da328fb64c4d5c92366fed77542434cf610de",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/check_scientific_cli_equivalence.py": [
+   "b8ddc26c382b9867b1adc976879ec15b7207b935",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/check_screening_exactness.py": [
+   "6c325f1bb7935b9dae3e5358d5ab1acca5438057",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "scripts/check_volume_exactness.py": [
+   "892256fd68093db9f49e7292bd208096bc43a902",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "scripts/compare_corrected_cli.py": [
+   "f14b54703c3d2d815ea12bd7d81d0556e83e61c1",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/compare_paton_replays.py": [
+   "d3b2b085ffb8c8b76655718667eee02de71954f4",
+   "0ff7464985",
+   "d936961829",
+   2,
+   []
+  ],
+  "scripts/dbstep_resolution_reference.py": [
+   "c865156a7962cd930a3d12bcd20e42a3e1336c3a",
+   "98d86d63ca",
+   "98d86d63ca",
+   1,
+   [
+    3
+   ]
+  ],
+  "scripts/demo.sh": [
+   "a2eb41b710249776f00d306135000e0cc064299e",
+   "37a3f0ae27",
+   "37a3f0ae27",
+   1,
+   [
+    139
+   ]
+  ],
+  "scripts/freeze_dbstep_reference.py": [
+   "fe1ea6abc97d116d765d8d3be4d843a6b999b379",
+   "c892407df9",
+   "d936961829",
+   2,
+   [
+    2,
+    40,
+    42,
+    52,
+    53,
+    57,
+    59,
+    64,
+    66,
+    75,
+    88,
+    89,
+    97
+   ]
+  ],
+  "scripts/freeze_dbstep_resolution.py": [
+   "c9c2a1d138975b5b3cd69e52992dd8daf4b43ff7",
+   "c40cd3fd52",
+   "c40cd3fd52",
+   1,
+   [
+    2,
+    73,
+    85,
+    118,
+    124,
+    125,
+    136,
+    143,
+    155,
+    158,
+    162,
+    169,
+    179,
+    182
+   ]
+  ],
+  "scripts/freeze_paton_baseline.py": [
+   "705b0be243a7fd0263d111dbda79693c98b5389b",
+   "2d6bf43e08",
+   "2d6bf43e08",
+   1,
+   [
+    154
+   ]
+  ],
+  "scripts/freeze_prospective_deck.py": [
+   "920c8478b43c08218f679eb65fa4249858d50c3f",
+   "bbe2a51f41",
+   "bbe2a51f41",
+   1,
+   []
+  ],
+  "scripts/investigate_dbstep_discrepancies.py": [
+   "c9306682e6a0474b7ed62fa3b38689db8f881b0a",
+   "c22184ecf8",
+   "d936961829",
+   2,
+   [
+    16,
+    17,
+    19,
+    29,
+    54,
+    55,
+    57,
+    152,
+    153,
+    160,
+    161,
+    162,
+    166,
+    193,
+    205,
+    216,
+    221
+   ]
+  ],
+  "scripts/package_stericx_release_candidate.py": [
+   "906d48e81f72fb59f02c6661672a5547666a4075",
+   "eedf103bfa",
+   "eedf103bfa",
+   1,
+   [
+    15,
+    16,
+    122
+   ]
+  ],
+  "scripts/performance_freeze.py": [
+   "d3dc2190d20057d26c43b1f4e6257cc282918a3f",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/prepare_corrected_profile.py": [
+   "252f15410922f2883997951617babfef6f7b7e41",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/prepare_data.py": [
+   "fb119e3565cdc4d089592b51463ffa9664456c23",
+   "bbe2a51f41",
+   "1ecfbd5be8",
+   2,
+   [
+    60
+   ]
+  ],
+  "scripts/prepare_dbstep_python_benchmark.py": [
+   "20f50d74f815e18ec44ff077e85d9d2504993be9",
+   "9517f75539",
+   "9517f75539",
+   1,
+   []
+  ],
+  "scripts/prepare_dbstep_resolution_performance.py": [
+   "522cac048051da6a10c208dd231c83473d21015c",
+   "9517f75539",
+   "9517f75539",
+   1,
+   []
+  ],
+  "scripts/prepare_quantum_data.py": [
+   "2c9682507c5f646acc2e9305f3cbdefe6c09b3d2",
+   "bbe2a51f41",
+   "bbe2a51f41",
+   1,
+   []
+  ],
+  "scripts/prepare_remediation_inputs.py": [
+   "5c13a287f3a7d5d26e6d22be60465e79967c570c",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/preregister_prediction.py": [
+   "792298422f707ea3a9bf4acb1035702553b249e3",
+   "98d8e19bec",
+   "ee1548823b",
+   2,
+   [
+    73,
+    513
+   ]
+  ],
+  "scripts/profile_child.c": [
+   "c54f800cb6171d6c231345d2ce758422461bd04a",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "scripts/profile_stericx.py": [
+   "8cc60654b35cc3bc9c550ac11bf0ae04c77e2b34",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "scripts/profile_valgrind.py": [
+   "512149d30e5f051512a0642b2a2e9973df142d1a",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   [
+    63,
+    231
+   ]
+  ],
+  "scripts/recheck_current_model_references.py": [
+   "21a53179530dacae049745ae28ac06b95e5cfbad",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/recheck_current_scientific_references.py": [
+   "8dd5a4ae56af05dfb474e8c5b883d6e0a7d8e5a7",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   [
+    11,
+    47,
+    76,
+    196,
+    205,
+    207,
+    210,
+    215,
+    220
+   ]
+  ],
+  "scripts/replay_dbstep_resolution_advanced.py": [
+   "93c5a1087b32402eb935d88a16742fa8b4385ace",
+   "d8615152d8",
+   "d8615152d8",
+   1,
+   [
+    58,
+    162,
+    165
+   ]
+  ],
+  "scripts/replay_dbstep_resolution_science.py": [
+   "5c87dc3eea766876351d99e472d49208a06d83e2",
+   "e0ed388f32",
+   "e0ed388f32",
+   1,
+   [
+    80,
+    82,
+    85,
+    86
+   ]
+  ],
+  "scripts/replay_paton_model_demo.py": [
+   "0b4b48e4a707cfac73bc516ac25c6403c911267c",
+   "daccaae30c",
+   "daccaae30c",
+   1,
+   []
+  ],
+  "scripts/replay_paton_model_supplement.py": [
+   "29f50d3014f5973e028d028e3b380be27e95e9c5",
+   "daccaae30c",
+   "daccaae30c",
+   1,
+   []
+  ],
+  "scripts/replay_scientific_remediation.py": [
+   "65212eb00c0f4dffcfeef81dfa3d7261497df5ba",
+   "1ecfbd5be8",
+   "d936961829",
+   3,
+   []
+  ],
+  "scripts/report_conformer_sensitivity.py": [
+   "997f28af10f3dcce85140856c2f39512e88b561c",
+   "28e99f9f5e",
+   "d936961829",
+   2,
+   []
+  ],
+  "scripts/report_dbstep_point_domains.py": [
+   "ec4e6ff5beaa93bee64e4a4771c988507545f23f",
+   "e96b4d3270",
+   "3f9b8eebcb",
+   2,
+   [
+    11,
+    42
+   ]
+  ],
+  "scripts/report_dbstep_resolution_performance.py": [
+   "6deda1123035a726008dd71a2064a33ef29bcd5d",
+   "9517f75539",
+   "9517f75539",
+   1,
+   [
+    218
+   ]
+  ],
+  "scripts/report_paton_performance.py": [
+   "3bca9a3b2976c8a09a99586b41acb5c1b5e12227",
+   "c304781ff7",
+   "c304781ff7",
+   1,
+   [
+    193
+   ]
+  ],
+  "scripts/review_dbstep_resolution_admission.py": [
+   "803619d5cc75e0aa4e2b68ba38123817d0b9cbb1",
+   "e0ed388f32",
+   "e0ed388f32",
+   1,
+   [
+    28,
+    34,
+    35,
+    36,
+    254,
+    302,
+    419,
+    432,
+    569,
+    570,
+    872,
+    915,
+    919,
+    920,
+    936,
+    943
+   ]
+  ],
+  "scripts/review_dbstep_resolution_advanced.py": [
+   "80f68e75a7d9a427f1787eeee9754b975692aad9",
+   "d8615152d8",
+   "d8615152d8",
+   1,
+   [
+    46,
+    47,
+    48,
+    49
+   ]
+  ],
+  "scripts/review_dbstep_resolution_ci.py": [
+   "34f1ee65d87e3c08802db914863076b80faf1c69",
+   "d8615152d8",
+   "d8615152d8",
+   1,
+   []
+  ],
+  "scripts/review_dbstep_resolution_release.py": [
+   "d7944e5440c10adfcc19dadf15bc7f0a57208991",
+   "eedf103bfa",
+   "eedf103bfa",
+   1,
+   [
+    14,
+    413
+   ]
+  ],
+  "scripts/review_dbstep_resolution_science.py": [
+   "6a59747b48c0cdaf5858efc3ef194aa5773a83b6",
+   "e0ed388f32",
+   "e0ed388f32",
+   1,
+   [
+    4,
+    243,
+    244,
+    282,
+    291
+   ]
+  ],
+  "scripts/review_paton_science.py": [
+   "ce6e4f50f166d55c0bb1be79c59c17667d3b218b",
+   "732f7b66e2",
+   "732f7b66e2",
+   1,
+   [
+    4,
+    218,
+    219,
+    234,
+    235,
+    256,
+    257,
+    290,
+    297,
+    310
+   ]
+  ],
+  "scripts/run_dbstep_resolution_performance.py": [
+   "6b411cbbeed0e6764eba7e37bbbfcf86e7c0ace1",
+   "9517f75539",
+   "9517f75539",
+   1,
+   [
+    116
+   ]
+  ],
+  "scripts/scientifically_exact_optimization.py": [
+   "77d23016278c421c6dedb9118cf668402c2308f3",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "scripts/stericx_quantum.py": [
+   "587562d3a3cf11cccd9d1b7f42cacaf48daaacff",
+   "bbe2a51f41",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "scripts/study_conformer_ensembles.py": [
+   "869974484363c26b96b3ddb35daf44af18e2c5fa",
+   "a1f3cf402e",
+   "d936961829",
+   2,
+   [
+    2,
+    20,
+    22,
+    255,
+    262
+   ]
+  ],
+  "scripts/summarize_profile.py": [
+   "2919ff7e918e0bc13565f046c7a3714b2372ec82",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "scripts/test_verify_campaign_archive.py": [
+   "0d6ed711871194a223804ffcded7d6de67671f57",
+   "ffc698f479",
+   "e3a43de673",
+   4,
+   []
+  ],
+  "scripts/validate_conformer_populations.py": [
+   "7316e55659a30bf773c0c4f82637c991d14cf81a",
+   "7536efe7f0",
+   "d936961829",
+   2,
+   []
+  ],
+  "scripts/validate_dbstep_rc_local.py": [
+   "1700073567d5f7e0204eea6ae331aee276031a83",
+   "f5078d1b33",
+   "f5078d1b33",
+   1,
+   [
+    75,
+    76,
+    120
+   ]
+  ],
+  "scripts/validate_dbstep_sterimol.py": [
+   "776dfeb83474dc648affcf77751e77b81b67e4de",
+   "278db84f34",
+   "d936961829",
+   2,
+   [
+    2,
+    17,
+    18,
+    100,
+    106,
+    129,
+    143,
+    177,
+    194,
+    195,
+    200,
+    201,
+    219,
+    296
+   ]
+  ],
+  "scripts/validate_dbstep_volume.py": [
+   "3bc9f1e8807250247f75ba69fc837b1e4aed1553",
+   "1c37350441",
+   "d936961829",
+   2,
+   [
+    2,
+    19,
+    45,
+    204,
+    220,
+    221,
+    222,
+    224,
+    225,
+    252,
+    286,
+    294,
+    298,
+    300,
+    367,
+    390,
+    420
+   ]
+  ],
+  "scripts/validate_density_volume.py": [
+   "2ee843b05cdcd4b0e1e34a85b827d97d333da5a7",
+   "25088cfbee",
+   "d936961829",
+   2,
+   [
+    2,
+    17,
+    36,
+    37,
+    108,
+    161,
+    179,
+    189
+   ]
+  ],
+  "scripts/validate_nonp_donor.py": [
+   "10c7c806a5c817d9832140f90a8512d28c2826cc",
+   "5c702ddea0",
+   "eab4d74ab6",
+   2,
+   [
+    2,
+    9,
+    17,
+    39,
+    45,
+    51,
+    59,
+    155,
+    158,
+    162,
+    178,
+    229,
+    231,
+    239,
+    278,
+    294,
+    298,
+    317,
+    328,
+    340,
+    344,
+    345,
+    351,
+    352,
+    364,
+    374
+   ]
+  ],
+  "scripts/validate_python_install.py": [
+   "f33996532b892fc484720d99f5df2839f15f469d",
+   "72ab8f99bc",
+   "72ab8f99bc",
+   1,
+   []
+  ],
+  "scripts/validate_stericx.py": [
+   "cec32d5a1d6b0c45205a3beba2a0a58e03d7c476",
+   "bbe2a51f41",
+   "bbe2a51f41",
+   1,
+   [
+    2,
+    6,
+    12,
+    35,
+    40,
+    103,
+    236,
+    241,
+    254,
+    265,
+    425,
+    427,
+    448,
+    455,
+    464,
+    465,
+    466,
+    495,
+    509,
+    514,
+    519
+   ]
+  ],
+  "scripts/validate_volume_profiles.py": [
+   "5a7963f88b5a2044ba07fb7399a269b5eb8fdace",
+   "eaf0d2f6d8",
+   "d936961829",
+   2,
+   [
+    12,
+    14,
+    43,
+    67,
+    175,
+    199,
+    233
+   ]
+  ],
+  "scripts/verify_campaign_archive.py": [
+   "dcaf28afec3d911519d6128a3f0d183fa738465a",
+   "8c139e72e5",
+   "e3a43de673",
+   4,
+   []
+  ],
+  "src/cli.rs": [
+   "32797b3b4d6558a54613e9bacdf99822e6ecf7bc",
+   "b1652f0a13",
+   "13a15f502f",
+   16,
+   [
+    59,
+    150,
+    207,
+    266,
+    362,
+    525,
+    639
+   ]
+  ],
+  "src/commands/buried_volume.rs": [
+   "6b1cf1ab21606da7598785429c822c9f241f38fe",
+   "b1652f0a13",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/commands/compare.rs": [
+   "9be879a61d021c8979fd3c339877061456f5b1e1",
+   "a7158534a7",
+   "37a3f0ae27",
+   2,
+   []
+  ],
+  "src/commands/coordinate_files.rs": [
+   "59498d4d7709081c34136b27bf399787b1ff083e",
+   "2ea12e98e4",
+   "a4d8203e10",
+   3,
+   []
+  ],
+  "src/commands/db.rs": [
+   "dcb48fdda4ce37f6e92567cefccb1c502b8f6043",
+   "a7158534a7",
+   "2ea12e98e4",
+   5,
+   []
+  ],
+  "src/commands/evaluate.rs": [
+   "59409bec9719f849e21d20849d7d162558a737b6",
+   "b1652f0a13",
+   "b1652f0a13",
+   1,
+   []
+  ],
+  "src/commands/fit.rs": [
+   "19cd93827ac2231b697d82a1bc1d303dfa6ef73c",
+   "b1652f0a13",
+   "1ecfbd5be8",
+   5,
+   []
+  ],
+  "src/commands/mod.rs": [
+   "ffea80dffc76f4fbdb24008a689e75129611bcbe",
+   "b1652f0a13",
+   "2ea12e98e4",
+   7,
+   []
+  ],
+  "src/commands/model.rs": [
+   "4ef27d9da0e1eb59b13f7037cba935d3ceaf5fef",
+   "060fa796e0",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/commands/parse.rs": [
+   "2a548546729836d1c41f4828be922510071746de",
+   "b1652f0a13",
+   "6393aafe0d",
+   2,
+   []
+  ],
+  "src/commands/predict.rs": [
+   "451b92d944adda12e0f282df0eda88e764de8e04",
+   "b1652f0a13",
+   "6393aafe0d",
+   2,
+   []
+  ],
+  "src/commands/screen.rs": [
+   "629860ff480c2317409927f57ebb47dde56bbea8",
+   "5a8de3c689",
+   "cdc2ddbaec",
+   15,
+   []
+  ],
+  "src/commands/search.rs": [
+   "b1985b08a01259b10ace61f60fc35aa96e1c782c",
+   "3695d14139",
+   "2ea12e98e4",
+   5,
+   []
+  ],
+  "src/commands/simulate.rs": [
+   "f05416e0ceea9adf312931246bc5ce30bff4365e",
+   "b1652f0a13",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/coordination.rs": [
+   "4f9b7b47f9dabae9fc021d78bd4d326b085cd3df",
+   "e1edf35185",
+   "e3a43de673",
+   2,
+   []
+  ],
+  "src/density/analysis.rs": [
+   "ba17a593551b6fceb54b97c28f218ecea8d2c8b2",
+   "25088cfbee",
+   "25088cfbee",
+   1,
+   []
+  ],
+  "src/density/mod.rs": [
+   "f60e4c5aa852b3208eddaaee648607f8b8d7086a",
+   "32aa9ad438",
+   "ab1465bed1",
+   3,
+   [
+    12
+   ]
+  ],
+  "src/descriptors.rs": [
+   "9116a4187a40999612ec0da2ca06cdca87809596",
+   "b1652f0a13",
+   "13a15f502f",
+   7,
+   []
+  ],
+  "src/digest.rs": [
+   "fb27f5796ed0b9dbb80019bd1bb55a20f4d3660f",
+   "d3b3130e2c",
+   "13a15f502f",
+   2,
+   []
+  ],
+  "src/electronic/descriptors.rs": [
+   "6bda5031b818b8fd22f5e45f25cc9deeab6a667d",
+   "d780bf2dd1",
+   "bcc9ab6c09",
+   2,
+   []
+  ],
+  "src/electronic/mod.rs": [
+   "f5e240dbe9f20bbb81ef86bb6551e89ce848fe68",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   [
+    13
+   ]
+  ],
+  "src/electronic/parsers/mod.rs": [
+   "f9d712f64c6be65aaf7c4430a9fb735cd5b851cc",
+   "d780bf2dd1",
+   "49dedd726e",
+   2,
+   []
+  ],
+  "src/electronic/provenance.rs": [
+   "33e55914f22468d86056a459615372f1591980e0",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "src/electronic/validation.rs": [
+   "b5f5551bc51b93948b827b803ec9a95ae09726a1",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "src/ensemble/input.rs": [
+   "50187a867adaa4bf818b7ccb98adc87e6a2c75b5",
+   "5d37ff9548",
+   "5d37ff9548",
+   1,
+   []
+  ],
+  "src/ensemble/mod.rs": [
+   "63ef375502e883821bbc5b19fd8dbeb25a803c17",
+   "5d37ff9548",
+   "28e99f9f5e",
+   3,
+   []
+  ],
+  "src/ensemble/population.rs": [
+   "5bb0b7d106cc82059eeacaf51dc8fda7f543ea7f",
+   "5952ad13c9",
+   "7536efe7f0",
+   2,
+   [
+    75,
+    76
+   ]
+  ],
+  "src/ensemble/sensitivity.rs": [
+   "5f0f85eae947c4203d7ee912606f26586edf6499",
+   "28e99f9f5e",
+   "28e99f9f5e",
+   1,
+   []
+  ],
+  "src/ensemble/statistics.rs": [
+   "82cc7d2891f830239dcbd1c86f58588c79113c3a",
+   "5952ad13c9",
+   "28e99f9f5e",
+   2,
+   []
+  ],
+  "src/featurization.rs": [
+   "279149215481f4ef49266d151572f63b968a9385",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "src/featurization/ensemble.rs": [
+   "352ccf21519ca3f596b432667c3d89ba303a0720",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "src/geometry/buried_volume.rs": [
+   "b45576fd5d43cc8ec7be98e1d6a183287a99b09a",
+   "b88ddd268d",
+   "e1edf35185",
+   17,
+   [
+    19,
+    1005
+   ]
+  ],
+  "src/geometry/buried_volume/aggregation_remediation_tests.rs": [
+   "9bb169b4f1041d559553d4423f0cee82d3b4bda1",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "src/geometry/continuous_sterimol.rs": [
+   "3a5ee300f7dd05f75a08a645fd145a0f11a42e8b",
+   "c4dce2d010",
+   "c4dce2d010",
+   1,
+   []
+  ],
+  "src/geometry/continuous_volume.rs": [
+   "3226cf6d98ee2a87c086717d48d4012d1203f0f0",
+   "f9c952e269",
+   "368454252d",
+   5,
+   []
+  ],
+  "src/geometry/continuous_volume/certified.rs": [
+   "40c8ba2a4032f0d06bdd621580c8c9531807fb12",
+   "15534fb82b",
+   "368454252d",
+   5,
+   []
+  ],
+  "src/geometry/continuous_volume/geometric.rs": [
+   "3bdc160bed568fd4c7eab515b8552502be0903eb",
+   "25abfeef1f",
+   "da188573d5",
+   2,
+   []
+  ],
+  "src/geometry/continuous_volume/regional.rs": [
+   "bd6df1d46295ab5f5d41e7ad52d2f6a4106acc13",
+   "e65ffeef4b",
+   "8cbab95b98",
+   3,
+   []
+  ],
+  "src/geometry/donor.rs": [
+   "f7722c87e87efa1a08fc50b56f342d773bb40381",
+   "5d37ff9548",
+   "5d37ff9548",
+   1,
+   []
+  ],
+  "src/geometry/mod.rs": [
+   "5080b852d6037113be667f1f73956f60a5bea00a",
+   "b88ddd268d",
+   "368454252d",
+   13,
+   []
+  ],
+  "src/geometry/pyramidalization.rs": [
+   "b3a150de46ecf7387d34489027179cafe43c4cb8",
+   "5c37ac5749",
+   "5d37ff9548",
+   5,
+   [
+    9,
+    18,
+    99,
+    135,
+    184,
+    185
+   ]
+  ],
+  "src/geometry/sterimol.rs": [
+   "032725b3e150305b09ffb8e460e616b01a2aba2c",
+   "b88ddd268d",
+   "5d37ff9548",
+   6,
+   [
+    77
+   ]
+  ],
+  "src/geometry/xyz.rs": [
+   "6932e1e0eb3ee0f77901d9adc357d8618f58db1b",
+   "b88ddd268d",
+   "6dd72f6f27",
+   7,
+   [
+    8,
+    374
+   ]
+  ],
+  "src/kinetics/eyring.rs": [
+   "2c8be07d526db6e0517c7a0152a19ff2d88123cc",
+   "c0a0e273b0",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/kinetics/mod.rs": [
+   "8d51b66b0342e63adf542fba129753796b566b6e",
+   "c0a0e273b0",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/lib.rs": [
+   "631ab1ca9110c3fd99f10d22d4d3b402cb51ae1a",
+   "6bdfebf55f",
+   "13a15f502f",
+   14,
+   []
+  ],
+  "src/main.rs": [
+   "037b1ff0124545e386a1c1b0a6cf26b93aa53240",
+   "6bdfebf55f",
+   "13a15f502f",
+   25,
+   []
+  ],
+  "src/model/dataset.rs": [
+   "bc5fcfec1551e05ee8b158141e58e66d2118ed00",
+   "f1f5d73a53",
+   "f1f5d73a53",
+   1,
+   []
+  ],
+  "src/model/domain.rs": [
+   "4f9e432356e82b128dcfcd1dac63813a386aa4b2",
+   "d27bf8eb6f",
+   "cdc2ddbaec",
+   8,
+   []
+  ],
+  "src/model/domain_interval_cache_tests.rs": [
+   "a514b8faa34659214de64e17380b5034dea8ca8c",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "src/model/evaluation.rs": [
+   "6f2e3bcf83eb2a9582e1cc1e45491767f171c88b",
+   "f1f5d73a53",
+   "a286124b75",
+   3,
+   []
+  ],
+  "src/model/features.rs": [
+   "3372be068e7035e7b277d16754baa4f3fb2b5d22",
+   "efc8e73bc2",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "src/model/fit.rs": [
+   "0d13789f2a62314739d8d0f1f986263c11d25694",
+   "efc8e73bc2",
+   "cdc2ddbaec",
+   9,
+   []
+  ],
+  "src/model/mod.rs": [
+   "56e31d1c3caa1d2fa9138d2862b496f0b622044a",
+   "efc8e73bc2",
+   "9df4d1af50",
+   13,
+   []
+  ],
+  "src/model/portable.rs": [
+   "803810da4993896eceaa3309f96515dbadaf3cb3",
+   "b7b2960b7b",
+   "cdc2ddbaec",
+   8,
+   []
+  ],
+  "src/model/regress.rs": [
+   "75a4d601bf2e2bebaa86d867eca3bcbfac68b4c1",
+   "efc8e73bc2",
+   "cdc2ddbaec",
+   4,
+   []
+  ],
+  "src/model/training.rs": [
+   "c4a1e9df3e79ed94d117d3ed6eaa2b4f69e3775b",
+   "f1f5d73a53",
+   "1ecfbd5be8",
+   3,
+   []
+  ],
+  "src/output.rs": [
+   "2bde2e4e4e25a9fe3b5fd1cf682f3158a0e9a361",
+   "b1652f0a13",
+   "4c61a35bce",
+   4,
+   []
+  ],
+  "src/profiles.rs": [
+   "cb322ad19cc1fdac0939d12b8f87c558bc4d12a0",
+   "eaf0d2f6d8",
+   "eaf0d2f6d8",
+   1,
+   [
+    1
+   ]
+  ],
+  "src/profiling.rs": [
+   "2b2fb1e8eba3cd212d0d813ad37581dffe11d6b3",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "src/reaction.rs": [
+   "c83430cb5530373dca87d9c81377108120f71521",
+   "b1652f0a13",
+   "cdc2ddbaec",
+   4,
+   []
+  ],
+  "src/reliability.rs": [
+   "9eb6a96aaa0a919fab2b5a75c77f11dfd9da27c1",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "src/storage/mod.rs": [
+   "3a1529e5ec582587bfab52caa1fbd0e3b625f29c",
+   "0fec011a78",
+   "0fec011a78",
+   1,
+   []
+  ],
+  "src/storage/pack.rs": [
+   "1a604290b5694d7cbaa73a1c26af511d27adbade",
+   "0fec011a78",
+   "6393aafe0d",
+   2,
+   []
+  ],
+  "src/storage/schema.rs": [
+   "cd6e70504710417f884a8314f7b40686b4a024f3",
+   "0fec011a78",
+   "0fec011a78",
+   1,
+   []
+  ],
+  "src/test_support.rs": [
+   "e0927b397d4ffb8d11e5095f76ce484fa6a0bc27",
+   "b1652f0a13",
+   "b1652f0a13",
+   1,
+   []
+  ],
+  "tests/certified_geometric.rs": [
+   "93d396ea161b9a05256ca4b8c5de26b97d8e6817",
+   "25abfeef1f",
+   "da188573d5",
+   2,
+   []
+  ],
+  "tests/certified_radius_profiles.rs": [
+   "a2f2ed435c2fc9e0f1c42831d442bc69a9fdf7e2",
+   "368454252d",
+   "368454252d",
+   1,
+   []
+  ],
+  "tests/certified_regions.rs": [
+   "295ba63690e6f78ac8f1378d53010c22de1c31b1",
+   "e65ffeef4b",
+   "8cbab95b98",
+   2,
+   []
+  ],
+  "tests/certified_volume.rs": [
+   "ca66c0cdb15c90b90be3017e1994443d07090421",
+   "15534fb82b",
+   "69faf82026",
+   2,
+   []
+  ],
+  "tests/cli_model.rs": [
+   "17960eb9ad2eef3c82e5564cd94e0c82ebc109c1",
+   "060fa796e0",
+   "1ecfbd5be8",
+   2,
+   []
+  ],
+  "tests/cli_screen.rs": [
+   "9a505fca761c8e0d4656fdf8255cf998894573b7",
+   "2876a49caa",
+   "0143f153f9",
+   13,
+   []
+  ],
+  "tests/conformer_descriptors.rs": [
+   "b3ffcf0e9f35e50a077a526f4e106f5ad5413693",
+   "5d37ff9548",
+   "5d37ff9548",
+   1,
+   []
+  ],
+  "tests/conformer_populations.rs": [
+   "ffc91fcc3490eba1b903128eb740a27e34f7b8e7",
+   "7536efe7f0",
+   "7536efe7f0",
+   1,
+   [
+    21
+   ]
+  ],
+  "tests/coordination.rs": [
+   "d5cecac978149bc2e324050ea3e77b264d008966",
+   "e1edf35185",
+   "e1edf35185",
+   1,
+   []
+  ],
+  "tests/data/electronic/oh_pyscf.json": [
+   "8e623347489d404e9d8e371b4d70ff4e6bf22198",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/electronic/phosphine_request.json": [
+   "f6b44adcae04134ff632e516e5d9c3e139c5de22",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "tests/data/electronic/water_pyscf.json": [
+   "b2bffeabdecb624740881049b0f039085850ef27",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/electronic/water_xtb.json": [
+   "4720c9c474b3f72f6b8355aaa63a9abe43153f5f",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/electronic/water_xtb.stderr": [
+   "7955686b9ad1af91e2f99d7de108e3def555fd5b",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/electronic/water_xtb.stdout": [
+   "d0f12e3b4f63242c8bead2f9906ad919999dfcaa",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/electronic/water_xtb.wbo": [
+   "cb48f2681615267064b1528b52a2027a16bd1ce1",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   []
+  ],
+  "tests/data/golden_training_report.json": [
+   "ec3e7585057932a51e7044f810887c4e1d842757",
+   "f1f5d73a53",
+   "f1f5d73a53",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/.gitignore": [
+   "4b1814572a14f05f8470ca4100aece5b52b71dcf",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/README.md": [
+   "388d86b5dfba2266f5d533644b2e99e6a8946bdc",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/evaluate_finite_mismatch_predictions.csv": [
+   "ccadbb72f17b1a23dfe3252c264ee6f8a77bc76c",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/evaluate_infinity_predictions.csv": [
+   "d97367390ee49373e41f2d054955ffe60159a9da",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/evaluate_nan_predictions.csv": [
+   "33555961b0e2ca238b7218b32e70d2037c7dd8ce",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/report.json": [
+   "331c23b3f2056b94376df83929c9757a8077f59d",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/synthetic_linear.sigpack": [
+   "7f9c33898e77a43a0e3720bb1adc42c3c5d839d0",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/model_evaluation/synthetic_linear_labels.csv": [
+   "b3b72f2792446699629ead8f3373b9a09c2a0d58",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/portable_model.json": [
+   "995daf2c9d4fc92eba973d0201ec1fbba1b2037e",
+   "060fa796e0",
+   "8b278e870f",
+   3,
+   []
+  ],
+  "tests/data/topology/54235.sdf": [
+   "8b697e13c581b99a65061025def810c4061efda3",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/54241.sdf": [
+   "f325a17f56c082f7001044cde5f129462f8d2464",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/54318.sdf": [
+   "9648b8f2a9dbfe94282fcb6d027f2658cf44a4c8",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63291.sdf": [
+   "252ecd66f3af3894a5612ba802e1988df548d676",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63292.sdf": [
+   "4722d39ab1c8788395e69ca0abae0f2ea7283a2d",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63293.sdf": [
+   "d1d3adaab57ae219cf788240c1466264c5d0b0e5",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63294.sdf": [
+   "8e28056e0dcf502c46da834b1b4ab809d47e20a6",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63295.sdf": [
+   "95f91b2e95b53fbe9f76a3aa976caebc9ac8d242",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/63296.sdf": [
+   "76f18c718019295bf21d4ec42ded1ebdd7bb25b3",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/data/topology/README.md": [
+   "16054d2faeca4e2c7374b2d616624bba4c49b381",
+   "3ea936d553",
+   "3ea936d553",
+   1,
+   []
+  ],
+  "tests/density_input.rs": [
+   "4269fa8e323a843bf80c3131f1254e5ef507a910",
+   "32aa9ad438",
+   "32aa9ad438",
+   1,
+   []
+  ],
+  "tests/density_volume.rs": [
+   "d9efa11dcfff7b76d8e2c0650c7a23fac83bb1b3",
+   "25088cfbee",
+   "25088cfbee",
+   1,
+   []
+  ],
+  "tests/descriptor_batch_parallel.rs": [
+   "20e658eefaf182a98eac1ef36dc3728ca6de78ee",
+   "1ecfbd5be8",
+   "0143f153f9",
+   2,
+   []
+  ],
+  "tests/electronic.rs": [
+   "f87f9ff13cb242142e09d8988f381b3213ecfa12",
+   "d780bf2dd1",
+   "d780bf2dd1",
+   1,
+   [
+    61
+   ]
+  ],
+  "tests/ensemble_statistics.rs": [
+   "b32b9997b0f9983cdae77c08d0bb61f7a53ec73c",
+   "5952ad13c9",
+   "28e99f9f5e",
+   2,
+   []
+  ],
+  "tests/featurization.rs": [
+   "d9665520e92dbd871c9f6854bee1cadaa2f174d8",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "tests/fixtures/c2_interval_bits.jsonl": [
+   "2c030c1238fa416d96042eee47589f0b21f41e88",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "tests/fixtures/c2_interval_cases.rs": [
+   "c601dd6719cc17accfd2c5d1f5e0cbb92b95ff1b",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "tests/fixtures/commercial_sphere_oracle.json": [
+   "b77712342f185328d052cb215dc2ff26dca89953",
+   "b32321af70",
+   "b32321af70",
+   1,
+   []
+  ],
+  "tests/fixtures/geometric_sum_oracle.json": [
+   "1e4979e65a2aa1c1c741837776c7e6a25ce2c7f1",
+   "25abfeef1f",
+   "25abfeef1f",
+   1,
+   []
+  ],
+  "tests/geometry_remediation.rs": [
+   "405a4b42a0c350ec9c48e8545ba0abde11313550",
+   "1ecfbd5be8",
+   "3ea936d553",
+   2,
+   []
+  ],
+  "tests/input_resource_limits.rs": [
+   "f5d768589dc83529dbbcbf620d57c368a573e063",
+   "6dd72f6f27",
+   "13a15f502f",
+   2,
+   []
+  ],
+  "tests/kinetics_remediation.rs": [
+   "eb34e722cdf1f8c460853831e29953583ebfcb90",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/model_scientific_remediation.rs": [
+   "8cd3d58291f2cd3a83570c135e3241b1ed83bff1",
+   "1ecfbd5be8",
+   "3ea936d553",
+   2,
+   []
+  ],
+  "tests/model_training_api.rs": [
+   "63d843a906995151879339cd86c4e592469f33a1",
+   "f1f5d73a53",
+   "1ecfbd5be8",
+   3,
+   []
+  ],
+  "tests/numerical_assurance.rs": [
+   "5359b5ce690ded6ec18c543c17df913985386e85",
+   "b32321af70",
+   "b32321af70",
+   1,
+   []
+  ],
+  "tests/portable_model_format.rs": [
+   "b30ee1d0b09d57041da05fc6e3e2ad012ca5828c",
+   "b7b2960b7b",
+   "1ecfbd5be8",
+   4,
+   [
+    80
+   ]
+  ],
+  "tests/profiling_cli.rs": [
+   "6fea970a26bcad30c7e526d2f88016f8ab435bc6",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/reliability.rs": [
+   "71f435d808b651d41658e631a3e1584dbd186c30",
+   "9df4d1af50",
+   "9df4d1af50",
+   1,
+   []
+  ],
+  "tests/response_convention.rs": [
+   "e827b53ea1259ca3be37bafb654434cfd2243156",
+   "37a3f0ae27",
+   "37a3f0ae27",
+   1,
+   []
+  ],
+  "tests/screening_regression.rs": [
+   "bc54f658765717c370175270416a0de859bfcc42",
+   "f04ed98f67",
+   "1ecfbd5be8",
+   2,
+   [
+    5,
+    16,
+    777
+   ]
+  ],
+  "tests/sigpack_roundtrip.rs": [
+   "71762a86c6e32224c64db358cf1ca777913cfc1b",
+   "6bdfebf55f",
+   "6bdfebf55f",
+   1,
+   []
+  ],
+  "tests/sterimol_sampling.rs": [
+   "ffc3aab6fef0444bda8b132f286bf4470a0486c3",
+   "4386f41790",
+   "4386f41790",
+   1,
+   []
+  ],
+  "tests/test_conformer_study.py": [
+   "b8a77084bad245d256df34e5eb96b900e445aad2",
+   "a1f3cf402e",
+   "d936961829",
+   2,
+   [
+    10,
+    16
+   ]
+  ],
+  "tests/test_corrected_cli_compare.py": [
+   "6768b576ea2308a82b83cf683c8f212b830b696b",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_corrected_pair.py": [
+   "47bc0dec95cab7b0b21c275d65c8328599f6a249",
+   "0143f153f9",
+   "0143f153f9",
+   1,
+   []
+  ],
+  "tests/test_corrected_profile_preparation.py": [
+   "bc3838c2963352cfdecd02794616969a393a8002",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_crosscoupling_convention.py": [
+   "c6064b4c01afca34480dcd23c601b0286c751edf",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_current_scientific_oracle.py": [
+   "6ad8aeabd82607c861c447d869d589eb3a2ea929",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_dbstep_point_domains.py": [
+   "f8f7b6b5c2ece13140904224d1bd11258df6f9d1",
+   "3f9b8eebcb",
+   "3f9b8eebcb",
+   1,
+   [
+    3,
+    4,
+    22,
+    25,
+    28,
+    32,
+    33,
+    66,
+    84,
+    113
+   ]
+  ],
+  "tests/test_dbstep_resolution_reference.py": [
+   "d02fd5bfcf2d32944f5bc86f6d0758670a0e6991",
+   "98d86d63ca",
+   "98d86d63ca",
+   1,
+   [
+    13
+   ]
+  ],
+  "tests/test_dbstep_volume_convergence.py": [
+   "6ca9270fcd125e16ef9c6add0f3d84ba66c31bd0",
+   "156f0cd0d9",
+   "bcecb6e3b2",
+   2,
+   [
+    15,
+    19,
+    28,
+    33
+   ]
+  ],
+  "tests/test_descriptor_batch_oracle.py": [
+   "9626a2e7d99561377b425407567e3349a06b16f3",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_exact_optimization_oracle.py": [
+   "162ebbf8c9f27d56f372aada6a857a693bd203e4",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_observer_dependency_binding.py": [
+   "fddddf4d7267bae89cb14f083930ed37cc53676d",
+   "c145279616",
+   "d936961829",
+   2,
+   []
+  ],
+  "tests/test_profile_harness.py": [
+   "6da47d11e357a8878983576b118665e6a9b7ed24",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/test_profile_summary.py": [
+   "ab06b98249a3a55e95996ac6e9fe766eaa8954eb",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/test_profile_valgrind.py": [
+   "368bfb0eb357abcba3a033713ccb08fc73737c55",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/test_profile_volume.py": [
+   "5e8c9857db855a47200840013ea4f64c42803d5a",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/test_quantum_backend.py": [
+   "183659acadd728121375b961c2b85e67d1cd867b",
+   "6a8feb1bf2",
+   "1ecfbd5be8",
+   4,
+   []
+  ],
+  "tests/test_remediation_model_recheck.py": [
+   "9f4bf6a8605f46f1d33ace19cb4d16f707751a75",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_scientific_cli_oracle.py": [
+   "51f2683a29c7327f114e707034fea379ae7af2d2",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/test_screening_exactness.py": [
+   "548ed08c9a95d519a161bc35a16eae62cc906722",
+   "6393aafe0d",
+   "6393aafe0d",
+   1,
+   []
+  ],
+  "tests/test_thermodynamics_remediation.py": [
+   "3c75e01cfbeb61efb7e40b39667e9bd00118e485",
+   "1ecfbd5be8",
+   "1ecfbd5be8",
+   1,
+   []
+  ],
+  "tests/volume_profiles.rs": [
+   "dbe0d98a6b542c72bf60f434c58d9d82fbd3eae1",
+   "eaf0d2f6d8",
+   "eaf0d2f6d8",
+   1,
+   []
+  ]
+ },
+ "incoming": "a4d8203e108216f4ae790a40dc6fa70199476810",
+ "paths_ever_touched": 22831,
+ "refs": {
+  "backup/pre-handoff-scrub": "788c4b96e20a0c5e83a28ab86a2362de8ba8619c",
+  "backup/pre-merge-model-format": "b7b2960b7b91d428ff6164a5347a8acb8363b4d7",
+  "origin": "a4d8203e108216f4ae790a40dc6fa70199476810",
+  "origin/dbstep-resolution-rc-artifact-20261102": "6c2eddfadc3329b6ddf2e40dc2eb981ef865e4f2",
+  "origin/dbstep-resolution-rc-macos-20261102": "a371345a2f489744b3112f8cfc46197e086c67ab",
+  "origin/dbstep-resolution-rc-validation-20261102": "03557ed5279abf8487012ddb39fab019f0538416",
+  "origin/dbstep-resolution-validation-20261102": "5c521fe6bf864d7abeebdaacf9a1bcc02b5c5814",
+  "origin/main": "a4d8203e108216f4ae790a40dc6fa70199476810",
+  "origin/paton-descriptor-validation-20261102": "aa78ecb09d337488255937f6eb85e9027f0984db",
+  "refs/backup/benchmark-title-before-edit-6933b5bc": "6933b5bc604ad040582c7a508ac922a50254460f",
+  "v0.1.0": "9a7ae3888896a7416f6ea4b17d3afe815fed89c6",
+  "v0.2.0": "e5da01d2a386648b943e1472fb7934a5fa035b32",
+  "v0.3.0": "f04ed98f670446628ff5a6d1cd57d005a3a20742"
+ },
+ "tracked_groups": {
+  ".github": 4,
+  ".gitignore": 1,
+  ".zenodo.json": 1,
+  "CHANGELOG.md": 1,
+  "CITATION.cff": 1,
+  "Cargo.lock": 1,
+  "Cargo.toml": 1,
+  "LEGACY_WORKFLOWS.md": 1,
+  "LICENSE-APACHE": 1,
+  "LICENSE-MIT": 1,
+  "README.md": 1,
+  "RELEASING.md": 1,
+  "REPRODUCE.md": 1,
+  "THIRD_PARTY_NOTICES.txt": 1,
+  "benchmark_linux.sh": 1,
+  "bootstrap.sh": 1,
+  "data": 522,
+  "docs": 21988,
+  "examples": 11,
+  "install_quantum_tools.sh": 1,
+  "pyproject.toml": 1,
+  "python": 31,
+  "scripts": 67,
+  "src": 66,
+  "studies": 15,
+  "tests": 81,
+  "uv.lock": 1
+ }
+}

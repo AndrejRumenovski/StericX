@@ -1,0 +1,84 @@
+{
+  "hypothetical": true,
+  "inputs": {
+    "n": 100000,
+    "current": 0.1,
+    "candidate": 0.01,
+    "cores": 8,
+    "repeats": 100,
+    "rate": 0.1,
+    "hours": 16,
+    "labor": 100.0,
+    "upkeep": 100.0,
+    "support": 200.0
+  },
+  "stage_ratio": 10.0,
+  "integration_cost": 1600.0,
+  "scenarios": [
+    {
+      "fraction": 0.01,
+      "whole_workflow_ratio": 1.0090817356205852,
+      "baseline_hours": 277.77777777777777,
+      "candidate_hours": 275.27777777777777,
+      "annual_allocated_core_hours_saved": 2000.0,
+      "annual_gross": 200.0,
+      "annual_net_before_integration": -100.0,
+      "first_year_net": -1700.0,
+      "payback_months": null,
+      "first_year_total_vendor_ceiling": -1500.0,
+      "recurring_total_vendor_ceiling": 100.0
+    },
+    {
+      "fraction": 0.1,
+      "whole_workflow_ratio": 1.098901098901099,
+      "baseline_hours": 27.777777777777775,
+      "candidate_hours": 25.277777777777775,
+      "annual_allocated_core_hours_saved": 2000.0,
+      "annual_gross": 200.0,
+      "annual_net_before_integration": -100.0,
+      "first_year_net": -1700.0,
+      "payback_months": null,
+      "first_year_total_vendor_ceiling": -1500.0,
+      "recurring_total_vendor_ceiling": 100.0
+    },
+    {
+      "fraction": 0.25,
+      "whole_workflow_ratio": 1.2903225806451613,
+      "baseline_hours": 11.11111111111111,
+      "candidate_hours": 8.61111111111111,
+      "annual_allocated_core_hours_saved": 2000.0,
+      "annual_gross": 200.0,
+      "annual_net_before_integration": -100.0,
+      "first_year_net": -1700.0,
+      "payback_months": null,
+      "first_year_total_vendor_ceiling": -1500.0,
+      "recurring_total_vendor_ceiling": 100.0
+    },
+    {
+      "fraction": 0.5,
+      "whole_workflow_ratio": 1.818181818181818,
+      "baseline_hours": 5.555555555555555,
+      "candidate_hours": 3.055555555555556,
+      "annual_allocated_core_hours_saved": 2000.0,
+      "annual_gross": 200.0,
+      "annual_net_before_integration": -100.0,
+      "first_year_net": -1700.0,
+      "payback_months": null,
+      "first_year_total_vendor_ceiling": -1500.0,
+      "recurring_total_vendor_ceiling": 100.0
+    },
+    {
+      "fraction": 0.9,
+      "whole_workflow_ratio": 5.2631578947368425,
+      "baseline_hours": 3.0864197530864197,
+      "candidate_hours": 0.5864197530864197,
+      "annual_allocated_core_hours_saved": 2000.0,
+      "annual_gross": 200.0,
+      "annual_net_before_integration": -100.0,
+      "first_year_net": -1700.0,
+      "payback_months": null,
+      "first_year_total_vendor_ceiling": -1500.0,
+      "recurring_total_vendor_ceiling": 100.0
+    }
+  ]
+}

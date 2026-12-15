@@ -83,7 +83,9 @@ result = mol.descriptors(DescriptorOptions(donor_index=0, axis="coordination"))
 shape = result.sterimol.require()
 volume = result.buried_volume.require().summary
 print(f"L {shape.l:.2f} Å   B1 {shape.b1:.2f} Å   B5 {shape.b5:.2f} Å")
-print(f"Occupied {volume.buried_volume:.5f} Å³   Buried {volume.percent_buried_volume:.5f}%")
+print(
+    f"Occupied {volume.buried_volume:.5f} Å³   Buried {volume.percent_buried_volume:.5f}%"
+)
 ```
 
 Both examples give the following rounded values on the tested host.

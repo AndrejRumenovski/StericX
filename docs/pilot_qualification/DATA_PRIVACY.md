@@ -1,0 +1,15 @@
+# Offline data handling
+
+Use the local package instructions in INSTALL.md. The installed CLI and Python module need no external account, service token, solver, telemetry service or download. A customer can keep structures and all results inside its own network boundary. Normal evaluation requires no return upload or developer access.
+
+| Stage | Reads | Writes and retention | Transmission |
+|---|---|---|---|
+| Verification and local install | Trusted archive digest, manifest, CLI and local wheel, Python installation | Extracted kit, isolated environment, package metadata including local source URL, possible bytecode and installer logs. Offline no-cache mode avoids a persistent wheel cache | No remote index required |
+| Request preparation | Caller structures, atom map, settings, optional already-generated electronic result and provenance | Explicit XYZ, JSONL and optional in-memory RDKit/NumPy objects. No automatic solver job | None required |
+| Calculation | Local CLI paths or Python strings, environment and CPU capabilities | Worker buffers and thread-local geometry cache in memory. CLI stdout/stderr, caller-selected files, possible temporary siblings for native replacement. Exit releases process state | None in the tested calculation path |
+| Benchmark, validation and export | Request stream, optional prior local result, Linux CPU/RSS information | Ordered JSONL, identities, settings, errors, atom maps, hashes, method details, features and possibly full electronic data, local paths, timings, hardware and reports. CSV uses numeric indices and explicit units. These remain until the operator removes them | Local files only |
+| Optional software and support | Independent reference installations, tools and host-managed diagnostics | Tool caches including Python/Numba bytecode can persist. Logs, shell history, swap, backups and crash collection depend on host policy | Provision tools separately. Dependency/advisory retrieval during development used public identifiers. No molecular data needed for it. External software and host policies require separate review |
+
+Work under a private job directory. Keep inputs read-only and protect the environment, outputs, logs, stdout, notebook state and temporary files equally. Avoid names containing proprietary structures or program names. Never assume a hash anonymizes a molecule. Configure offline dependencies, deny outbound communication, avoid synchronized folders and choose a retention/deletion owner before using proprietary inputs. Use an approved encrypted volume where required.
+
+Remove only the dedicated virtual environment, extracted kit and agreed job outputs after retention review. This cannot erase backups, journal copies or shell history. No daemon, system service or startup hook is installed. [Offline verification](results/package.json) covers an isolated install, execution and removal check on the recorded host. Network tracing is scoped to these invocations and cannot vouch for every optional dependency, host service or future build.

@@ -1,0 +1,272 @@
+{
+  "archive": ".stericx/pilot/candidate1/stericx-linux-x86_64-NOT-CLEARED.tar.gz",
+  "archive_sha256": "221b95c12e3b98a8a17be42051dc39338c9006af1af40380a149786aa910c08c",
+  "size": 1782652,
+  "runs": [
+    {
+      "name": "verify",
+      "exit": 0,
+      "log_sha256": "9e7d33a8ba817c17a1bffc4014932e04db7d0d6c0b0ffc80ea4f22b1322f26fa"
+    },
+    {
+      "name": "tamper",
+      "exit": 1,
+      "log_sha256": "78f7be4d1d1b27d19cbb44321a541511888a3752205c3fca2a907222ec6ab4be"
+    },
+    {
+      "name": "link",
+      "exit": 1,
+      "log_sha256": "14922aee396cc9388a768445a19cac107938b37504f8c30771e00c4e41bb9935"
+    },
+    {
+      "name": "verify_restored",
+      "exit": 0,
+      "log_sha256": "9e7d33a8ba817c17a1bffc4014932e04db7d0d6c0b0ffc80ea4f22b1322f26fa"
+    },
+    {
+      "name": "venv3.11",
+      "exit": 0,
+      "log_sha256": "026611d40152ff27864d65f0a9787e38532c60c94953d38759cf03772d363505"
+    },
+    {
+      "name": "install3.11",
+      "exit": 0,
+      "log_sha256": "5d23900621e51073418fba4d01c0201a7c12428e2fec982a612b59d42ac703c1",
+      "trace_sha256": "df7c11512c5b1ef329963690b73d283462055710b3047c2260fcec4434f1a107",
+      "network_syscall_lines": 1,
+      "local_socket_pairs": 1,
+      "internet_calls": 0
+    },
+    {
+      "name": "runtime3.11",
+      "exit": 0,
+      "log_sha256": "cd476cd67be42b43daec220a326e773777bfee737f53b3b91418f6396d01f7bb"
+    },
+    {
+      "name": "validate3.11",
+      "exit": 0,
+      "log_sha256": "7e7be168444427d081586d64b7e3665a09dc5fed1a84e26b3df4a0a848acfe0d",
+      "trace_sha256": "e2baed41eaf71d586150a4802ec9ed1026c7391ae419120037a4a8e9d0a7663b",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "workflow3.11",
+      "exit": 0,
+      "log_sha256": "30595617bb203fba1f76a2461ad39daecc89537375b6aae636704fae2dad8bcf",
+      "trace_sha256": "49e9c80fd2054659ba5a1fd3d5626439ba883d51efdf3d0894d5a431c989bcbd",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "uninstall3.11",
+      "exit": 0,
+      "log_sha256": "f83c71775380b1ed4524b000b505c2e9790ecfb29ca01f1d05edfa43b6615479"
+    },
+    {
+      "name": "removed3.11",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "venv3.12",
+      "exit": 0,
+      "log_sha256": "55493f31b8d50173976b255260d653019db11eb63d725bc236f5cc5d29d14047"
+    },
+    {
+      "name": "install3.12",
+      "exit": 0,
+      "log_sha256": "020e424c2537111fc4d920f3167c7d48c3e1851d69255de2431c3ee9510274ea",
+      "trace_sha256": "7d1b37d4447c008408f967e2d3471d43e86d7b4d3b7833e4cf3f8d818ce5839a",
+      "network_syscall_lines": 1,
+      "local_socket_pairs": 1,
+      "internet_calls": 0
+    },
+    {
+      "name": "runtime3.12",
+      "exit": 0,
+      "log_sha256": "0815e7e837342183455d6f8186c69103925de2b638cad4e73e2a5077f63d7605"
+    },
+    {
+      "name": "validate3.12",
+      "exit": 0,
+      "log_sha256": "39794454c0d8057f5f06953cf14aa130a49092b347b12df70e332a03fa73acc4",
+      "trace_sha256": "bc1759a1fe2f05ff2cb7ff3fa88b080f14e9f2ab9b4eb22799a472a5b009e822",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "workflow3.12",
+      "exit": 0,
+      "log_sha256": "30595617bb203fba1f76a2461ad39daecc89537375b6aae636704fae2dad8bcf",
+      "trace_sha256": "f6c50deaf0cd1555cd3babf1a1b35a8968b15d309087958e74d349137c5348f9",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "cli",
+      "exit": 0,
+      "log_sha256": "b8de6e541d6b1989d5f38b9f10d729ad3a1000da4d576793115431196bbdb26b",
+      "trace_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "generate",
+      "exit": 0,
+      "log_sha256": "ae8ba57e74ad723073903a727e3e58eebfc382661579d0bfbbe68549df9864b5"
+    },
+    {
+      "name": "batch",
+      "exit": 0,
+      "log_sha256": "529cd1f1c81a7c39a1db90ba7da87a47f4ac6e05d89e3c2dadea23cba33f37a1",
+      "trace_sha256": "d68dd304dbaefd34e31256a2c37b2ca489facc3ea1d812402debb188a435491c",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "repeat",
+      "exit": 0,
+      "log_sha256": "e6cd0c28a07ac54c6ad78fbf7558e0af12977f53db22977ab838a46a35da54d2",
+      "trace_sha256": "df530a9acf87c5eb03132d6b12b7378afc544996e0805294f47051b0d4332e19",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "table",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "snippet",
+      "exit": 0,
+      "log_sha256": "b299a89dddfd92e9465d9a4553855e6f57f431450e2d0e1cd102a16edb3da741"
+    },
+    {
+      "name": "uninstall3.12",
+      "exit": 0,
+      "log_sha256": "13751aab5b19488a3d2286bb177fc4d3ab70e7b5a5439332d9f1d97c24ed374d"
+    },
+    {
+      "name": "removed3.12",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "venv3.13",
+      "exit": 0,
+      "log_sha256": "ffc9a429c10cffda94aa3826a9c9a894e0d2c9f94e94fb1df655086c08fd4c5b"
+    },
+    {
+      "name": "install3.13",
+      "exit": 0,
+      "log_sha256": "f0f2cb1caef3cfa48e0c67359b33b9e370dd1dd00f21ad6818d3839a4f609862",
+      "trace_sha256": "44017f461aa5e4fb1b7b8ee6b4e275ddc3a7cf05fdd1293881d1f7ee55c7c423",
+      "network_syscall_lines": 1,
+      "local_socket_pairs": 1,
+      "internet_calls": 0
+    },
+    {
+      "name": "runtime3.13",
+      "exit": 0,
+      "log_sha256": "13ed3d9afb8469905f0eecf0f463dd5908f159d334d1e6d401e2a51822e27e48"
+    },
+    {
+      "name": "validate3.13",
+      "exit": 0,
+      "log_sha256": "b3264e89344726ca0780ce227dd9baaac89b0d5918629f66f78c462d4b913fb2",
+      "trace_sha256": "eadc3401fde0e821d11be0c7e0b9843b5b90123709ce66702b4db1c640711fa9",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "workflow3.13",
+      "exit": 0,
+      "log_sha256": "30595617bb203fba1f76a2461ad39daecc89537375b6aae636704fae2dad8bcf",
+      "trace_sha256": "45de4aa02b76f4335fffbe28c7478eafabfaaeb7915e7337041fa7231ef98c2b",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "uninstall3.13",
+      "exit": 0,
+      "log_sha256": "a957402f4823738382fec6dac2e0e1f1ac25b394f1c78b46fb328ce789a6c4c2"
+    },
+    {
+      "name": "removed3.13",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "venv3.14",
+      "exit": 0,
+      "log_sha256": "d3e16a690ea73bb3965c936e6850c7d89fd567ae1af9ee14697eed5cd63b7c36"
+    },
+    {
+      "name": "install3.14",
+      "exit": 0,
+      "log_sha256": "eb30b3c1a9bd693c92027fe1a6896f48c10a355a91ef639ec6b001bd58416e2a",
+      "trace_sha256": "f5779159a1acdfb610c87a00b196b041daf30cfb5557af116b482ab913641da5",
+      "network_syscall_lines": 1,
+      "local_socket_pairs": 1,
+      "internet_calls": 0
+    },
+    {
+      "name": "runtime3.14",
+      "exit": 0,
+      "log_sha256": "42e904b45bbc982918f64113eccb0f8e27836174dde26074c824c45c27c5742a"
+    },
+    {
+      "name": "validate3.14",
+      "exit": 0,
+      "log_sha256": "8ff065b32eee56202dfc3fdf2db0c9231c0bec26a310d70a08ce19766210989d",
+      "trace_sha256": "252523bb59b952a8448d302bcd4047465f829dfd65c1b0951e28661f14dc2723",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "workflow3.14",
+      "exit": 0,
+      "log_sha256": "30595617bb203fba1f76a2461ad39daecc89537375b6aae636704fae2dad8bcf",
+      "trace_sha256": "4d81de244ae7fa7f7295add3b5d85acd55fd9ef051c00ca03d444fae67601f52",
+      "network_syscall_lines": 0,
+      "local_socket_pairs": 0,
+      "internet_calls": 0
+    },
+    {
+      "name": "uninstall3.14",
+      "exit": 0,
+      "log_sha256": "0031ae21c2c345801f9302372ec8c4ed67d89b79694deded970dbd484bd83ffa"
+    },
+    {
+      "name": "removed3.14",
+      "exit": 0,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "verify_end",
+      "exit": 0,
+      "log_sha256": "9e7d33a8ba817c17a1bffc4014932e04db7d0d6c0b0ffc80ea4f22b1322f26fa"
+    }
+  ],
+  "manifest_sha256": "b5f90f747d127b70a44391939007d901e3b6ff47abd9f644a807b9d8f79fe740",
+  "files": 34,
+  "interpreters": {
+    "3.11": "3.11.15",
+    "3.12": "3.12.13",
+    "3.13": "3.13.14",
+    "3.14": "3.14.4"
+  },
+  "temporary_directory_removed": true,
+  "complete": true
+}
